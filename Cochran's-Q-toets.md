@@ -1,5 +1,7 @@
 # Cochran's Q toets
 
+Read this page in [English](Cochran's-Q-toets-EN).
+
 ## Hoe vergelijk ik proporties over drie gepaarde niveaus?
 
 *We hebben in ons onderzoek gekeken naar de aanwezigheid van een bepaald type cellen in biopten genomen uit verschillende gebieden van de slokdarm. Bij iedere patiënt hebben we drie biopten genomen (uit ieder gebied 1). De uitkomst van de biopten is dichotoom (wel of geen aanwezigheid van het celtype). De uitkomst was als in de tabel. Hoe test ik of er verschil is over de drie gebieden?*
@@ -40,3 +42,14 @@ Je vindt de test op twee plaatsen: 1) via Analyze -> Nonparametric Tests -> Lega
 ## Referenties
 
 - [Youtube-filmpje met hoe de test in SPSS te gebruiken](http://www.youtube.com/watch?v=td5lZvp07Kg)
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

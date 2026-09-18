@@ -1,5 +1,7 @@
 # Missing values
 
+Read this page in [English](Missing-values-EN).
+
 > **Auteur:** dr. ir. N van Geloven
 
 ## Inhoud
@@ -70,3 +72,14 @@ Verder hebben pakketten als [Stata](Statistische-software#stata), [S-Plus](Stati
 - [Vergouwe Y, Royston P, Moons KG, Altman DG. Development and validation of a prediction model with missing predictor data: a practical approach. J Clin Epidemiol. 2010 Feb;63(2):205-14.](http://www.ncbi.nlm.nih.gov/pubmed/19596181)
 
 - [Moons KG, Donders RA, Stijnen T, Harrell FE Jr. Using the outcome for imputation of missing predictor values was preferred. J Clin Epidemiol. 2006 Oct;59(10):1092-101](http://www.ncbi.nlm.nih.gov/pubmed/16980150)
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

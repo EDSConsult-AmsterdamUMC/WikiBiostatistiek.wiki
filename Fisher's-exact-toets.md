@@ -1,5 +1,7 @@
 # Fisher's exact toets
 
+Read this page in [English](Fisher's-exact-toets-EN).
+
 > **Auteur:** dr. ir. N. van Geloven  
 > **Co-auteur:** dr. R. Holman
 
@@ -110,3 +112,14 @@ Fisher’s exact test is – zoals de naam zeg – een exacte toets. De p-waarde
 
 - Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.
 - Mehta, C. R.& Patel, N. R. 1997. Exact inference in categorical data. Biometrics, 53(1), 112-117.
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

@@ -1,5 +1,7 @@
 # Voorbeeldsyntax SPSS
 
+Read this page in [English](Voorbeeldsyntax-SPSS-EN).
+
 # Grafisch testen van de proportional hazards-aanname in een Cox proportional hazards-model
 
 Variabelen: 

@@ -1,5 +1,7 @@
 # Repeated measures ANOVA
 
+Read this page in [English](Repeated-measures-ANOVA-EN).
+
 
 ## Inhoud
 

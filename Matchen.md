@@ -1,5 +1,7 @@
 # Matchen
 
+Read this page in [English](Matchen-EN).
+
 
 ## Inhoud
 
@@ -49,3 +51,14 @@ Als boek kun je het volgende raadplegen: Clinical Epidemiology - Principles, Met
 
 - [Statistics notes: Matching, J M Bland, D G Altman, BMJ 1994;309:1128](http://www.bmj.com/cgi/content/full/309/6962/1128)
 - [Matching in case-control studies, H T Sorensen, M W Gillman, BMJ 1995;310:329-330](http://www.bmj.com/cgi/content/full/310/6975/329/d) letter in response to above article
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

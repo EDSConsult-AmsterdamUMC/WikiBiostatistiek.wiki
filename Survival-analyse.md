@@ -1,5 +1,7 @@
 # Survival analyse
 
+Read this page in [English](Survival-analyse-EN).
+
 > **Auteur:** dr. ir. N van Geloven  
 > **Co-auteur:** dr. R.B. Geskus
 
@@ -279,3 +281,14 @@ Je vindt deze in SPSS 28 onder Analyze -> Survival -> Cox Regression of Cox w/ T
 - Norusis, M. 2004. SPSS 13.0 Advanced Statistical Procedures Companion. Upper Saddle-River, N.J.: Prentice Hall, Inc..
 - [R tutorial survival analyse](http://youtu.be/YQ9538U8cPc) - Youtube-video met uitleg over uitvoeren van een survivalanalyse in [R](Statistische-software#r).
 - [R tutorial Cox analyse](http://youtu.be/wTLsw-Ckfvw) - Youtube-video met uitleg over uitvoeren van een Cox-analyse in [R](Statistische-software#r).
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

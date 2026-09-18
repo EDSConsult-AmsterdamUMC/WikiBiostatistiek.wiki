@@ -1,5 +1,7 @@
 # Mixed effects modellen
 
+Read this page in [English](Mixed-effects-modellen-EN).
+
 
 ## Inhoud
 

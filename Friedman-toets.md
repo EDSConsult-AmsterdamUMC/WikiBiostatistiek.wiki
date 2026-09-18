@@ -1,5 +1,7 @@
 # Friedman toets
 
+Read this page in [English](Friedman-toets-EN).
+
 > **Auteur:** ir. N. van Geloven
 
 ## Inhoud

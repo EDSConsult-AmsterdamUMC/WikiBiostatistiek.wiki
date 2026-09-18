@@ -228,3 +228,5 @@ Some study designs require other types of sample size calculations. Reseachers p
 <ol>
 <li id="ref-geloven2009">van Geloven N, Dijkgraaf M, Tanck M, Reitsma J. <em>AMC biostatistics manual - Sample size calculation</em>. 2009. Amsterdam: Academic Medical Center.</li>
 </ol>
+
+_See also [Poweranalyse-EN](Poweranalyse-EN), a machine-translated version of the Dutch page on this topic._

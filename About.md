@@ -1,5 +1,7 @@
 # About
 
+Read this page in [English](About-EN).
+
 
 ## Inhoud
 

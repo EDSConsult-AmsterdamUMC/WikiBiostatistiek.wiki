@@ -1,5 +1,7 @@
 # Randomiseren
 
+Read this page in [English](Randomiseren-EN).
+
 > **Auteur:** dr. J.M. Binnekade  
 > **Co-auteur:** dr. ir. N. van Geloven
 
@@ -215,3 +217,14 @@ Samenvattend is het in het algemeen af te raden om randomisatieposities 'vrij te
 <li id="ref-schulz2002">Schulz KF, Grimes DA. Generation of allocation sequences in randomised trials: chance, not choice. Lancet. 2002 Feb 9;359(9305):515-9. <a href="http://dx.doi.org/10.1016/S0140-6736(02)07683-3">DOI 10.1016/S0140-6736(02)07683-3</a></li>
 <li id="ref-kang2008">Kang M, Ragan BG, Park JH. Issues in outcomes research: an overview of randomization techniques for clinical trials. J Athl Train. 2008 Apr-Jun;43(2):215-21. <a href="http://dx.doi.org/10.4085/1062-6050-43.2.215">DOI 10.4085/1062-6050-43.2.215.</a></li>
 </ol>
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

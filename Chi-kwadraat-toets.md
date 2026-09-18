@@ -1,5 +1,7 @@
 # Chi-kwadraat toets
 
+Read this page in [English](Chi-kwadraat-toets-EN).
+
 > **Auteur:** dr. ir. N. van Geloven
 
 ## Inhoud
@@ -67,3 +69,14 @@ Je vindt de test in SPSS onder Analyse->Descriptive Statistics->Crosstabs. Vink 
 
 - Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.
 - [A/B testing and Pearson's chi-squared test of independence op TheStatsGeek.com](http://thestatsgeek.com/2013/07/22/ab-testing/). Een heldere Engelstalige uitleg over de Chi-kwadraat toets inclusief een voorbeeld van hoe deze toets in [R](Statistische-software#r) uit te voeren.
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

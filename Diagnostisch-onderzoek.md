@@ -1,5 +1,7 @@
 # Diagnostisch onderzoek
 
+Read this page in [English](Diagnostisch-onderzoek-EN).
+
 > **Auteur:** M. Soete  
 > **Co-auteur:** dr. ir. N van Geloven
 
@@ -116,3 +118,14 @@ Dan zal de vergelijking van de AUCs rekening moeten houden met de gepaardheid. D
 - K.E. Thornton & D.P. Carmody. Traumatic Brain Injury Rehabilitation. Efficacy Review of Computers, Strategies, QEEG Guided Neurofeedback and Medications, Technical Report #1 of the Brain Foundation. Internettekst, laatste raadpleging: 24.11.2010.
 - M. Davidson. The interpretation of diagnostic tests: a primer for physiotherapists.  Australian Journal for Physiotherapists, 2002, 48:227-233.
 - [Hanley JA, McNeil BJ. A Method of Comparing the Areas under Receiver Operating Characteristic Curves Derived from the Same Cases. Radiology 1983.](http://www.medicine.mcgill.ca/epidemiology/hanley/software/Hanley_McNeil_Radiology_83.pdf) A simple though somewhat rough way to test the difference between two AUCs derived from the same cases.
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

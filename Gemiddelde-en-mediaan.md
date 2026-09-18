@@ -1,5 +1,7 @@
 # Gemiddelde en mediaan
 
+Read this page in [English](Gemiddelde-en-mediaan-EN).
+
 
 ## Inhoud
 
@@ -87,3 +89,14 @@ Praktisch gezien kan je het beste in je artikel de mediaan en range of interquar
 ## Aanvullende bronnen
 
 - [The difference between the sample mean and the population mean on TheStatsGeek.com](http://thestatsgeek.com/2013/07/16/the-difference-between-the-sample-mean-and-the-population-mean/) Een zeer heldere Engelstalige uitlag over het verschil tussen een steekproefgemiddelde en een populatiegemiddelde.
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

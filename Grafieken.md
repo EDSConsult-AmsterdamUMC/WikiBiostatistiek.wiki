@@ -1,5 +1,7 @@
 # Grafieken
 
+Read this page in [English](Grafieken-EN).
+
 ## Kan ik de whiskers van mijn boxplotten veranderen?
 
 *Graag wil ik overleggen over het tekenen van een grafiek: met de optie box-plot van SPSS krijg ik whiskers die niet de 10 en de 90 percentielen aan geven en dat wil ik wel graag. Kan dat in een ander programma, bijvoorbeeld Prism wel?* 
@@ -13,3 +15,14 @@ In [SPSS](Statistische-software#spss) en veel andere statistische programma's ku
 *Ik ben bezig met het maken van scatterplots, echter zitten in mijn data veel overlappende observaties. graag wil ik wel 1 dot per observatie in mijn plot. Ik weet dat er in SPSS de functie voor jittered observaties in IGRAPH zat. Echter, werkt deze niet (meer?). Via het internet vindt ik iets over GGRAPH als vervanging voor IGRAPH command maar ik vindt geen werkbaar syntax comand.* 
 
 Op [deze webpagina](http://www.ats.ucla.edu/stat/spss/faq/jitter.htm) vind je een voorbeeldsyntax voor het maken van een gejitterde plot met GGRAPH. Je kunt de GGRAPH in de menu structuur vinden onder Graphs -> Chart builder. Via de Chart Builder kun je allerlei specificaties aan de plot meegeven. Als je in de resulterende syntax de laatste regel ELEMENT: point vervangt door ELEMENT: point.jitter krijg je gejitterde punten. Let wel op dat de punten zo in zowel x als y richting gejitterd worden. Een andere optie is ELEMENT: point.dodge.symmetric gebruiken, daarmee wordt alleen naast elkaar gezet in de richting waar er dezelfde y waardes waren.
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

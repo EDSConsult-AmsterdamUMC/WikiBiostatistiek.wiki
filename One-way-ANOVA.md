@@ -1,5 +1,7 @@
 # One-way ANOVA
 
+Read this page in [English](One-way-ANOVA-EN).
+
 > **Auteur:** dr. ir. N. van Geloven
 
 ## Inhoud
@@ -61,3 +63,14 @@ Je vindt de One-way ANOVA in SPSS onder Analyze->Compare Means.
 ## Referenties
 
 - [A short guide to running ANOVA:s in SPSS](http://www.teorekol.lu.se/statistics_for_biologists/SPSS_ANOVA_guide.pdf) Door Jörgen Ripa - legt uit hoe one-way anova's, maar ook meer geavanceerde ANOVAs, in SPSS gespecificeerd kunnen. Zeer handig om de ANOVA SPSS syntax beter te begrijpen.
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

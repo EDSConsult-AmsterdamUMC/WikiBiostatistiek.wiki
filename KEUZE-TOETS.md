@@ -1,5 +1,7 @@
 # KEUZE TOETS
 
+Read this page in [English](KEUZE-TOETS-EN).
+
 
 ## Inhoud
 

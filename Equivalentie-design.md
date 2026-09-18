@@ -1,5 +1,7 @@
 # Equivalentie design
 
+Read this page in [English](Equivalentie-design-EN).
+
 
 ## Inhoud
 
@@ -35,3 +37,14 @@ In het geval van een non-inferioriteitshypothese is - in tegenstelling tot super
 - [Guideline on the choice of the non-inferiority margin(CHMP), EMEA/CPMP/EWP/2158/99 July 2005](http://www.ema.europa.eu/docs/en_GB/document_library/Scientific_guideline/2009/09/WC500003636.pdf)
 
 - [S.J. Pocock, The pros and cons of noninferiority trials, Fundamental & Clinical Pharmacology 17 (2003) 483–490](https://pubmed.ncbi.nlm.nih.gov/12914552/)
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

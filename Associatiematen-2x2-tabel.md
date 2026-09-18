@@ -1,5 +1,7 @@
 # Associatiematen 2x2 tabel
 
+Read this page in [English](Associatiematen-2x2-tabel-EN).
+
 > **Auteur:** prof. dr. R.J. de Haan  
 > **Co-auteur:** M. Soete
 
@@ -142,3 +144,14 @@ Je hebt gelijk, een OR van 1.068 betekent dat de odds op mortaliteit 7% hoger is
 - Een voorbeeld van het gebruik van de diagnostische odds ratio: [M. Soete (2009). The odds ratio gives proof that the PSA-test does not meet the formal requirements for  a screening test, rapid response, BMJ.](http://www.bmj.com/content/339/bmj.b3537?tab=responses)
 
 - [TheStatsGeek - Interpreting odds and odds ratios](http://thestatsgeek.com/2015/01/03/interpreting-odds-and-odds-ratios/) Een heldere (engelstalige) uitleg over wat de odds betekent en waarom we deze zoveel gebruiken.
+
+---
+
+Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
+kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
+[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
+bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
+
+Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
+Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
+ondersteuning aanvragen.

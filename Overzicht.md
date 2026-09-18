@@ -1,5 +1,7 @@
 # OVERZICHT
 
+Read this page in [English](Overzicht-EN).
+
 <table>
 <tr>
   <th><a href="Poweranalyse">Poweranalyse</a></th>

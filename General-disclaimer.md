@@ -1,5 +1,7 @@
 # General disclaimer
 
+Read this page in [English](General-disclaimer-EN).
+
 # Voorbehoud
 
 - **De informatie op de wiki biostatistiek kan onjuist of onvolledig zijn.**
