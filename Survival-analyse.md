@@ -122,9 +122,9 @@ Nadeel: de KM-analyse veronderstelt dat de prognose van deze patiënten, nadat z
 Voordeel: eenvoudig uit te leggen aanpak, je beperkt de studiegroep alsof het een exclusiecriterium is
 Nadeel: alleen als op t=0 al bekend is dat iemand tot de 'exclusiegroep' behoort is dit een logische aanpak, voor deze personen zou je kunnen zeggen dat de interventie toch geen invloed meer kan hebben op terugkeer naar werk omdat dat (ongeacht welke behandeling ook) geen resultaat hierop kan hebben. Voor personen die in het begin nog alle kanten op kunnen en pas later achteruit gaan zou het zonde zijn/kan het vertekening geven die info niet te gebruiken.
 
-3. de overleden/palliatieve patiënten in de KM-analyse als negatieve uitkomst zien / [Competing risk analyse](competing-risk-analyse)
+3. de overleden/palliatieve patiënten in de KM-analyse als negatieve uitkomst zien / [Competing risk analyse](Survival-analyse#bronnen-met-betrekking-tot-concurrerende-risicos)
 
-Voordeel: Je zou kunnen ageren dat deze patiënten een ultiem 'slechte' uitkomst hebben en ook als zodanig meegerekend moeten worden. Je zegt dan eigenlijk dat ze het event 'terug naar werk' nooit meer zullen bereiken. Hun status staat dan op 0, en de follow up tijd zou je (gekunsteld) op oneindig lang kunnen zetten (of in ieder geval langer dan de langste follow up). Je kunt dit ook formeel in een [competing risk analyse](competing-risk-analyse) doen. 
+Voordeel: Je zou kunnen ageren dat deze patiënten een ultiem 'slechte' uitkomst hebben en ook als zodanig meegerekend moeten worden. Je zegt dan eigenlijk dat ze het event 'terug naar werk' nooit meer zullen bereiken. Hun status staat dan op 0, en de follow up tijd zou je (gekunsteld) op oneindig lang kunnen zetten (of in ieder geval langer dan de langste follow up). Je kunt dit ook formeel in een [competing risk analyse](Survival-analyse#bronnen-met-betrekking-tot-concurrerende-risicos) doen. 
 Nadeel: de analyse is minder standaard / competing risk analyse wordt niet standaard in [SPSS](Statistische-software#spss) aangeboden.
 
 ## Hoe bereken ik de 'events per person year'?
