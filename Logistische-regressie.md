@@ -379,10 +379,10 @@ Wanneer je de variabele niet als categorische variabele opgeeft, dan wordt er ee
 
 ## Wat betekenen de regressiecoëfficiënten in een logistisch model?
 
-''Ik onderzoek de invloed van leeftijd van de patiënt op het wel/ niet uitvoeren van een onderzoek. 
-''afhankelijke = onderzoek ja/nee dichotoom)
-''onafhankelijke = leeftijd (numeriek)
-''Hier heb ik logistische regressie gebruikt, wat er eerst erg interessant uitzag: Exp(B) is 0.951. Ik dacht dat je per toename van levensjaar 5% minder kans had om onderzoek te krijgen. Maar later zag ik dat zowel de a (-0.05) als de b (-0.0556) negatief waren. Nu kan ik het niet meer interpreteren, dat zou betekenen dat voor iedere leeftijd de kans op het krijgen van het onderzoek kleiner dan 0 is? Heb ik iets over het hoofd gezien?
+*Ik onderzoek de invloed van leeftijd van de patiënt op het wel/ niet uitvoeren van een onderzoek. 
+*afhankelijke = onderzoek ja/nee dichotoom)
+*onafhankelijke = leeftijd (numeriek)
+*Hier heb ik logistische regressie gebruikt, wat er eerst erg interessant uitzag: Exp(B) is 0.951. Ik dacht dat je per toename van levensjaar 5% minder kans had om onderzoek te krijgen. Maar later zag ik dat zowel de a (-0.05) als de b (-0.0556) negatief waren. Nu kan ik het niet meer interpreteren, dat zou betekenen dat voor iedere leeftijd de kans op het krijgen van het onderzoek kleiner dan 0 is? Heb ik iets over het hoofd gezien?
 
 De eerste interpretatie is de juiste. OR van 0.951 zegt inderdaad dat met ieder levensjaar de kans (eigenlijk de odds) op onderzoek krijgen met ~5% afneemt. De a is meestal niet van belang. Die geeft binnen het model de intercept weer (dus de verwachte waarde bij een leeftijd van 0). De a staat op de logit schaal genoteerd. De proportie behorend bij een a van -0.05 kan als volgt hieruit berekend worden:
 

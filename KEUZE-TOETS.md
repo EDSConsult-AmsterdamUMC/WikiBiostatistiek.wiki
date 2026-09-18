@@ -47,43 +47,41 @@
   <th style="background:#d0e5f5;" rowspan="4" width="60">type data</th>
   <th style="background:#efefef;" rowspan="2" width="50">numeriek (continu)</th>
   <th style= width="50" height="100">normaal
-verdeeld
-|style="" width="100" | <a href="T-toets#one-sample-t-toets">1 sample t-toets</a>
-|style="" width="100" | <a href="T-toets#gepaarde-t-toets">gepaarde t-toets</a>
-|style="" width="100" |
-<a href="T-toets#ongepaarde-t-toets">ongepaarde t-toets</a>
-
-|style="" width="100" |<a href="Herhaalde-metingen#linear-mixed-models">linear mixed models</a>
-|style="" width="100" |<a href="One-way-ANOVA">One-way ANOVA</a></th>
+verdeeld</th>
+  <td style="" width="100"><a href="T-toets#one-sample-t-toets">1 sample t-toets</a></td>
+  <td style="" width="100"><a href="T-toets#gepaarde-t-toets">gepaarde t-toets</a></td>
+  <td style="" width="100"><a href="T-toets#ongepaarde-t-toets">ongepaarde t-toets</a></td>
+  <td style="" width="100"><a href="Herhaalde-metingen#linear-mixed-models">linear mixed models</a></td>
+  <td style="" width="100"><a href="One-way-ANOVA">One-way ANOVA</a></td>
 </tr>
 <tr>
   <th style= height="100">niet normaal
-verdeeld
-|style="" |<a href="Tekentoets">tekentoets</a>
-|style="" |<a href="Wilcoxon-signed-rank-toets">Wilcoxon signed rank toets</a>
-|style="" |<a href="Mann-Whitney-U-toets">Mann-Whitney U toets</a>
-|style="" |<a href="Friedman-toets">Friedman toets</a>
-|style="" |<a href="Kruskal-Wallis">Kruskal Wallis</a></th>
+verdeeld</th>
+  <td style=""><a href="Tekentoets">tekentoets</a></td>
+  <td style=""><a href="Wilcoxon-signed-rank-toets">Wilcoxon signed rank toets</a></td>
+  <td style=""><a href="Mann-Whitney-U-toets">Mann-Whitney U toets</a></td>
+  <td style=""><a href="Friedman-toets">Friedman toets</a></td>
+  <td style=""><a href="Kruskal-Wallis">Kruskal Wallis</a></td>
 </tr>
 <tr>
   <th style="background:#efefef;" rowspan="2">categorisch (discreet)</th>
-  <th style= height="100">binair
-| style="" |<a href="Proporties">tests voor enkele proportie</a>
-| style="" |<a href="McNemar-toets">McNemar toets</a>
-| style="" |<a href="Chi-kwadraat-toets">Chi-kwadraat toets</a>/
-<a href="Fisher's-exact-toets">Fisher's exact toets</a>
-| style="" |<a href="Cochran's-Q-toets">Cochran's Q toets</a>
-| style=""| <a href="Chi-kwadraat-toets">Chi-kwadraat toets</a>/<a href="Fisher's-exact-toets#ik-heb-meer-dan-twee-categorieën-kan-ik-dan-ook-fishers-exact-toets-gebruiken">Fisher-Freeman-Halton exact toets</a></th>
+  <th style= height="100">binair</th>
+  <td style=""><a href="Proporties">tests voor enkele proportie</a></td>
+  <td style=""><a href="McNemar-toets">McNemar toets</a></td>
+  <td style=""><a href="Chi-kwadraat-toets">Chi-kwadraat toets</a>/
+<a href="Fisher's-exact-toets">Fisher's exact toets</a></td>
+  <td style=""><a href="Cochran's-Q-toets">Cochran's Q toets</a></td>
+  <td style=""><a href="Chi-kwadraat-toets">Chi-kwadraat toets</a>/<a href="Fisher's-exact-toets#ik-heb-meer-dan-twee-categorieën-kan-ik-dan-ook-fishers-exact-toets-gebruiken">Fisher-Freeman-Halton exact toets</a></td>
 </tr>
 <tr>
   <th style= height="100">nominaal / 
-ordinaal
-| style="" |x
-| style="" |<a href="McNemar-toets">McNemar toets</a> /
-<a href="Wilcoxon-signed-rank-toets">Wilcoxon signed rank toets</a>
-| style="" |<a href="Chi-kwadraat-toets">Chi-kwadraat toets</a> (trend)
-| style="" |<a href="Herhaalde-metingen">GLMM / GEE</a>
-| style="" |<a href="Chi-kwadraat-toets">Chi-kwadraat toets</a> (trend)</th>
+ordinaal</th>
+  <td style="">x</td>
+  <td style=""><a href="McNemar-toets">McNemar toets</a> /
+<a href="Wilcoxon-signed-rank-toets">Wilcoxon signed rank toets</a></td>
+  <td style=""><a href="Chi-kwadraat-toets">Chi-kwadraat toets</a> (trend)</td>
+  <td style=""><a href="Herhaalde-metingen">GLMM / GEE</a></td>
+  <td style=""><a href="Chi-kwadraat-toets">Chi-kwadraat toets</a> (trend)</td>
 </tr>
 </table>
 
@@ -108,39 +106,38 @@ ordinaal
   <th style="background:#faecc8;" rowspan="5" width="60">type data</th>
   <th style="background:#efefef;" rowspan="2" width="50">numeriek (continu)</th>
   <th height="100" width="50">normaal
-verdeeld
-|<a href="Correlatie#pearsons-rho">Pearson's rho</a>/<a href="Lineaire-regressie">enkelvoudige lineaire regressie</a>
- 
-|<a href="Lineaire-regressie">meervoudige lineaire regressie</a>
-|colspan="2" rowspan="2"| <a href="Herhaalde-metingen">herhaalde metingen</a></th>
+verdeeld</th>
+  <td><a href="Correlatie#pearsons-rho">Pearson's rho</a>/<a href="Lineaire-regressie">enkelvoudige lineaire regressie</a></td>
+  <td><a href="Lineaire-regressie">meervoudige lineaire regressie</a></td>
+  <td colspan="2" rowspan="2"><a href="Herhaalde-metingen">herhaalde metingen</a></td>
 </tr>
 <tr>
   <th height="100">niet normaal
-verdeeld
-|<a href="Correlatie#spearmans-rho">Spearman's rho</a>
-|x</th>
+verdeeld</th>
+  <td><a href="Correlatie#spearmans-rho">Spearman's rho</a></td>
+  <td>x</td>
 </tr>
 <tr>
   <th style="background:#efefef;" rowspan="1">gecensureerd numeriek</th>
-  <th>| 
-|
-|
-|<a href="Survival-analyse">Kaplan Meier analyse</a>
-|<a href="Survival-analyse#cox-regressie">Cox regressie</a></th>
+  <th>|</th>
+  <td></td>
+  <td></td>
+  <td><a href="Survival-analyse">Kaplan Meier analyse</a></td>
+  <td><a href="Survival-analyse#cox-regressie">Cox regressie</a></td>
 </tr>
 <tr>
   <th style="background:#efefef;" rowspan="2">categorisch (discreet)</th>
-  <th height="100">binair 
-|<a href="Associatiematen-2x2-tabel#odds-ratio">OR</a>/ <a href="Associatiematen-2x2-tabel#relatief-risico">RR</a>/ <a href="Associatiematen-2x2-tabel#relatieve-risicoreductie">RRR</a> / <a href="Associatiematen-2x2-tabel#absolute-risicoreductie">ARR</a> / <a href="Associatiematen-2x2-tabel#number-needed-to-treat">NNT</a>
-|<a href="Logistische-regressie">logistische regressie</a>
-|colspan="2" rowspan="2" |<a href="Herhaalde-metingen">GLMM / GEE</a></th>
+  <th height="100">binair</th>
+  <td><a href="Associatiematen-2x2-tabel#odds-ratio">OR</a>/ <a href="Associatiematen-2x2-tabel#relatief-risico">RR</a>/ <a href="Associatiematen-2x2-tabel#relatieve-risicoreductie">RRR</a> / <a href="Associatiematen-2x2-tabel#absolute-risicoreductie">ARR</a> / <a href="Associatiematen-2x2-tabel#number-needed-to-treat">NNT</a></td>
+  <td><a href="Logistische-regressie">logistische regressie</a></td>
+  <td colspan="2" rowspan="2"><a href="Herhaalde-metingen">GLMM / GEE</a></td>
 </tr>
 <tr>
   <th height="100">nominaal
-/ordinaal
-|x
-|<a href="Multinomiale-logistische-regressie">multinomiale</a>
-/ <a href="Ordinale-logistische-regressie">ordinale logistische regressie</a></th>
+/ordinaal</th>
+  <td>x</td>
+  <td><a href="Multinomiale-logistische-regressie">multinomiale</a>
+/ <a href="Ordinale-logistische-regressie">ordinale logistische regressie</a></td>
 </tr>
 </table>
 

@@ -68,9 +68,9 @@ Bij dergelijke 'univariabele preselectie' is het methodologisch te prefereren om
 
 ## Wanneer is het noodzakelijk om leeftijd en geslacht als covariaat mee te nemen in mijn analyses?
 
-''Ik doe oa. een [independent sample t-test](T-toets#ongepaarde-t-toets) om het verschil op een afhankelijke variabele (continu) te bekijken tussen twee groepen en [Pearson Chi-Square analyses](Chi-kwadraat-toets) om het verschil op een afhankelijke variabele (dichotoom) te bekijken tussen twee groepen. 
+*Ik doe oa. een [independent sample t-test](T-toets#ongepaarde-t-toets) om het verschil op een afhankelijke variabele (continu) te bekijken tussen twee groepen en [Pearson Chi-Square analyses](Chi-kwadraat-toets) om het verschil op een afhankelijke variabele (dichotoom) te bekijken tussen twee groepen. 
  
-''Nu heb ik wel bekeken of de twee groepen significant van elkaar verschillen qua leeftijd en geslacht. Dit is niet zo en om deze reden heb ik leeftijd en geslacht niet meegenomen in mijn verdere analyses. Is dit zo voldoende gegrond of moet je ook bekijken hoe het zit met de relatie tussen geslacht/leeftijd en de afhankelijke variabele? 
+*Nu heb ik wel bekeken of de twee groepen significant van elkaar verschillen qua leeftijd en geslacht. Dit is niet zo en om deze reden heb ik leeftijd en geslacht niet meegenomen in mijn verdere analyses. Is dit zo voldoende gegrond of moet je ook bekijken hoe het zit met de relatie tussen geslacht/leeftijd en de afhankelijke variabele? 
 
 Uitgangspunt van meenemen zijn de volgende:
 1. Als er een verschil in leeftijd/geslacht is in de twee groepen & leeftijd en geslacht hebben wel invloed op de uitkomstmaat, dan moet je ervoor corrigeren, want dan kan het tot bias leiden. 
@@ -106,8 +106,8 @@ De mate van overlap tussen de twee voorspellers mag inderdaad niet te hoog zijn,
 
 ''Wij doen een onderzoek naar het voorspellers van fysiek functioneren na totale heup prothesen. Onze uitkomst maat van fysiek functioneren, HOOS (Hip disability and Osteoarthristis Outcome Score), drukt de functie uit op een schaal van 0-100 gemeten op de baseline en na 2 jaar. De volgende regressies met als voorspeller leeftijd en als afhankelijke variabele de HOOS zijn gedaan.
 
-- ''1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
-- ''2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
+- *1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
+- *2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
 - ''3. uitkomst HOOS verschil score tussen 2 jaar en baseline, predictor leeftijd (ongecorrigeerd), p-waarde voor leeftijd: 0.048
 
 ''Zoals u ziet is er een verschil in significantie afhankelijk van de correctie voor baseline. Welke uitkomst moet ik gebruiken?
