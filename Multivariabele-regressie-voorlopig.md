@@ -1,7 +1,5 @@
 # Multivariabele regressie voorlopig
 
-Read this page in [English](Multivariabele-regressie-voorlopig-EN).
-
 > **Auteur:** dr. M.D.J. Wolvers  
 > **Co-auteur:** Jeroen Hoogland en Nan van Geloven
 
@@ -108,7 +106,7 @@ Overfitting is een fenomeen waarbij ruis in de trainingsdata gemodelleerd wordt 
 
 Overfitting is een potentieel probleem voor alle toepassingen van multivariabele regressie, zeker in het geval van biomedische/klinische, vaak spaarzame data. Hier dient dan ook in het ontwerp van de studie rekening mee te worden gehouden. 
 
-Bij een verklarende onderzoeksvraag is het selecteren van covariabelen een methodologische kwestie die al in de ontwerpfase opgelost moet worden. Het alternatief, datagedreven selecteren, zou er immers voor kunnen zorgen dat (een deel van) de – hopelijk zorgvuldig geselecteerde [<a href="#ref-Greenland1999">10</a>] – minimal sufficient adjustment set zou worden weggeselecteerd en de interpretatie van de gevonden associatie substantieel verandert (bias krijgt). Overfitting kan dan alleen voorkomen worden door daar in het bepalen van de [steekproefgrootte](Poweranalyse) rekening mee te houden. 
+Bij een verklarende onderzoeksvraag is het selecteren van covariabelen een methodologische kwestie die al in de ontwerpfase opgelost moet worden. Het alternatief, datagedreven selecteren, zou er immers voor kunnen zorgen dat (een deel van) de – hopelijk zorgvuldig geselecteerde [<a href="#ref-Greenland1999">10</a>] – minimal sufficient adjustment set zou worden weggeselecteerd en de interpretatie van de gevonden associatie substantieel verandert (bias krijgt). Overfitting kan dan alleen voorkomen worden door daar in het bepalen van de [steekproefgrootte](poweranalyse) rekening mee te houden. 
 
 Bij voorspellend onderzoek is datagedreven selecteren van variabelen wel degelijk een acceptabele manier om overfitting te voorkomen. Een modernere datagedreven selectie van predictoren in het geval van voorspellend onderzoek is regularisatie [<a href="#ref-McNeish2015">13</a>,<a href="#ref-Friedrich2022">14</a>]. Daarbij worden bij het fitten van het model complexere modellen numeriek gestraft, wat resulteert in een nuttiger, beter generaliseerbaar model. Maar let op: datagedreven selectie en inferentie (dus het gebruiken of interpreteren van standaardfouten en p-waarden) gaan in principe niet goed samen [<a href="#ref-Babyak2004">15</a>]. Bovendien heeft de typische toepassing van "traditionele" stepwise regressiemethoden talrijke eigen problemen [<a href="#ref-Babyak2004">15</a>,<a href="#ref-Livingston2010">16</a>].
 
@@ -209,14 +207,3 @@ Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen l
 # Verder lezen
 
 De op deze pagina genoemde modellen gaan ervan uit dat de observaties onafhankelijk zijn, wat betekent dat de metingen voor elke observationele eenheid (meestal: patiënt) niet correleren met metingen van de andere observationele eenheden in de steekproef. Er zijn uitbreidingen van multivariabele regressie beschikbaar voor data die niet aan deze voorwaarde voldoet. Wellicht helpen de pagina´s [herhaalde metingen](Herhaalde-metingen) of [mixed effects modellen](Mixed-effects-modellen) je in dat geval verder.
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

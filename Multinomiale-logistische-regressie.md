@@ -1,7 +1,5 @@
 # Multinomiale logistische regressie
 
-Read this page in [English](Multinomiale-logistische-regressie-EN).
-
 Een multinomiaal logistisch regressiemodel wordt gebruikt om het effect van voorspellers op een nominale uitkomstmaat te analyseren. De uitkomstmaat bestaat dus uit (meer dan twee) categorieën die geen logische ordening hebben, bijvoorbeeld in een onderzoek naar voorspellers van de gekozen behandeling bij hartpatiënten, waarbij er drie opties zijn: 'PTCA', 'Bypass surgery' of 'Medication only'.
 
 ## Hebben wij een multinomiaal logistisch regressiemodel nodig?
@@ -19,14 +17,3 @@ Je vindt multinomiale logistische regressie in SPSS onder Analyze -> Regression 
 ## Hoe voer ik multinomiale logistische regressie uit in [R](Statistische-software#r)?
 
 In [R](Statistische-software#r) kun je voor het uitvoeren van een multinomiale logistische regressie bijvoorbeeld gebruik maken van de functie 'multinom' in de package 'nnet'.
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

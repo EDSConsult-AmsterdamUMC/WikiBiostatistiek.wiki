@@ -1,7 +1,5 @@
 # Intraclass correlatie coefficient
 
-Read this page in [English](Intraclass-correlatie-coefficient-EN).
-
 > **Auteur:** dr. ir. N. van Geloven  
 > **Co-auteur:** Prof.dr. P.M.M. Bossuyt
 
@@ -110,14 +108,3 @@ Je zou kunnen zeggen dat deze twee ICC's onafhankelijk van elkaar zijn en ze dus
 - [Shrout, P. E., and J. L. Fleiss. 1979. Intraclass correlations: Uses in assessing reliability. Psychological Bulletin, 86:, 420-428.](http://www.ncbi.nlm.nih.gov/pubmed/18839484)
 - [Hallgren KA. Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial. Tutorials in quantitative methods forpsychology. 2012;8(1):23-34.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3402032/)
 - Cicchetti DV. Guidelines, criteria, and rules of thumb for evaluating normed and standardized assessment instruments in psychology. Psychological Assessment. 1994;6(4):284–290.
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

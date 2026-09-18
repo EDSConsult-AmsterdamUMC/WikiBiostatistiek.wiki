@@ -1,7 +1,5 @@
 # Statistiek rapporteren
 
-Read this page in [English](Statistiek-rapporteren-EN).
-
 > **Auteur:** dr. ir. N. van Geloven
 
 ## Inhoud
@@ -43,14 +41,3 @@ In het algemeen is afronden ok, alleen als er dan 0.00 uitkomt is onduidelijk of
 - [Writing the Empirical Journal Article, Daryl J. Bem](https://psychology.yale.edu/sites/default/files/bemempirical.pdf) - Veel nuttige adviezen over wat er in een artikel moet staan. Ook adviezen over taalgebruik/vorm en over het beantwoorden van commentaar van reviewers.
 - [Gardner MJ, Machin D, Campbell MJ, “Use of Check Lists in Assessing the Statistical Content of Medical Studies” BMJ. 1986;292:810-2](http://www.ncbi.nlm.nih.gov/pubmed/3082452)
 - [Bailar JC, Mosteller F, “Guidelines for Statistical Reporting in Articles for Medical Journals” Ann Intern Med. 1988;108:226-73](http://www.ncbi.nlm.nih.gov/pubmed/3341656)
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

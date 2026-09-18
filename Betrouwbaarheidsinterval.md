@@ -1,7 +1,5 @@
 # Betrouwbaarheidsinterval
 
-Read this page in [English](Betrouwbaarheidsinterval-EN).
-
 > **Auteur:** dr. ir. N. van Geloven
 
 ## Inhoud
@@ -92,14 +90,3 @@ Let wel op welk verschil je precies schat. Déze Hodges-Lehmann procedure schat 
 - [Douglas G. Altman, J Martin Bland, Statistical Notes, Standard deviations and standard errors, BMJ 2005;331:903](http://www.bmj.com/cgi/reprint/331/7521/903)
 - [OpenEpi](http://www.openepi.com) Dean AG, Sullivan KM, Soe MM. OpenEpi: Open Source Epidemiologic Statistics for Public Health, Version 2.3.1. www.OpenEpi.com, updated 2011/23/06, accessed 2011/11/28.
 - [Bonett DG, Price RM. Confidence intervals for a ratio of binomial proportions based on paired data. Stat Med. 2006 Sep 15;25(17):3039-47.](http://www.ncbi.nlm.nih.gov/pubmed/16345058)
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

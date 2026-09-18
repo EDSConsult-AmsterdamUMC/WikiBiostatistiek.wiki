@@ -1,7 +1,5 @@
 # Lineaire regressie
 
-Read this page in [English](Lineaire-regressie-EN).
-
 > **Auteur:** prof dr R.J. de Haan
 
 ## Inhoud
@@ -359,14 +357,3 @@ Kijk eens in [dit artikel van Vickers en Altman (Statistical Notes BMJ 2001)](ht
 ## Aanvullende bronnen
 
 [Course material on interaction and effect modification](https://isqr.uni-freiburg.de/reginmed2011/interaction.pdf) from the web based distance learning course - Regression Models as a Tool in Medical Research - International School of Quantitative Research, University of Freiburg.
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

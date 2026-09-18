@@ -1,7 +1,5 @@
 # Cursusmateriaal
 
-Read this page in [English](Cursusmateriaal-EN).
-
 ## Biostatistiek op het internet
 
 Op de volgende pagina's vind je betrouwbaar materiaal om zelf meer te leren over biostatistiek.
@@ -24,14 +22,3 @@ Op de volgende pagina's vind je betrouwbaar materiaal om zelf meer te leren over
 - [NIHES](http://nihes.nl/) - De NIHES (Netherlands Institute for Health Sciences) biedt opleidingen en cursussen aan op het gebied van biostatistiek en epidemiologie. Het AMC participeert in deze alliantie, de meeste activiteiten worden georganiseerd vanuit het Erasmus MC.
 - [Cochrane Netherlands](http://netherlands.cochrane.org/) verzorgt scholing over evidence based medicine, systematische reviews en meta-analyse.
 - [Elevate Health](https://elevatehealth.eu/courses) biedt in samenwerking met de Universiteit Utrecht en het UMCU cursussen epidemiologie en statistiek via e-learning en blended learning aan.
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

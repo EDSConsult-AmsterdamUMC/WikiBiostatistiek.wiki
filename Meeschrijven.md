@@ -1,7 +1,5 @@
 # Meeschrijven
 
-Read this page in [English](Meeschrijven-EN).
-
 
 ## Inhoud
 

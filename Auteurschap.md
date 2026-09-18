@@ -1,7 +1,5 @@
 # Auteurschap
 
-Read this page in [English](Auteurschap-EN).
-
 Alle [tekstuele bijdragen](Meeschrijven) op deze wiki zijn te volgen via de 'Geschiedenis' pagina's. Daarop staat per aanpassing de gebruikersnaam van degene die de wijziging gemaakt heeft. Naast deze functie die standaard gegenereerd wordt door [Mediawiki](http://www.mediawiki.org), worden er per pagina ook auteurs vermeld. 
 
 De wiki biostatistiek hanteert verschillende rollen:
@@ -9,14 +7,3 @@ De wiki biostatistiek hanteert verschillende rollen:
 ;Auteur: De hoofdauteur van de pagina. De persoon die het typewerk heeft gedaan en substantieel heeft bijgedragen aan de pagina. 
 ;Co-auteur(s): Gebruikers die belangrijke verbeteringen hebben gemaakt aan de pagina of de pagina hebben gecontroleerd op juistheid. 
 ;Moderator: Alle pagina's van de wiki biostatistiek worden gemodereerd door een statisticus van de afdeling [Epidemiology and Data Science (EDS)](https://www.vumc.nl/research/overzicht/epidemiologie-en-data-science-eds.htm) van [Amsterdam UMC](http://www.amc.nl/). De moderator is verantwoordelijk voor het controleren van de aanpassingen aan de pagina's en kan een wijziging al dan niet goedkeuren. Het [schrijven](Meeschrijven) op de pagina's is beperkt tot gebruikers met inloggegevens. Op deze manier proberen we het niveau van de pagina's hoog te houden. De moderator controleert alle aanpassingen, maar foutieve informatie kan nooit 100% vermeden worden. Zie ook onze [disclaimer](General-disclaimer). In technische termen heeft de moderator het gebruikersniveau van 'bureaucrat'.
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

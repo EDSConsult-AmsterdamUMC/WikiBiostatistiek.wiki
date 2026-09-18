@@ -1,7 +1,5 @@
 # Statistische software
 
-Read this page in [English](Statistische-software-EN).
-
 > **Auteur:** dr. ir. N van Geloven
 
 ## Inhoud
@@ -69,14 +67,3 @@ Binnen de algemene statistiekpakketten zijn er meerdere opties voor het uitvoere
 Naast de algemene statistiekpakketten is Review Manager (RevMan) een veelgebruikte optie. RevMan is ontworpen om een Cochrane Review te schrijven en faciliteert (als enige in dit rijtje) zowel data-extractie als verschillende typen meta-analyses. De (offline) desktopversie ([RevMan 5](https://community.cochrane.org/news/what-you-need-know-about-improvements-data-management-revman)) wordt echter niet langer ondersteund door Cochrane. In plaats daarvan is RevMan Web gekomen, daarvoor is een Cochrane-account nodig.
 
 Let op: Voor diagnostische meta-analyse voldoen de meta-analyseroutines in RevMan en SPSS versie 28 niet. In dat geval zijn namelijk twee uitkomstmaten relevant (bijvoorbeeld proportion true positives en proportion false positives); deze zijn afhankelijk van elkaar en wil je tegelijkertijd/binnen één model analyseren. Dergelijke geavanceerdere analyses worden wel elders aangeboden, waaronder [in SAS, R en STATA](https://methods.cochrane.org/sdt/software-meta-analysis-dta-studies) en in [op R gebaseerde (web)applicaties](http://www.nihrcrsu.org/guidance/apps/).
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

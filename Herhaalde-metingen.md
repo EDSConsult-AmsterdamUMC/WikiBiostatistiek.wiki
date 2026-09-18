@@ -1,7 +1,5 @@
 # Herhaalde metingen
 
-Read this page in [English](Herhaalde-metingen-EN).
-
 > **Auteur:** dr. ir. N van Geloven  
 > **Co-auteur:** prof. dr. A.H. Zwinderman
 
@@ -75,14 +73,3 @@ Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-c
 
 - [GLLAMM](http://www.gllamm.org/) Een familie functies (vrij te downloaden/attachen) in [Stata](Statistische-software#stata), waarbij er opties zijn voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).
 - [SuperMix](http://tigger.uic.edu/~hedeker/mix.html) Een standalone programma geschikt voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

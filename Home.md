@@ -1,5 +1,3 @@
-Read this page in [English](Home-EN).
-
 <big>**Welkom op de wiki biostatistiek van [Amsterdam UMC](https://www.amsterdamumc.org/)**</big></font>
 
 In deze wiki worden antwoorden gegeven op veel gestelde vragen over statistiek in medisch onderzoek. 

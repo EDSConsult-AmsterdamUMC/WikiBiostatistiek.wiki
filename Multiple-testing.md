@@ -1,7 +1,5 @@
 # Multiple testing
 
-Read this page in [English](Multiple-testing-EN).
-
 > **Auteur:** dr.ir. N van Geloven
 
 ## Inhoud
@@ -49,14 +47,3 @@ Een voorbeeld van een meer geavanceerde methode is de methode van Benjamini en H
 - [No adjustments are needed for multiple comparisons. Epidemiology, Rothman, K.,  Vol. 1, No. 1 (1990), pp. 43-46](http://www.jstor.org/stable/20065622) 
 - [Do multiple outcome measures require p-value adjustment? Feise, R.J., BMC Medical Research Methodology 2002, 2:8](http://www.biomedcentral.com/content/pdf/1471-2288-2-8.pdf) 
 - [Controlling the false discovery rate: a practical and powerful approach to multiple testing, Benjamini Y, Hochberg Y, Journal of the Royal Statistical Society, Series B (Methodological), Vol.57, No 1.(1995), 289-300.](http://www.stat.purdue.edu/~doerge/BIOINFORM.D/FALL06/Benjamini%20and%20Y%20FDR.pdf)
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

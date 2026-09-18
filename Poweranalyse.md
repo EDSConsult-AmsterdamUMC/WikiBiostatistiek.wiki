@@ -1,7 +1,5 @@
 # Poweranalyse
 
-Read this page in [English](Poweranalyse-EN).
-
 > **Auteur:** dr. J.M. Binnekade  
 > **Co-auteur:** dr. ir. N. van Geloven
 
@@ -350,14 +348,3 @@ Als je met andere proporties werkt, kan het nodig zijn om de optie "Exact test f
 <li id="ref-knofczynski2007">Knofczynski GT, Mundfrom D. Sample Sizes When Using Multiple Linear Regression for Prediction. Educational and Psychological Measurement. 2007 68(3). <a href="https://doi.org/10.1177/0013164407310131">DOI</a></li>
 <li id="ref-brooks2012">Brooks GP, Barcikowski RS. The PEAR Method for Sample Sizes in Multiple Linear Regression. Multiple Linear Regression Viewpoints. 2012 38(2) 1-16. <a href="http://www.glmj.org/archives/articles/Brooks_v38n2.pdf">Link</a></li>
 </ol>
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

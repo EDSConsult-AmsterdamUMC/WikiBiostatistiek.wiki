@@ -1,7 +1,5 @@
 # Meta-analyse
 
-Read this page in [English](Meta-analyse-EN).
-
 
 ## Inhoud
 
@@ -209,14 +207,3 @@ De aanwijzigen in dit artikel kunnen nuttig zijn [<a href="#ref-riley2015">9</a>
 - De [Cochrane Handbook for Systematic Reviews of Interventions](http://handbook.cochrane.org/) geeft uitgebreide informatie over het uitvoeren van een meta-analyse.
 - [Cochrane Netherlands](http://netherlands.cochrane.org/) ondersteunt auteurs van Cochrane reviews, maakt systematische reviews in opdracht, geeft  methodologisch advies, verzorgt scholing en doet wetenschappelijk onderzoek naar de methoden van evidence based medicine en systematische reviews. Ook geeft deze organisatie overzichten van [beoordelingsformulieren voor verschillende typen studies](http://netherlands.cochrane.org/beoordelingsformulieren-en-andere-downloads) en van [veelgestelde vragen](http://netherlands.cochrane.org/veelgestelde-vragen). 
 - [Wikipedia](https://en.wikipedia.org/wiki/Meta-analysis) heeft een uitgebreid artikel over meta-analyses.
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

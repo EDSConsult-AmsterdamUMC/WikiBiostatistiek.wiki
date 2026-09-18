@@ -1,7 +1,5 @@
 # Mann-Whitney U toets
 
-Read this page in [English](Mann-Whitney-U-toets-EN).
-
 > **Auteur:** dr. ir. N. van Geloven
 
 ## Inhoud
@@ -89,14 +87,3 @@ Je vindt de test in SPSS onder Analyze->Non-parametric Tests-> (Legacy Dialogs) 
 ## Referenties
 
 - [Nadim Nachar. The Mann‐Whitney U, A Test for Assessing Whether Two Independent Samples Come from the Same Distribution. Tutorials in Quantitative Methods for Psychology 2008; vol. 4(1), p. 13‐20.](http://www.tqmp.org/Content/vol04-1/p013/p013.pdf)
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

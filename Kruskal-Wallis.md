@@ -1,7 +1,5 @@
 # Kruskal Wallis
 
-Read this page in [English](Kruskal-Wallis-EN).
-
 > **Auteur:** dr. ir. N. van Geloven
 
 ## Inhoud
@@ -58,14 +56,3 @@ Ja, dat is inderdaad mogelijk. Je zou de groepen onderling (1 vs 2, 2 vs 3, 1 vs
 Je vindt de Kruskal Wallis toets in SPSS onder Analyze -> Nonparametric Tests -> (Legacy Dialogs) -> K Independent Samples of via de Analyze -> Nonparametric Tests -> Independent samples wizard.
 
 ## Referenties
-
----
-
-Terug naar het [Overzicht](Overzicht) van alle onderwerpen, of naar [Keuze toets](KEUZE-TOETS) voor hulp bij het
-kiezen van een geschikte toets of analyse. Wil je meer leren over biostatistiek? Volg de
-[AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Klopt er iets niet, of wil je
-bijdragen aan de wiki? Neem [contact](Meeschrijven) met ons op.
-
-Deze wiki biostatistiek is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC.
-Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)
-ondersteuning aanvragen.

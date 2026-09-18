@@ -1,7 +1,5 @@
 # Proporties
 
-Read this page in [English](Proporties-EN).
-
 
 ## Inhoud
 
