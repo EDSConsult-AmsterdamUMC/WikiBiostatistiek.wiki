@@ -49,13 +49,13 @@ In dit geval zijn de proporties 161/200 en 159/200 zeer vergelijkbaar en conclud
 
 ## Kan ik de McNemar gebruiken bij het vergelijken van sens en spec van twee testen uitgevoerd bij dezelfde patienten ?
 
-''Ik heb een vraag over het vergelijken van [sensitiviteit en specificiteit](Diagnostisch-onderzoek#wat-wordt-bedoeld-met-sensitiviteit-en-specificiteit) van verschillende diagnostische modaliteiten. De betreffende onderzoeker heeft van 2 verschillende modaliteiten de sens en spec bepaald bij dezelfde patienten. Is het mogelijk om deze statistisch te vergelijken om te concluderen dat de ene modaliteit beter is dan de ander? Zo ja, kan het met eenvoudige McNemar testen of moeten we iets anders doen?
+*Ik heb een vraag over het vergelijken van [sensitiviteit en specificiteit](Diagnostisch-onderzoek#wat-wordt-bedoeld-met-sensitiviteit-en-specificiteit) van verschillende diagnostische modaliteiten. De betreffende onderzoeker heeft van 2 verschillende modaliteiten de sens en spec bepaald bij dezelfde patienten. Is het mogelijk om deze statistisch te vergelijken om te concluderen dat de ene modaliteit beter is dan de ander? Zo ja, kan het met eenvoudige McNemar testen of moeten we iets anders doen?*
 
 Ja, als je selecteert op iedereen die volgens de gouden standaard positief is, dan kun je een McNemar doen om te zien of de 1 van de 2 modaliteiten meer 'true positives' geeft. Evenzo kun je selecteren op iedereen die volgens de gouden standaard negatief is en dan met een McNemar bekijken of 1 van de 2 modaliteiten meer 'true negatives' geeft.
 
 ## Kan ik bij een 0 in mijn 2x2 tabel de McNemar toets nog gebruiken?
 
-''Graag zou ik een vraag stellen over het vergelijken van twee metingen in gepaarde data (het gaat om zeer kleine patientenaantallen, wat gezien de zeldzaamheid van de ziekte helaas niet te verbeteren is). In de eerste meting bereiken 5 v/d 12 patienten de normale waarden, in de tweede soort meting 0/12. Kan ik hier uberhaupt enige statistiek op doen, bijv mcNemar test? Of zijn de getallen gewoon echt te klein? Een 2x2 tabel ziet er dus zo uit:
+*Graag zou ik een vraag stellen over het vergelijken van twee metingen in gepaarde data (het gaat om zeer kleine patientenaantallen, wat gezien de zeldzaamheid van de ziekte helaas niet te verbeteren is). In de eerste meting bereiken 5 v/d 12 patienten de normale waarden, in de tweede soort meting 0/12. Kan ik hier uberhaupt enige statistiek op doen, bijv mcNemar test? Of zijn de getallen gewoon echt te klein? Een 2x2 tabel ziet er dus zo uit:*
 
 <table>
 <tr>

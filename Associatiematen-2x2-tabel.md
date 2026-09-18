@@ -125,7 +125,7 @@ De OR kan ook gebruikt worden om te oordelen of een test beantwoordt aan een mat
 
 ## Hoe transformeer ik een OR van onder de 1 naar een OR boven de 1?
 
-''In mijn onderzoek ben ik na een regressie analyse op een odds ratio en een CI van 0.65 en 0.43-0.97 respectivelijk uitgekomen. Nu zou ik deze willen omrekenen naar een odds/CI boven de 1. Kan dat en zo ja hoe?
+*In mijn onderzoek ben ik na een regressie analyse op een odds ratio en een CI van 0.65 en 0.43-0.97 respectivelijk uitgekomen. Nu zou ik deze willen omrekenen naar een odds/CI boven de 1. Kan dat en zo ja hoe?*
 
 Om de odds ratio "de andere kant op" te krijgen, moet je de referentie categorie van de variabele veranderen. Bijvoorbeeld: als mannen vs vrouwen, waarbij vrouwen je referentie (0) is, een OR <1 geeft, dan geeft vrouwen vs mannen, waarbij mannen je referentie (0) is, een OR>1. De resulterende OR is gelijk aan de reciproke (of inverse) van de OR (1/OR).
 
@@ -133,7 +133,7 @@ NB: Het heeft geen zin bij de [diagnostische OR](Associatiematen-2x2-tabel#hoe-w
 
 ## Kan ik een OR interpreteren als een RR?
 
-''Ik heb altijd geleerd dat odds ratio's niet geïnterpreteerd mogen worden als risico's. In dit [artikel uit de Lancet](http://www.ncbi.nlm.nih.gov/pubmed/24581683), zoeken ze naar een verband tussen verpleging (aantal per patiënten / opleiding) en ziekenhuissterfte. Daar eindigen ze uiteindelijk met odds ratio's (1.068 en 0.929) waaruit ze concluderen dat het een stap ophogen van de ene een toename van 7% in mortaliteit oplevert en een toename van de andere een afname van mortaliteit oplevert van 7%. Waarom mag je hier de OR wel interpreteren als een risico waarde?
+*Ik heb altijd geleerd dat odds ratio's niet geïnterpreteerd mogen worden als risico's. In dit [artikel uit de Lancet](http://www.ncbi.nlm.nih.gov/pubmed/24581683), zoeken ze naar een verband tussen verpleging (aantal per patiënten / opleiding) en ziekenhuissterfte. Daar eindigen ze uiteindelijk met odds ratio's (1.068 en 0.929) waaruit ze concluderen dat het een stap ophogen van de ene een toename van 7% in mortaliteit oplevert en een toename van de andere een afname van mortaliteit oplevert van 7%. Waarom mag je hier de OR wel interpreteren als een risico waarde?*
 
 Je hebt gelijk, een OR van 1.068 betekent dat de odds op mortaliteit 7% hoger is en niet dat sec het risico op mortaliteet 7% hoger is. Echter, wanneer prevalentie laag is (weinig mortaliteit overall), dan zullen de OR en RR erg op elkaar gaan lijken en dan kan de OR ook gebruikt worden als een benadering voor de RR ([Cummings 2009](https://pubmed.ncbi.nlm.nih.gov/19414690/)).
 

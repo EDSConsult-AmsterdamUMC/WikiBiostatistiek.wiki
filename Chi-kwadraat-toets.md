@@ -49,13 +49,13 @@ Voorbeeld van het gebuik van de Chi-kwadraat toets:
 
 ## Hoe toets ik het verschil tussen groepen voor een 0-1-2 uitkomstmaat?
 
-''Ik heb twee groepen: allergische patienten (n=52) versus gezonde controles (n=14). Vervolgens is de groep allergische ptn onderverdeeld in 4 subgroepen, die ik wil vergelijken met elkaar en met de gezonde controles.De uitkomstmaat is uitgedrukt als mate van aankleuring op een 3-punts schaal (0= geen aankleuring, 1= enige aankleuring, 2= uitgebreide aankleuring). Welke analyse kan ik doen?
+*Ik heb twee groepen: allergische patienten (n=52) versus gezonde controles (n=14). Vervolgens is de groep allergische ptn onderverdeeld in 4 subgroepen, die ik wil vergelijken met elkaar en met de gezonde controles.De uitkomstmaat is uitgedrukt als mate van aankleuring op een 3-punts schaal (0= geen aankleuring, 1= enige aankleuring, 2= uitgebreide aankleuring). Welke analyse kan ik doen?*
 
 Voor de 3-punts schaal zou je een chi-kwadraat toets kunnen gebruiken. Dit kan zowel voor de 'overall' vergelijking over de 5(?) groepen als bij inzoomen op 2 groepen onderling. Wat je nog kunt overwegen is een chi-square test for trend te gebruiken. Hierbij kijk je naar verschillen '1 kant op', bijvoorbeeld als er bij allergische patienten 50% geen aankleuring heeft en 50% uitgebreide aankleuring en bij gezonder controles heeft 100% enige aankleuring, dan zal een gewone chi-square test hier een verschil bemerken, maar een chi-square test for trend niet omdat ie geen structureel meer of minder aankleuring ziet. Als je de chi-square test for trend ook wilt gebruiken bij de vergelijking over de 5(?) subgroepen, dan moet er ook in die subgroepen een logische ordening zitten, bijv van weinig naar veel allergisch. De uitslag van de chi-square test for trend vind je in SPSS onder 'linear by linear'.
 
 ## Hoe toets ik het verschil tussen groepen voor een uitkomstmaat op een 1-5 schaal?
 
-''Ik vind het moeilijk in te schatten of de uitkomsten van de losse vragen normaal verdeeld zijn. Alle items hebben een uitkomst op een 5-punts schaal. Welke toets kan ik gebruiken voor het vergelijken van deze items tussen de twee groepen?
+*Ik vind het moeilijk in te schatten of de uitkomsten van de losse vragen normaal verdeeld zijn. Alle items hebben een uitkomst op een 5-punts schaal. Welke toets kan ik gebruiken voor het vergelijken van deze items tussen de twee groepen?*
 
 Een uitkomstmaat die enkel de waardes 1-5 kan aannemen is niet mooi normaal verdeeld te veronderstellen. Een [Mann-Whitney U toets](Mann-Whitney-U-toets) zou kunnen, maar heeft door de weinige antwoordopties ook weinig onderscheidend vermogen. Als er voldoende aantallen in de verschillende cellen van de 2x5 tabel zijn, is het optie om voor de per item vergelijkingen (tussen 2 groepen naar ik begrijp) een chi square test for trend te doen.
 

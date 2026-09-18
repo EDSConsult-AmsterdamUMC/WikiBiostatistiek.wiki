@@ -32,7 +32,7 @@ Je kunt deze analyse uitvoeren in [R](Statistische-software) gebruik makend van 
 
 ## Hoe kan ik de gemiddelde en standaarddeviatie van een behandel- en een controlegroep poolen om de gemiddelde en standaarddeviatie van beide groepen samen te krijgen?
 
-''Voor een review wil ik voor een overzicht van de geconcludeerde artikelen de gemiddelde en standaarddeviatie van de gehele studie populatie beschrijven. In de artikelen staat echter vaak een aparte gemiddelde en standaarddeviatie voor de behandel- en een voor de controlegroep. Hoe kan ik hiermee een gemiddelde en standaarddeviatie van de gehele studiepopulatie berekenen?
+*Voor een review wil ik voor een overzicht van de geconcludeerde artikelen de gemiddelde en standaarddeviatie van de gehele studie populatie beschrijven. In de artikelen staat echter vaak een aparte gemiddelde en standaarddeviatie voor de behandel- en een voor de controlegroep. Hoe kan ik hiermee een gemiddelde en standaarddeviatie van de gehele studiepopulatie berekenen?*
 
 Stel we noemen de gemiddelde en standaarddeviatie van de controlegroep $m_1$ en $s_1$ en de mean en standaarddeviatie van de behandelgroep $m_2$ en $s_2$. Zeg dat de controle groep $n_1$ patiënten bevat en de behandelgroep $n_2$. De gemiddelde van de twee groepen samen $m$ is dan simpel een gewogen gemiddelde van de twee gemiddelden:
 
@@ -46,7 +46,7 @@ Tenslotte kan je de standard deviatie van beide groepen samen, $s$ krijgen door 
 
 ## Hoe kan ik twee gepaarde gemiddeldes beschreven in verschillende studies vergelijken?
 
-''Voor een systematic review over een bepaalde chirurgische ingreep heb ik data verzameld uit 5 publicaties. Door deze ingreep neemt de hypertrofie, uitgedrukt in gram, een continue variabele af. In deze 5 studies is de gemiddeld preoperatieve hypertrofie bekend met een standaarddeviatie. Ook de gemiddelde hypertrofie na follow-up is bekend, ook met standaarddeviatie. Alle studies laten een afname in de gemiddelde hypertrofie zien na de ingreep. Nu vragen wij ons af of het mogelijk is om aan te geven of de afname significant is. Ik denk dat ik de ruwe data zou moeten hebben zodat ik een [paired t-test](T-toets#gepaarde-t-toets) kan doen. De ruwe data heb ik echter niet. Hoe kan ik de afname gerapporteerd in de verschillende studies testen?
+*Voor een systematic review over een bepaalde chirurgische ingreep heb ik data verzameld uit 5 publicaties. Door deze ingreep neemt de hypertrofie, uitgedrukt in gram, een continue variabele af. In deze 5 studies is de gemiddeld preoperatieve hypertrofie bekend met een standaarddeviatie. Ook de gemiddelde hypertrofie na follow-up is bekend, ook met standaarddeviatie. Alle studies laten een afname in de gemiddelde hypertrofie zien na de ingreep. Nu vragen wij ons af of het mogelijk is om aan te geven of de afname significant is. Ik denk dat ik de ruwe data zou moeten hebben zodat ik een [paired t-test](T-toets#gepaarde-t-toets) kan doen. De ruwe data heb ik echter niet. Hoe kan ik de afname gerapporteerd in de verschillende studies testen?*
 
 Om hier een formele toets op te kunnen doen, is er naast de gemiddelde + sd preoperatief en na follow up inderdaad nog extra informatie nodig. Door het gepaarde design heb je gegevens nodig over de mate van correlatie tussen de voor en de nameting. Je zou dat af kunnen leiden als de artikelen bovenop de genoemde mean en sd’s nog een van de volgende zaken vermelden:
 

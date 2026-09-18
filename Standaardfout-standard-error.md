@@ -6,7 +6,7 @@ De standaardfout van een schatting geeft de precisie van die schatting weer. De 
 
 ## Hoe bereken ik de SE van een procentuele toename?
 
-''Ik heb in een controlegroep (1) en een interventiegroep (2) een mean en SE. Als samenvattende maat bereken ik de procentuele toename in de interventiegroep t.o.v. de controlegroep: (mean_2 - mean_1) / mean_1 * 100%. Hoe kan ik een SE berekenen van deze percentuele toename?
+*Ik heb in een controlegroep (1) en een interventiegroep (2) een mean en SE. Als samenvattende maat bereken ik de procentuele toename in de interventiegroep t.o.v. de controlegroep: (mean_2 - mean_1) / mean_1 * 100%. Hoe kan ik een SE berekenen van deze percentuele toename?*
 
 Het is niet gebruikelijk om een SE te berekenen op deze 'procentuele' schaal ([relatieve verandering](https://en.wikipedia.org/wiki/Relative_change#Percentage_change)). Reden hiervoor is dat als je bijvoorbeeld een 30% decrease zou hebben met een SE van 20%, je bij het doorrekenen naar een 95% [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) op 'rare' negatieve percentages (30% +/- 1,95*20%) uit zou komen. In het algemeen gebruik je de SE op een schaal waar je met redelijkheid kunt aannemen dat een normale verdeling geldt (om dezelfde reden wordt er bijvoorbeeld bij [logistische regressie](Logistische-regressie) de SE vermeld bij de regressiecoëfficiënten en niet bij de odds ratio). Je kunt wel de SE berekenen op een getransformeerde schaal. In het bijzonder zou je hier de natuurlijk logaritme van de fold increase (de ratio van de twee gemiddelden) kunnen gebruiken:
 

@@ -43,7 +43,7 @@ Voorbeeld van het gebruik van de Wilcoxon signed-rank toets:
 
 ## Kan ik met de Wilcoxon signed-rank test twee visualisatiemethodes met elkaar vergelijken?
 
-''In het onderzoek heb ik bij 73 patiënten 2 verschillende methoden gebruikt om tumoren te visualiseren tijdens de operatie. Ik wil onderzoeken of methode 1 afwijkende/verdachte plekken beter kan visualiseren dan methode 2. Daarom wil ik berekenen of methode 1 significant meer plekken visualiseert dan methode 2. Mijn voorstel is dat we dit doen middels de Wilcoxon signed-rank test. Is dit de juiste test hiervoor?
+*In het onderzoek heb ik bij 73 patiënten 2 verschillende methoden gebruikt om tumoren te visualiseren tijdens de operatie. Ik wil onderzoeken of methode 1 afwijkende/verdachte plekken beter kan visualiseren dan methode 2. Daarom wil ik berekenen of methode 1 significant meer plekken visualiseert dan methode 2. Mijn voorstel is dat we dit doen middels de Wilcoxon signed-rank test. Is dit de juiste test hiervoor?*
 
 Begrijp ik goed dat je bij iedere patiënt beide visualisatiemethoden gebruikt hebt en dus gepaarde waarnemingen hebt? De Wilcoxon signed-rank test klinkt dan als een goede optie om de gemeten tumoren met elkaar te vergelijken. Je vergelijkt dan eigenlijk de mediane aantallen tumoren per patiënt (i.p.v. het gemiddelde zoals bij een t-toets).
 

@@ -15,20 +15,20 @@
 
 ## Moet ik de gemiddelden of de medianen van mijn data weergeven?
 
-''We hebben gekeken naar het verschil in doorlooptijden van de polikliniek in twee centra. Deze tijden waren niet normaal verdeeld, dus hebben we de waarden als mediaan [25ste–75ste percentiel] vermeld en de Mann-Whitney test gedaan om de verschillen tussen de centra te testen. Een reviewer vraagt nu echter om weergave van de gemiddelde doorlooptijden. Is het zinvol de waarden om te zetten naar mean?
+*We hebben gekeken naar het verschil in doorlooptijden van de polikliniek in twee centra. Deze tijden waren niet normaal verdeeld, dus hebben we de waarden als mediaan [25ste–75ste percentiel] vermeld en de Mann-Whitney test gedaan om de verschillen tussen de centra te testen. Een reviewer vraagt nu echter om weergave van de gemiddelde doorlooptijden. Is het zinvol de waarden om te zetten naar mean?*
 
 Met niet-normaal verdeelde data is het inderdaad gebruikelijk om medianen te geven en niet-parametrische toetsen te gebruiken, dus dat hebben jullie prima gedaan. Volgens de reviewer is het duidelijker wanneer jullie gemiddelden geven en de data transformeren. Transformeren is mijns inziens niet wenselijk. Dit doe je eigenlijk alleen maar om in staat te zijn om parametriche testen uit te voeren (zoals regressie of t-test). De data die je krijgt na transformern zijn ook moeilijk om te 
 interpreteren (wat moet je voorstellen van een gemiddelde van de logaritme van de tijd?). Om aan de reviewer's wensen toe te komen, kun je naast de mediane waarden ook de gemiddelden weergeven.
 
 ## Gemiddelde of mediaan als ene groep wel normaal verdeeld is en andere niet?
 
-''In mijn studie vergelijk ik een patiëntengroep met een controlegroep. In m’n tabel 1 vergelijk ik de klinische eigenschappen van de groepen. Daarbij heb ik de normaal verdeelde parameters in mean + SD gegeven, en de niet normaal verdeelde parameters in median + IQR. O.a. de leeftijd van de patiëntengroep is echter niet normaal verdeeld, terwijl de leeftijd van de controlegroep wel normaal verdeeld is; ik zou dus de een in mean moeten geven, en de ander in median. Lezers kunnen daardoor de waarden niet in één oogopslag met elkaar vergelijken. Zou ik in dit geval beter allebei in median moeten uitdrukken, of toch één mean en één median?
+*In mijn studie vergelijk ik een patiëntengroep met een controlegroep. In m’n tabel 1 vergelijk ik de klinische eigenschappen van de groepen. Daarbij heb ik de normaal verdeelde parameters in mean + SD gegeven, en de niet normaal verdeelde parameters in median + IQR. O.a. de leeftijd van de patiëntengroep is echter niet normaal verdeeld, terwijl de leeftijd van de controlegroep wel normaal verdeeld is; ik zou dus de een in mean moeten geven, en de ander in median. Lezers kunnen daardoor de waarden niet in één oogopslag met elkaar vergelijken. Zou ik in dit geval beter allebei in median moeten uitdrukken, of toch één mean en één median?*
 
 Ik raad je aan beide groepen met dezelfde descriptieve maten te beschrijven. Zoals je zelf al schrijft kun je anders niet goed vergelijken. Als voor een van de groepen geldt dat het weergeven van mean en sd geen goede weergave is van waar de meeste waardes zich bevinden, dan zou ik beide groepen met median en IQR beschrijven.
 
 ## Hoe bereken ik de standard error van de mediaan?
 
-''Als je (vanwege niet normale verdeling) data weergeeft als median, en je wil daar een SE bijzetten, is dat dan de SE van de mean of moet dat dan altijd van de median zijn? Indien het dan de SE van de median moet zijn, hoe kan je dat bepalen? Welke handelingen in SPSS moet ik dan doen om deze data te verkrijgen (by explore namelijk alleen SE van mean weergegeven)?
+*Als je (vanwege niet normale verdeling) data weergeeft als median, en je wil daar een SE bijzetten, is dat dan de SE van de mean of moet dat dan altijd van de median zijn? Indien het dan de SE van de median moet zijn, hoe kan je dat bepalen? Welke handelingen in SPSS moet ik dan doen om deze data te verkrijgen (by explore namelijk alleen SE van mean weergegeven)?*
 
 Als de data weergegeven wordt mbv medianen, dan zou het vreemd zijn daar een se van de mean bij te zetten. Vaak zie je bij beschrijvingen van data de volgende notaties:
 
@@ -52,13 +52,13 @@ Je kunt dus of kiezen voor een van bovenstaande alternatieve beschrijvingen, of 
 
 ## Hoe bereken ik een 95% betrouwbaarheidsinterval rondom een geometrisch gemiddelde?
 
-''Ik moet het geometrisch gemiddelde met 95% [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) (confidence interval - CI) berekenen van een heleboel waarden van CRP. Nu heb ik de variabele ln(CRP) aangemaakt en daar het gemiddelde van berekend. Nu begrepen dat ik e^(dat getal) moet doen om het geometrisch gemiddelde te krijgen. Alleen nu weet ik niet hoe ik daar een 95% CI bij krijg. 
+*Ik moet het geometrisch gemiddelde met 95% [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) (confidence interval - CI) berekenen van een heleboel waarden van CRP. Nu heb ik de variabele ln(CRP) aangemaakt en daar het gemiddelde van berekend. Nu begrepen dat ik e^(dat getal) moet doen om het geometrisch gemiddelde te krijgen. Alleen nu weet ik niet hoe ik daar een 95% CI bij krijg.* 
 
 De makkelijkste manier is om eerst een 95% CI te maken van de ln(CRP) variabele en die grenzen weer terug te transformeren met de e^(die grens) regel.
 
 ## Hoe beschrijf ik het beste een kleine dataset?
 
-''Ik heb 5 metingen van spina bifida patienten, vier van dwarslaesiepatienten en 5  van controlebiopten. Hoe kan ik de data het beste beschrijven? Ik speel met ideeën, om bijvoorbeeld de mediaan en range per groep te gebruiken maar weet niet of dit zinvol is. 
+*Ik heb 5 metingen van spina bifida patienten, vier van dwarslaesiepatienten en 5  van controlebiopten. Hoe kan ik de data het beste beschrijven? Ik speel met ideeën, om bijvoorbeeld de mediaan en range per groep te gebruiken maar weet niet of dit zinvol is.* 
 
 Als je de data apart per groep wilt beschrijven, dan heb je te maken met kleine groepen (5-4-5). Bij dergelijke kleine aantallen is een standaarddeviatie doorgaans niet zo betrouwbaar. Het lijkt dus inderdaad gepast om op andere maat de spreiding in de data te beschrijven, bijv met een range. Het centrum van de data kun je indien de data redelijk symmetrisch is met een gemiddelde beschrijven, of zoals je voorstelt met mediaan. De mediaan van 4 getallen is wel iets lastiger te kiezen (vaak wordt gekozen voor het gemiddelde van de middelste twee getallen). 
 
@@ -66,7 +66,7 @@ Met deze aanpak gebruik je 3 maten (laagste waarde, mean of median, hoogste waar
 
 ## Hoe beschrijf ik het beste mijn observaties op een 5-punts likertschaal?
 
-''Ik heb 5-punts likertvragen in een vragenlijst gebruikt en de beste manier om die te verwerken is mediaan + IQR (iig geen gemiddelde). Als ik dit nu echter opschrijf ziet dit er niet uit (Bv, mediaan is 3, IQR 1, het blijft erg abstract), en overweeg ik om simpelweg de percentages uit te schrijven en er een tabel bij te voegen. Kunt u mij nog adviezen hierover geven?
+*Ik heb 5-punts likertvragen in een vragenlijst gebruikt en de beste manier om die te verwerken is mediaan + IQR (iig geen gemiddelde). Als ik dit nu echter opschrijf ziet dit er niet uit (Bv, mediaan is 3, IQR 1, het blijft erg abstract), en overweeg ik om simpelweg de percentages uit te schrijven en er een tabel bij te voegen. Kunt u mij nog adviezen hierover geven?*
 
 Als je er ruimte voor hebt, is het uitschrijven van de percentages per categorie zeker een goede manier om de data volledig te beschrijven. Als je voor median + IQR gaat, kun je ook ipv alleen de breedte van de IQR, de twee grenzen van de IQR aangeven, bijv mediaan 3, IQR (2-4). Soms wordt met de range alleen de afstand tussen Q3 en Q1 bedoeld, soms de beschrijving van Q1 en Q3 zelf, die tweede versie zie ik wat vaker gebruikt worden.
 

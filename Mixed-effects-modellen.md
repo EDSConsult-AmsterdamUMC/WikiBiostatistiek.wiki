@@ -59,13 +59,13 @@ Een [GEE](https://en.wikipedia.org/wiki/Generalized_estimating_equation), ook we
 
 ## Hoe analyseer ik met een mixed model een effect in de tijd?
 
-''Ik onderzoek een groep patiënten die een operatie hebben ondergaan. We zijn geïnteresseerd in de pijnscore (VAS) op verschillende tijdsmomenten na de operatie. De verwachting is (uiteraard) dat de pijn direct na de operatie heviger is dan bijv. 3 maanden daarna (dit klopt ook als je de data in een staafdiagram zet). In eerste instantie heb ik de [repeated measures ANOVA](Repeated-measures-ANOVA) gebruikt om te analyseren of de pijn significant verandert in de tijd. Maar, omdat ik een aantal missing data heb, heb ik ook geprobeerd een mixed models analyse (hier mijn [syntax](https://wikistatistiek.amc.nl/index.php/File:voorbeeld_mixed_model_spss.doc)) te doen. Mijn vragen hierover:  
+*Ik onderzoek een groep patiënten die een operatie hebben ondergaan. We zijn geïnteresseerd in de pijnscore (VAS) op verschillende tijdsmomenten na de operatie. De verwachting is (uiteraard) dat de pijn direct na de operatie heviger is dan bijv. 3 maanden daarna (dit klopt ook als je de data in een staafdiagram zet). In eerste instantie heb ik de [repeated measures ANOVA](Repeated-measures-ANOVA) gebruikt om te analyseren of de pijn significant verandert in de tijd. Maar, omdat ik een aantal missing data heb, heb ik ook geprobeerd een mixed models analyse (hier mijn [syntax](https://wikistatistiek.amc.nl/index.php/File:voorbeeld_mixed_model_spss.doc)) te doen. Mijn vragen hierover:*  
 
-''1. Heb ik de juiste covariantiestructuur gebruikt? (nl. AR1)
+*1. Heb ik de juiste covariantiestructuur gebruikt? (nl. AR1)*
 
-''2. Ik heb 'tijd' als fixed effect genomen omdat de afname van de VAS op specifieke tijdsmomenten gebeurde, klopt dat?
+*2. Ik heb 'tijd' als fixed effect genomen omdat de afname van de VAS op specifieke tijdsmomenten gebeurde, klopt dat?*
 
-''3. Hoe geef je de resultaten van deze mixed analyse weer?
+*3. Hoe geef je de resultaten van deze mixed analyse weer?*
 
 1. Of AR(1) de beste is is niet zo te zeggen, dat hangt af van de correlatie tussen de tijdsmomenten in jouw data. Je kunt bijvoorbeeld alle mogelijke structuren draaien en dan degene met de kleinste AIC te kiezen (smaller is better zoals er ook onder staat). 
 
@@ -75,7 +75,7 @@ Een [GEE](https://en.wikipedia.org/wiki/Generalized_estimating_equation), ook we
 
 ## Hoe wordt gebruikelijk een linear mixed model gerapporteerd in een artikel?
 
-''Het valt me op dat hier maar weinig over te vinden is op Pubmed, en als er al wat is, is het heel wisselend. Ik heb bijvoorbeeld een artikel gevonden waarin ze alleen maar de Beta coefficient met bijbehorende p-waarde geven. Maar ik wil toch graag ook wel de mean (±SD) weergeven. Is het gebruikelijk dat per cluster te doen? Of bijvoorbeeld toch een mean (±SD) per groep?
+*Het valt me op dat hier maar weinig over te vinden is op Pubmed, en als er al wat is, is het heel wisselend. Ik heb bijvoorbeeld een artikel gevonden waarin ze alleen maar de Beta coefficient met bijbehorende p-waarde geven. Maar ik wil toch graag ook wel de mean (±SD) weergeven. Is het gebruikelijk dat per cluster te doen? Of bijvoorbeeld toch een mean (±SD) per groep?*
 
 Je zou de ruwe data (mean +sd) kunnen presenteren voor iedere groep. Hier is de (cluster)correctie van het mixed model echter nog niet in meegenomen. Alternatief kun je de estimated marginal means (+ conf interval) uit het model per groep rapporteren, deze zijn 'gecorrigeerd' voor de clusters/correlaties. Deze kun je ook opvragen in SPSS.
 
@@ -87,7 +87,7 @@ Je zou de ruwe data (mean +sd) kunnen presenteren voor iedere groep. Hier is de 
 
 ## Wat is het verschil tussen een mixed model en een GEE-model?
 
-''Ik heb een mixed model gebruikt omdat ik wil corrigeren voor de familieverbanden tussen mijn patiënten. In een paper met een soortgelijke analyse zie ik echter dat er een GEE-model is gebruikt. Welke moet ik hebben en wat is het verschil?
+*Ik heb een mixed model gebruikt omdat ik wil corrigeren voor de familieverbanden tussen mijn patiënten. In een paper met een soortgelijke analyse zie ik echter dat er een GEE-model is gebruikt. Welke moet ik hebben en wat is het verschil?*
 
 Beide modellen, een mixed model en een GEE-model, kunnen corrigeren voor familieverbanden (of andere herhaalde metingenstructuren). Een GEE (generalized estimation equations), ook wel marginaal model genoemd, negeert de correlaties tussen de herhaalde metingen in dezelfde familie, maar corrigeert de [standaardfouten](Standaardfout-standard-error) van de regressiecoëfficiënten door robuuste [standaardfouten](Standaardfout-standard-error) te berekenen. Een mixed model, ook wel conditioneel model of random-effects model genoemd, modelleert de correlaties tussen de herhaalde metingen in dezelfde familie door een random effect voor (de variatie tussen) families in het model te includeren. De herhaalde metingen in een familie hebben die random-effects parameter gezamenlijk en dat maakt dat die metingen correleren. 
 

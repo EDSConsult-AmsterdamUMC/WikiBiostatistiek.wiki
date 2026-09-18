@@ -49,7 +49,7 @@ Voorbeeld van het gebruik van de Friedman-toets:
 
 ## Hoe analyseer ik mijn patiënten waarbij ik op 12 tijdspunten glucosewaarden heb gemeten?
 
-''Voor een kleine studie hebben we op 12 tijdspunten glucosewaarden afgenomen bij 9 patiënten die we nu willen analyseren. Ik probeer dit te doen met de GLM - repeated measurements-procedure in SPSS (repeated measurements ANOVA). Is dit juist en zo niet: welke test is de meeste geschikte?
+*Voor een kleine studie hebben we op 12 tijdspunten glucosewaarden afgenomen bij 9 patiënten die we nu willen analyseren. Ik probeer dit te doen met de GLM - repeated measurements-procedure in SPSS (repeated measurements ANOVA). Is dit juist en zo niet: welke test is de meeste geschikte?*
 
 Als je alleen geïnteresseerd bent in of de glucosewaarden verschillen over de tijdstippen, is de GLM-aanpak niet noodzakelijk. Mede gezien het kleine aantal patiënten zou je bijvoorbeeld ook een Friedman-toets kunnen doen. Dit is een niet-parametrische test die (net als bijvoorbeeld de Mann-Whitney U-test) gebaseerd is op de ranks van de data. Ik citeer uit de help-functie van SPSS:
 

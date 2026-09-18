@@ -2,7 +2,7 @@
 
 ## Hoe vergelijk ik proporties over drie gepaarde niveaus?
 
-''We hebben in ons onderzoek gekeken naar de aanwezigheid van een bepaald type cellen in biopten genomen uit verschillende gebieden van de slokdarm. Bij iedere patiënt hebben we drie biopten genomen (uit ieder gebied 1). De uitkomst van de biopten is dichotoom (wel of geen aanwezigheid van het celtype). De uitkomst was als in de tabel. Hoe test ik of er verschil is over de drie gebieden?
+*We hebben in ons onderzoek gekeken naar de aanwezigheid van een bepaald type cellen in biopten genomen uit verschillende gebieden van de slokdarm. Bij iedere patiënt hebben we drie biopten genomen (uit ieder gebied 1). De uitkomst van de biopten is dichotoom (wel of geen aanwezigheid van het celtype). De uitkomst was als in de tabel. Hoe test ik of er verschil is over de drie gebieden?*
 
 <table>
 <tr>

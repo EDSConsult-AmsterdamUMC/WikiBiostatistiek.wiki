@@ -112,25 +112,25 @@ Bij voorspellend onderzoek is datagedreven selecteren van variabelen wel degelij
 
 ## Hoe kies ik welke variabelen ik meeneem in mijn multivariabele model?
 
-''Ik heb 90 patiënten waarbij ik baseline parameters heb verzameld (9 lab parameters en 13 klinische parameters). Met een non-parameterische test heb ik gevonden dat 1 lab parameter en enkele klinische parameters verschillend zijn tussen beide uitkomst groepen (=diagnose wel/niet na 2 jaar). Nu wilde ik kijken welke parameters het beste voorspellend zijn voor uitkomst. Ik heb backward logistische regressie gedaan met de parameters die eerder een significant verschil lieten zien, maar ik weet niet zeker of dit de beste keuze is. Mogelijk moet het anders of moeten er meer parameters in of moeten parameters gecombineerd worden?
+*Ik heb 90 patiënten waarbij ik baseline parameters heb verzameld (9 lab parameters en 13 klinische parameters). Met een non-parameterische test heb ik gevonden dat 1 lab parameter en enkele klinische parameters verschillend zijn tussen beide uitkomst groepen (=diagnose wel/niet na 2 jaar). Nu wilde ik kijken welke parameters het beste voorspellend zijn voor uitkomst. Ik heb backward logistische regressie gedaan met de parameters die eerder een significant verschil lieten zien, maar ik weet niet zeker of dit de beste keuze is. Mogelijk moet het anders of moeten er meer parameters in of moeten parameters gecombineerd worden?*
 
 Je vraag verdient wat aanscherping, grofweg gaat het om de volgende afweging: Wil je een model maken waarmee je bij nieuwe patiënten zo goed mogelijk kunt **voorspellen** of patiënten na 2 jaar een diagnose krijgen, of wil je van elk van de gemeten baselineparameters kijken of ze **verklaren** of mensen na 2 jaar een diagnose hebben? 
 
 ## Ik heb backwards selection gebruikt - hoe interpreteer ik mijn resultaten?
 
-''Ik ben bezig met een onderzoek naar welke variabelen van invloed zijn op een tumorbiopsie-uitkomst (wel of geen diagnose). Hiervoor heb ik een aantal parameters (bijv. tumorgrootte, lokatie van de tumor, in welke mate de tumor uitstulpt etc) genomen waarvan ik verwacht dat ze van invloed zijn. Ik heb er een backward multiple regressie op los gelaten en krijg hier ook wel resultaten uit, maar weet niet zo goed hoe ik die moet interpreteren.
+*Ik ben bezig met een onderzoek naar welke variabelen van invloed zijn op een tumorbiopsie-uitkomst (wel of geen diagnose). Hiervoor heb ik een aantal parameters (bijv. tumorgrootte, lokatie van de tumor, in welke mate de tumor uitstulpt etc) genomen waarvan ik verwacht dat ze van invloed zijn. Ik heb er een backward multiple regressie op los gelaten en krijg hier ook wel resultaten uit, maar weet niet zo goed hoe ik die moet interpreteren.*
 
 Als ik het goed begrijp gebruik je observationele data om een reeks verklarende onderzoeksvragen te beantwoorden. Datagedreven selectie leent zich daar in principe niet voor, je wilt in dat geval zélf - voor elk van de te onderzoeken parameters - bepalen hoe je *minimal sufficient adjustment set* eruit ziet.
 
 ## Hoe kan ik het best mijn variabelen selecteren, dmv handmatige selectie of met een automatische procedure?
 
-''Er zijn verschillende methode voor het doen van een multivariabele regressie. Ik wil een backwards selectiestrategie aanhouden. Wat is aan te raden? Een handmatig procedure met enter selection, waar bij je handmatig de variabele met de hoogste p-waarde verwijdert tot er een set variabelen overblijft die allemaal significant zijn, of een automatische backward procedure?
+*Er zijn verschillende methode voor het doen van een multivariabele regressie. Ik wil een backwards selectiestrategie aanhouden. Wat is aan te raden? Een handmatig procedure met enter selection, waar bij je handmatig de variabele met de hoogste p-waarde verwijdert tot er een set variabelen overblijft die allemaal significant zijn, of een automatische backward procedure?*
 
 Dat hangt totaal af van het doel dat je ermee voor ogen hebt. Houd er rekening mee dat datagedreven selectiemethodes in principe niet goed samengaan met inferentie, met andere woorden dat je na een dergeljke procedure weinig meer kunt met p-waarden en standaardfouten. 
 
 ## Hoe rapporteer ik de resultaten van mijn multivariabele model?
 
-''Voor een vragenlijstonderzoek betreffende kwaliteit van leven heb ik in de analyse lineaire regressie gedaan met forward selection. In het uiteindelijke model zijn er variabelen met een niet-significante p-waarde. Als je een tabel maakt van de variabelen in het uiteindelijke model, zouden jullie die dan sorteren op grootte van de beta, op significantie van de p-waarde of op grootte van de verklaarde variantie? Of zouden jullie gewoon de output van SPSS overnemen?
+*Voor een vragenlijstonderzoek betreffende kwaliteit van leven heb ik in de analyse lineaire regressie gedaan met forward selection. In het uiteindelijke model zijn er variabelen met een niet-significante p-waarde. Als je een tabel maakt van de variabelen in het uiteindelijke model, zouden jullie die dan sorteren op grootte van de beta, op significantie van de p-waarde of op grootte van de verklaarde variantie? Of zouden jullie gewoon de output van SPSS overnemen?*
 
 P-waarden en standaardfouten zijn - bot gezegd - waardeloos na een dergelijke automatische selectieprocedure <cite>[Babyak2004]</cite>. Mocht je toch de beta's willen rapporteren: Er zijn geen vaste regels voor de volgorde waarin je variabelen in een tabel zet. Er zou bijvoorbeeld hiërarchie in de variabelen kunnen zitten, of chronologische volgorde (bijvoorbeeld eerst leeftijd en geslacht en pas later de invloed van roken oid). Het is wel helder om alle variabelen van je uiteindelijke model (dus ook niet significante) te laten zien, dan kan een lezer zien naast welke andere voorspellers de variabelen beoordeeld zijn.
 
@@ -140,7 +140,7 @@ Dit artikel van Sullivan et al. <cite>[Sullivan2004]</cite> kan je daarbij welli
 
 ## Hoe selecteer ik mbv univariabele regressiefactoren voor in een multivariabele regressie?
 
-''Wij analyseren de verschillen in uitkomst (success rate) tussen twee operaties. We hebben eerst een aantal factoren los getest op invloed op success rate. Daarna de significante factoren overgebracht naar een multivariabele logistische regressie. Is dit een goede methodiek? 
+*Wij analyseren de verschillen in uitkomst (success rate) tussen twee operaties. We hebben eerst een aantal factoren los getest op invloed op success rate. Daarna de significante factoren overgebracht naar een multivariabele logistische regressie. Is dit een goede methodiek?* 
 
 Bij dergelijke 'univariabele preselectie' is het methodologisch te prefereren om niet alleen variabelen die significant zijn in de univariabele analyse door te schuiven naar multivariabele, maar daarbij een meer coulante p-waarde aan te houden (bijv variabelen met univariabele p<0.20 of zelfs p<0.50 (Steyerberg volgens Babyak)).
 
@@ -152,7 +152,7 @@ Steyerberg heeft voor het maken van voorspellende modellen een zeer nuttige en o
 
 ## Er is overlap tussen twee van onze voorspellers, mogen deze samen in een multivariabel model?
 
-''We zijn op zoek naar voorspellende factoren voor het optreden van hepatitis A. We hebben verschillende factoren univariaat getoetst (leeftijd, geslacht, comorbiditeit, etc). Nu vonden we in de univariate analyse dat "man" vs. "vrouw" positief geassocieerd was met de uitkomstmaat en dat "comorbiditeit" negatief geassocieerd was (getoetst met een [Chi-kwadraat toets](Chi-kwadraat-toets)). In de groep "zonder comborbiditeit" zitten veel mannen en in de groep "met comorbiditeit" zitten veel vrouwen, er is dus enige overlap in de groepen. Is het mogelijk om beide voorspellende factoren in een multivariabele logistische regressie te stoppen, of moeten wij daarvoor eerst bv. de mate van overlap toetsen omdat het model anders instabiel wordt?
+*We zijn op zoek naar voorspellende factoren voor het optreden van hepatitis A. We hebben verschillende factoren univariaat getoetst (leeftijd, geslacht, comorbiditeit, etc). Nu vonden we in de univariate analyse dat "man" vs. "vrouw" positief geassocieerd was met de uitkomstmaat en dat "comorbiditeit" negatief geassocieerd was (getoetst met een [Chi-kwadraat toets](Chi-kwadraat-toets)). In de groep "zonder comborbiditeit" zitten veel mannen en in de groep "met comorbiditeit" zitten veel vrouwen, er is dus enige overlap in de groepen. Is het mogelijk om beide voorspellende factoren in een multivariabele logistische regressie te stoppen, of moeten wij daarvoor eerst bv. de mate van overlap toetsen omdat het model anders instabiel wordt?*
 
 Je onderzoeksvraag verdient mogelijk nog wat aanscherping. Zie [deze paragraaf](Multivariabele-regressie-voorlopig#let-op-vaak-is-verklaren-wel-degelijk-het-doel). Het volgende antwoord gaat ervan uit dat het gaat om het maken van een prognostisch model voor het optreden van Hepatitis A. 
 
@@ -160,13 +160,13 @@ Indien de overlap tussen twee voorspellers hoog is, dan zal het model zoals je z
 
 ## Hoe moet ik corrigeren voor baseline waardes?
 
-''Wij doen een onderzoek naar het voorspellers van fysiek functioneren na totale heup prothesen. Onze uitkomst maat van fysiek functioneren, HOOS (Hip disability and Osteoarthristis Outcome Score), drukt de functie uit op een schaal van 0-100 gemeten op de baseline en na 2 jaar. De volgende regressies met als voorspeller leeftijd en als afhankelijke variabele de HOOS zijn gedaan.
+*Wij doen een onderzoek naar het voorspellers van fysiek functioneren na totale heup prothesen. Onze uitkomst maat van fysiek functioneren, HOOS (Hip disability and Osteoarthristis Outcome Score), drukt de functie uit op een schaal van 0-100 gemeten op de baseline en na 2 jaar. De volgende regressies met als voorspeller leeftijd en als afhankelijke variabele de HOOS zijn gedaan.*
 
-- *1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
-- *2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
-- ''3. uitkomst HOOS verschil score tussen 2 jaar en baseline, predictor leeftijd (ongecorrigeerd), p-waarde voor leeftijd: 0.048
+- *1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503*
+- *2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503*
+- *3. uitkomst HOOS verschil score tussen 2 jaar en baseline, predictor leeftijd (ongecorrigeerd), p-waarde voor leeftijd: 0.048*
 
-''Zoals u ziet is er een verschil in significantie afhankelijk van de correctie voor baseline. Welke uitkomst moet ik gebruiken?
+*Zoals u ziet is er een verschil in significantie afhankelijk van de correctie voor baseline. Welke uitkomst moet ik gebruiken?*
 
 Je onderzoeksvraag verdient mogelijk nog wat aanscherping. Zie [deze paragraaf](Multivariabele-regressie-voorlopig#let-op-vaak-is-verklaren-wel-degelijk-het-doel).
 - Het gebruik van de term voorspellers, lijkt te duiden op het zo goed mogelijk willen 'voorspellen' van fysiek functioneren na totale heupprothese. 
