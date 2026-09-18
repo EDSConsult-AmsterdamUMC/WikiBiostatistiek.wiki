@@ -52,15 +52,15 @@ Binnen SPSS kun je 'loops' gebruiken om bewerkingen of hercoderingen efficiënt 
 
 *De experimenten die ik verricht, heb ik in 4 sessies opgesplitst, aangezien het niet behapbaar was alle samples in een keer te verwerken. Nu blijkt dat de vergelijkingsgroepen (verschillende diagnoses) binnen elke serie toch wel erg klein zijn en vraag ik me af of en hoe ik de data van de 4 series zou kunnen combineren.* 
 
-Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-correctie. Zie ook de referentie naar de paper van Ruijter <cite>[Ruijter2006]</cite> onderaan op deze pagina. Je kunt ook binnen een statistisch model een correctie voor de 'clustering'  binnen sessies meenemen, bijvoorbeeld door een [mixed](Herhaalde-metingen#mixed-models) model of [repeated measures ANOVA](Repeated-measures-ANOVA) te gebruiken. Je beschouwt de experimenten dan als 'herhaalde metingen' binnen een sessie.
+Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-correctie. Zie ook de referentie naar de paper van Ruijter [<a href="#ref-Ruijter2006">1</a>] onderaan op deze pagina. Je kunt ook binnen een statistisch model een correctie voor de 'clustering'  binnen sessies meenemen, bijvoorbeeld door een [mixed](Herhaalde-metingen#mixed-models) model of [repeated measures ANOVA](Repeated-measures-ANOVA) te gebruiken. Je beschouwt de experimenten dan als 'herhaalde metingen' binnen een sessie.
 
 # Referenties
 
-<biblio>
-1. Gueorguieva2004 pmid=14993119
-1. West2009 pmid=19679634
-1. Ruijter2006 pmid=16398936
-</biblio>
+<ol>
+<li id="ref-Ruijter2006">Ruijter JM et al.. Factor correction as a tool to eliminate between-session variation in replicate experiments: application to molecular biology and retrovirology. Retrovirology. 2006;3:2 <a href="https://pubmed.ncbi.nlm.nih.gov/16398936/">PMID: 16398936</a></li>
+<li id="ref-Gueorguieva2004">Gueorguieva R et al.. Move over ANOVA: progress in analyzing repeated-measures data and its reflection in papers published in the Archives of General Psychiatry. Arch Gen Psychiatry. 2004;61(3):310-7 <a href="https://pubmed.ncbi.nlm.nih.gov/14993119/">PMID: 14993119</a></li>
+<li id="ref-West2009">West BT. Analyzing longitudinal data with the linear mixed models procedure in SPSS. Eval Health Prof. 2009;32(3):207-28 <a href="https://pubmed.ncbi.nlm.nih.gov/19679634/">PMID: 19679634</a></li>
+</ol>
 
 # Aanvullende bronnen
 

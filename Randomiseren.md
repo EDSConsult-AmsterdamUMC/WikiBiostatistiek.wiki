@@ -61,7 +61,7 @@ Er zijn verschillende manieren om te randomiseren, o.a. simpel-, blok-, gestrati
 
 Bij twee studiearmen is deze methode vergelijkbaar met het opgooien van een munt. In de praktijk werkt het met  random getallen. Een behandeling wordt toegewezen volgens een vooraf gestelde regel. Bijvoorbeeld een computer genereert een random getal tussen de 0 en 1. Als dit getal minder of gelijk is aan 0,5 wordt behandeling A toegepast, als het getal meer is dan 0,5 wordt behandeling B toegepast. 
 Nadeel van deze methode is dat het niet garandeert dat de steekproef precies gelijk over de studiearmen verdeeld zal worden. Op basis van toeval kan er een lange opeenvolging van eenzijdige toewijzing plaatsvinden, bijvoorbeeld AAAABBA. Hoe kleiner de steekproef hoe groter het risico op een ongelijke verdeling is.<br/> 
-Om een ongelijke verdeling tussen de studiearmen te vermijden kun vooraf aan de studie met een computer een lijst met random getallen maken en beoordelen op bruikbaarheid. Als de lijst een ongelijke verdeling heeft van meer dan 10 tussen de studiearmen kun je een nieuwe random getallen lijst genereren.  De praktijk leert dat de simpele methode van randomisatie alleen bij een beoogde steekproef van pakweg meer dan 200 toepasbaar is <cite>[pocock1979]</cite>.
+Om een ongelijke verdeling tussen de studiearmen te vermijden kun vooraf aan de studie met een computer een lijst met random getallen maken en beoordelen op bruikbaarheid. Als de lijst een ongelijke verdeling heeft van meer dan 10 tussen de studiearmen kun je een nieuwe random getallen lijst genereren.  De praktijk leert dat de simpele methode van randomisatie alleen bij een beoogde steekproef van pakweg meer dan 200 toepasbaar is [<a href="#ref-pocock1979">1</a>].
 
 ### Blokrandomisatie
 
@@ -114,7 +114,7 @@ Voorbeeld van een gestratificeerde blok randomisatie waarin gestratificeerd word
 Op basis van de eigenschappen van een patiënt wordt de juiste lijst gekozen,  een man die ouder is dan de  mediane leeftijd wordt gerandomiseerd vanuit lijst 2. 
 Het stratificeren wordt belangrijker naarmate de steekproef kleiner is omdat het risico op een onevenredige verdeling van de prognostische factoren dan groter is. Echter, het aantal randomisatielijsten dat je moet hanteren groeit snel naarmate je met meer prognostische factoren rekening wil houden. Voor je het weet heb je evenveel strata als patiënten in je steekproef. Bij deze methode is evenzogoed een onevenredige verdeling van patiënten aantallen tussen de studiearmen mogelijk (zie blok randomisatie). Hierbij speelt de blokgrootte en het aantal strata een rol. Als in het bovenstaande voorbeeld toevalligerwijs in alle strata de laatste blokken AABB zouden zijn en de studie stopt nadat alleen de AA's zijn gebruikt is de maximale (erg theoretische) scheefheid 8 patiënten. 
 Als je met meerdere prognostische factoren rekening wilt houden kun je meerdere factoren combineren in een index waarna je de index gebruikt om de strata te definiëren.
-Let op: wanneer er gestratificeerd gerandomiseerd wordt, dan moet ook de analyse corrigeren voor de stratificatiefactoren. Zie bijvoorbeeld de artikelen van Kahan en Morris <cite>[Kahan2011],[Kahan2012]</cite> en de [EMA guideline on adjustment for baseline covariates (draft)](http://www.ema.europa.eu/docs/en_GB/document_library/Scientific_guideline/2013/06/WC500144946.pdf). Een toegankelijke uitleg hierover vind je in deze [post van Jonathan Bartlett](http://thestatsgeek.com/2016/04/05/matching-analysis-to-design-stratified-randomization-in-trials/).
+Let op: wanneer er gestratificeerd gerandomiseerd wordt, dan moet ook de analyse corrigeren voor de stratificatiefactoren. Zie bijvoorbeeld de artikelen van Kahan en Morris [<a href="#ref-Kahan2011">2</a>,<a href="#ref-Kahan2012">3</a>] en de [EMA guideline on adjustment for baseline covariates (draft)](http://www.ema.europa.eu/docs/en_GB/document_library/Scientific_guideline/2013/06/WC500144946.pdf). Een toegankelijke uitleg hierover vind je in deze [post van Jonathan Bartlett](http://thestatsgeek.com/2016/04/05/matching-analysis-to-design-stratified-randomization-in-trials/).
 
 ### Minimisatie
 
@@ -205,21 +205,13 @@ Samenvattend is het in het algemeen af te raden om randomisatieposities 'vrij te
 
 ## Referenties
 
-<biblio>
-1. kernan1999 Kernan WN, Viscoli CM, Makuch RW, Brass LM, Horwitz RI. Stratified randomization for clinical trials. J Clin Epidemiol. 1999 Jan;52(1):19-26. [DOI 10.1016/S0895-4356(98)00138-3](http://dx.doi.org/10.1016/S0895-4356(98)00138-3)
-
-1. altman2005 DG Altman, JM Bland. Treatment allocation by minimization. BMJ. 2005 April 9; 330(7495): 843. [DOI 10.1136/bmj.330.7495.843](http://dx.doi.org/10.1136/bmj.330.7495.843)
-
-1. scott2002 Scott NW, McPherson GC, Ramsay CR, Campbell MK. The method of minimization for allocation to clinical trials. a review. Control Clin Trials. 2002 Dec;23(6):662-74. [DOI 10.1016/S0197-2456(02)00242-8](http://dx.doi.org/10.1016/S0197-2456(02)00242-8)
-
-1. schulz2002 Schulz KF, Grimes DA. Generation of allocation sequences in randomised trials: chance, not choice. Lancet. 2002 Feb 9;359(9305):515-9. [DOI 10.1016/S0140-6736(02)07683-3](http://dx.doi.org/10.1016/S0140-6736(02)07683-3)
-
-1. kang2008 Kang M, Ragan BG, Park JH. Issues in outcomes research: an overview of randomization techniques for clinical trials. J Athl Train. 2008 Apr-Jun;43(2):215-21. [DOI 10.4085/1062-6050-43.2.215.](http://dx.doi.org/10.4085/1062-6050-43.2.215)
-
-1. pocock1979 Pocock SJ. Allocation of patients to treatment in clinical trials. Biometrics 1979; 35: 183-197 [DOI 10.2307/2529944](http://dx.doi.org/10.2307/2529944)
-
-1. Kahan2012 Kahan BC, Morris TP. Reporting and analysis of trials using stratified randomisation in leading medical journals: review and reanalysis. BMJ 2012; 345 :e5840 [DOI 10.1136/bmj.e5840](http://dx.doi.org/10.1136/bmj.e5840)
-
-1. Kahan2011 Kahan, B. C. and Morris, T. P. (2012), Improper analysis of trials randomised using stratified blocks or minimisation. Statist. Med., 31: 328–340 [DOI: 10.1002/sim.4431](http://dx.doi.org/10.1002/sim.4431)
-
-</biblio>
+<ol>
+<li id="ref-pocock1979">Pocock SJ. Allocation of patients to treatment in clinical trials. Biometrics 1979; 35: 183-197 <a href="http://dx.doi.org/10.2307/2529944">DOI 10.2307/2529944</a></li>
+<li id="ref-Kahan2011">Kahan, B. C. and Morris, T. P. (2012), Improper analysis of trials randomised using stratified blocks or minimisation. Statist. Med., 31: 328–340 <a href="http://dx.doi.org/10.1002/sim.4431">DOI: 10.1002/sim.4431</a></li>
+<li id="ref-Kahan2012">Kahan BC, Morris TP. Reporting and analysis of trials using stratified randomisation in leading medical journals: review and reanalysis. BMJ 2012; 345 :e5840 <a href="http://dx.doi.org/10.1136/bmj.e5840">DOI 10.1136/bmj.e5840</a></li>
+<li id="ref-kernan1999">Kernan WN, Viscoli CM, Makuch RW, Brass LM, Horwitz RI. Stratified randomization for clinical trials. J Clin Epidemiol. 1999 Jan;52(1):19-26. <a href="http://dx.doi.org/10.1016/S0895-4356(98)00138-3">DOI 10.1016/S0895-4356(98)00138-3</a></li>
+<li id="ref-altman2005">DG Altman, JM Bland. Treatment allocation by minimization. BMJ. 2005 April 9; 330(7495): 843. <a href="http://dx.doi.org/10.1136/bmj.330.7495.843">DOI 10.1136/bmj.330.7495.843</a></li>
+<li id="ref-scott2002">Scott NW, McPherson GC, Ramsay CR, Campbell MK. The method of minimization for allocation to clinical trials. a review. Control Clin Trials. 2002 Dec;23(6):662-74. <a href="http://dx.doi.org/10.1016/S0197-2456(02)00242-8">DOI 10.1016/S0197-2456(02)00242-8</a></li>
+<li id="ref-schulz2002">Schulz KF, Grimes DA. Generation of allocation sequences in randomised trials: chance, not choice. Lancet. 2002 Feb 9;359(9305):515-9. <a href="http://dx.doi.org/10.1016/S0140-6736(02)07683-3">DOI 10.1016/S0140-6736(02)07683-3</a></li>
+<li id="ref-kang2008">Kang M, Ragan BG, Park JH. Issues in outcomes research: an overview of randomization techniques for clinical trials. J Athl Train. 2008 Apr-Jun;43(2):215-21. <a href="http://dx.doi.org/10.4085/1062-6050-43.2.215">DOI 10.4085/1062-6050-43.2.215.</a></li>
+</ol>

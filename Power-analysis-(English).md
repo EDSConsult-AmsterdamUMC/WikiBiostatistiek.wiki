@@ -14,7 +14,7 @@
 - [Advanced topics](#advanced-topics)
 - [Referenties](#referenties)
 
-This text is an edited version of the AMC sample size calculation manual <cite>[geloven2009]</cite> and provides a practical guide into sample size calculations used in clinical research. After reading the manual, a researcher will know:
+This text is an edited version of the AMC sample size calculation manual [<a href="#ref-geloven2009">1</a>] and provides a practical guide into sample size calculations used in clinical research. After reading the manual, a researcher will know:
 - why power analysis is used to plan and evaluate medical research
 - what power and statistical significance mean
 - what information is needed for a sample size calculation
@@ -225,8 +225,6 @@ Some study designs require other types of sample size calculations. Reseachers p
 
 ## Referenties
 
-<biblio>
-
-1. geloven2009 van Geloven N, Dijkgraaf M, Tanck M, Reitsma J. *AMC biostatistics manual - Sample size calculation*. 2009. Amsterdam: Academic Medical Center.
-
-</biblio>
+<ol>
+<li id="ref-geloven2009">van Geloven N, Dijkgraaf M, Tanck M, Reitsma J. <em>AMC biostatistics manual - Sample size calculation</em>. 2009. Amsterdam: Academic Medical Center.</li>
+</ol>

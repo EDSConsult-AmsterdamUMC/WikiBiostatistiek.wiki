@@ -77,7 +77,7 @@ Je vindt de test in SPSS 28 onder Analyse->Descriptive Statistics->Crosstabs. Vi
 
 ## Ik heb meer dan twee categorieën. Kan ik dan ook Fisher's exact toets gebruiken?
 
-Strikt genomen, nee. Maar de Fisher-Freeman-Halton exact toets is een uitbreiding van Fisher's exact toets naar de situatie waarin een of beide variabelen meer dan twee categorieën hebben <cite>[freeman1951]</cite>. Je kunt [hier](http://www-01.ibm.com/support/docview.wss?uid=swg21479647) meer lezen over het uitvoeren van de Fisher-Freeman-Halton exact toets.
+Strikt genomen, nee. Maar de Fisher-Freeman-Halton exact toets is een uitbreiding van Fisher's exact toets naar de situatie waarin een of beide variabelen meer dan twee categorieën hebben [<a href="#ref-freeman1951">1</a>]. Je kunt [hier](http://www-01.ibm.com/support/docview.wss?uid=swg21479647) meer lezen over het uitvoeren van de Fisher-Freeman-Halton exact toets.
 
 ## Ik krijg iedere keer een andere p-waarde uit mijn Fisher exact toets, hoe kan dat?
 
@@ -93,7 +93,7 @@ In sommige calculators (oa op [www.openepi.com](http://www.openepi.com)) wordt d
 
 *Een reviewer van mijn manuscript schrijft dat ik de tweezijdig p-waarde beter niet kan rapporteren. Hij schrijft dat ik in plaats hiervan twee keer de eenzijdig p-waarde zou moeten rapporteren. Wat kan ik het beste gebruiken?*
 
-Het lijkt alsof de reviwer naar de “centraal” Fisher's exact toets verwijst <cite>[fay2010]</cite>. Men definieert de p-waarde hiervan als twee keer de kleinste van de eenzijdige p-waardes, met een met een maximum van 1. Deze manier om de p-waarde te berekenen vormt een manier om inconsistenties tussen wiskundige definities voor exacte betrouwbaarheidsintervallen en p-waardes op te lossen. Je kunt overwegen om de p-waardes op deze manier te berekenen en een referentie naar het artikel in je manuscript op te nemen.
+Het lijkt alsof de reviwer naar de “centraal” Fisher's exact toets verwijst [<a href="#ref-fay2010">2</a>]. Men definieert de p-waarde hiervan als twee keer de kleinste van de eenzijdige p-waardes, met een met een maximum van 1. Deze manier om de p-waarde te berekenen vormt een manier om inconsistenties tussen wiskundige definities voor exacte betrouwbaarheidsintervallen en p-waardes op te lossen. Je kunt overwegen om de p-waardes op deze manier te berekenen en een referentie naar het artikel in je manuscript op te nemen.
 
 ## Kan ik Fisher's exact toets ook bij grotere steekproeven gebruiken?
 
@@ -103,10 +103,10 @@ Fisher’s exact test is – zoals de naam zeg – een exacte toets. De p-waarde
 
 ## Referenties
 
-<biblio>
-1. fay2010 Fay MP. Confidence intervals that match Fisher's exact or Blaker's exact tests. Biostatistics. 2010 Apr;11(2):373-4. [DOI 10.1093/biostatistics/kxp050](http://dx.doi.org/10.1093/biostatistics/kxp050)
-1. freeman1951 Freeman GH, Halton TR. Note on exact treatment of contingency, goodness-of-fit and other problems of significance. Biometrika. 1951; 38: 141-149. [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/14848119)
-</biblio>
+<ol>
+<li id="ref-freeman1951">Freeman GH, Halton TR. Note on exact treatment of contingency, goodness-of-fit and other problems of significance. Biometrika. 1951; 38: 141-149. <a href="http://www.ncbi.nlm.nih.gov/pubmed/14848119">Pubmed</a></li>
+<li id="ref-fay2010">Fay MP. Confidence intervals that match Fisher's exact or Blaker's exact tests. Biostatistics. 2010 Apr;11(2):373-4. <a href="http://dx.doi.org/10.1093/biostatistics/kxp050">DOI 10.1093/biostatistics/kxp050</a></li>
+</ol>
 
 - Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.
 - Mehta, C. R.& Patel, N. R. 1997. Exact inference in categorical data. Biometrics, 53(1), 112-117.

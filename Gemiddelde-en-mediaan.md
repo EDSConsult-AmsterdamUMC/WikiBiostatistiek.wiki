@@ -74,15 +74,15 @@ Als je er ruimte voor hebt, is het uitschrijven van de percentages per categorie
 
 *Ik heb een meetinstrument waarbij uitkomsten tussen de 0 en 100 mogelijk zijn. 0 is zeer slecht en 100 is perfect. Ik heb metingen van 58 patiënten, waarbij de gemiddelde 13 en de standaarddeviatie 28 is. De p-waarde van de Kolmogorov-Smirnov toets is groter dan 0,05. Maar eigenlijk kan dat niet, omdat het instrument niet negatief meet.  Kan ik dan de gemiddelde en standaarddeviatie in een artikel weergeven?* 
 
-Als ik het goed begrijp heb je de Kolmogorov-Smirnov toets gebruikt om te toetsen of het aannemelijk is dat je data een normale verdeling volgen. Je gaat ervan uit dat je data wel een normale verdeling volgen omdat de p-waarde van de toets groter is dan 0,05. Gegeven dat de metingen alleen tussen 0 en 100 kunnen vallen en de waardes van de gemiddelde en standaarddeviatie dat je geeft, denk ik dat je verdeling erg scheef is. Dit kan je bekijken door een histogram te maken. De Kolmogorov-Smirnov toets heeft weinig [power](Poweranalyse) om met dit aantal observaties (patiënten) afwijkingen van een normale verdeling te detecteren. Dit betekent dat de verdeling heel anders kan zijn dan een normale verdeling, zonder dat de p-waarde kleiner dan 0,05 is. In deze situatie heeft de Anderson-Darling-toets meer power om afwijkingen van de normale verdeling te detecteren (Table 2) <cite>[razali2011]</cite>. De Anderson-Darling-toets is echter niet in SPSS geïmplementeerd. 
+Als ik het goed begrijp heb je de Kolmogorov-Smirnov toets gebruikt om te toetsen of het aannemelijk is dat je data een normale verdeling volgen. Je gaat ervan uit dat je data wel een normale verdeling volgen omdat de p-waarde van de toets groter is dan 0,05. Gegeven dat de metingen alleen tussen 0 en 100 kunnen vallen en de waardes van de gemiddelde en standaarddeviatie dat je geeft, denk ik dat je verdeling erg scheef is. Dit kan je bekijken door een histogram te maken. De Kolmogorov-Smirnov toets heeft weinig [power](Poweranalyse) om met dit aantal observaties (patiënten) afwijkingen van een normale verdeling te detecteren. Dit betekent dat de verdeling heel anders kan zijn dan een normale verdeling, zonder dat de p-waarde kleiner dan 0,05 is. In deze situatie heeft de Anderson-Darling-toets meer power om afwijkingen van de normale verdeling te detecteren (Table 2) [<a href="#ref-razali2011">1</a>]. De Anderson-Darling-toets is echter niet in SPSS geïmplementeerd. 
 
 Praktisch gezien kan je het beste in je artikel de mediaan en range of interquartile range weergeven. Deze zijn ook geschikt als je observaties geen normale verdeling volgen.
 
 ## Referenties
 
-<biblio>
-1. razali2011 Razali NM, Yap BW. Power comparisons of Shapiro-Wilk, Kolmogorov-Smirnov, Lilliefors and Anderson-Darling tests. Journal of Statistical Modeling and Analytics Vol 2.1 (2011): 21-33. [link](http://www.instatmy.org.my/downloads/e-jurnal%202/3.pdf)
-</biblio>
+<ol>
+<li id="ref-razali2011">Razali NM, Yap BW. Power comparisons of Shapiro-Wilk, Kolmogorov-Smirnov, Lilliefors and Anderson-Darling tests. Journal of Statistical Modeling and Analytics Vol 2.1 (2011): 21-33. <a href="http://www.instatmy.org.my/downloads/e-jurnal%202/3.pdf">link</a></li>
+</ol>
 
 ## Aanvullende bronnen
 

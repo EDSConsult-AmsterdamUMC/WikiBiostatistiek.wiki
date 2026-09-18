@@ -16,11 +16,11 @@
 - [Referenties](#referenties)
 - [Informatie op andere websites](#informatie-op-andere-websites)
 
-In een meta-analyse worden resultaten of data van verschillende studies samengevoegd om tot een meer betrouwbare uitspraak te komen <cite>[field2010]</cite>. Als je overweegt om een meta-analyse uit te voeren, is het belangrijk om te beseffen dat je geavanceerd statistische technieken nodig hebt. Het is aan te raden om hiervoor ten minste een [inleidende cursus statistiek](Cursusmateriaal) en het liefst ook een geavanceerde cursus of een cursus specifiek gericht op meta-analyse te volgen.  
+In een meta-analyse worden resultaten of data van verschillende studies samengevoegd om tot een meer betrouwbare uitspraak te komen [<a href="#ref-field2010">1</a>]. Als je overweegt om een meta-analyse uit te voeren, is het belangrijk om te beseffen dat je geavanceerd statistische technieken nodig hebt. Het is aan te raden om hiervoor ten minste een [inleidende cursus statistiek](Cursusmateriaal) en het liefst ook een geavanceerde cursus of een cursus specifiek gericht op meta-analyse te volgen.  
 
 ## Wat is het verschil tussen een meta-analyse en een systematic review?
 
-De term [systematic review](Systematische-reviews) heeft vooral van doen met het systematisch literatuur zoeken, beoordelen en beschrijven. Een meta-analyse is een statistische analyse waarbij de, meestal samengevatte, resultaten van verschillende studies gecombineerd worden tot een 'overall' resultaat. Dit heeft dus meer te maken met het doen van bepaalde berekeningen waarbij de resultaten van ieder van de gevonden studies input is. Soms worden de studieresultaten van verschillende studies gecombineerd waarbij er van iedere studie niet de samengevatte resultaten als input dienen, maar waarbij er van iedere studie van iedere patiënt informatie is. Het poolen van dergelijke per-patiënt data wordt aangeduid als een 'individual patient data' meta-analyse. Het tutorial artikel *How to do a meta-analysis* <cite>[field2010]</cite> geeft stap voor stap aan hoe je een meta-analyse uitvoert.
+De term [systematic review](Systematische-reviews) heeft vooral van doen met het systematisch literatuur zoeken, beoordelen en beschrijven. Een meta-analyse is een statistische analyse waarbij de, meestal samengevatte, resultaten van verschillende studies gecombineerd worden tot een 'overall' resultaat. Dit heeft dus meer te maken met het doen van bepaalde berekeningen waarbij de resultaten van ieder van de gevonden studies input is. Soms worden de studieresultaten van verschillende studies gecombineerd waarbij er van iedere studie niet de samengevatte resultaten als input dienen, maar waarbij er van iedere studie van iedere patiënt informatie is. Het poolen van dergelijke per-patiënt data wordt aangeduid als een 'individual patient data' meta-analyse. Het tutorial artikel *How to do a meta-analysis* [<a href="#ref-field2010">1</a>] geeft stap voor stap aan hoe je een meta-analyse uitvoert.
 
 ## Welke software kan ik gebruiken om een meta-analyse uit te voeren?
 
@@ -60,21 +60,21 @@ Zie ook [Deel 16.1.3.2 van het Cochrane-handboek](http://handbook.cochrane.org/c
 
 *Ik ben bezig met een systematic review over het effect van een interventie op een dichotome uitkomst. Ik wil in mijn artikel graag een tabel met odds ratio's van univariate analyses weergeven, maar deze staan niet in alle artikelen van de geïncludeerde studies. De p-waardes staan er wel in. We hebben met de informatie in de artikelen wel de Odd's ratio berekend, maar we missen dan de betrouwbaarheidsintervallen. Is het aan te raden om de p-waarde in plaats van het betrouwbaarheidsinterval weer te geven?*
 
-Het is beter om een uniforme weergave in een artikel na te streven en dus voor alle studies de betrouwbaarheidsintervallen te vermelden. Als het lukt om de odds ratio’s te berekenen, heb je waarschijnlijk ook voldoende informatie om de betrouwbaarheidsintervallen zelf te berekenen, zie bijvoorbeeld <cite>[morris1988]</cite>.
+Het is beter om een uniforme weergave in een artikel na te streven en dus voor alle studies de betrouwbaarheidsintervallen te vermelden. Als het lukt om de odds ratio’s te berekenen, heb je waarschijnlijk ook voldoende informatie om de betrouwbaarheidsintervallen zelf te berekenen, zie bijvoorbeeld [<a href="#ref-morris1988">2</a>].
 
 ## Kan ik medianen poolen?
 
 *Voor een review wil ik graag waarden voor mediaan overlevingsduur uit de literatuur poolen. Welke mogelijkheden zijn er hiervoor? Hazard ratio’s worden meestal niet gerapporteerd en een individuele patiënt data meta-analyse is niet mogelijk. Is het omrekenen van de mediaan naar gemiddelde en vervolgens te poolen statistisch correct in deze situatie? Is er een mogelijkheid om de mediaan van de medianen te berekenen?*
 
-Onderzoekers hebben methoden ontwikkeld om de gemiddelde en standaarddeviatie op basis van de mediaan, range en steekproefgrootte te berekenen <cite>[huzo2005]</cite>. Echter  in het algemeen wordt de mediaan en interkwartiele range (in plaats van de gemiddelde en standaarddeviatie) juist gerapporteerd omdat de uitkomst (hier overlevingsduur) geen normale verdeling volgt. De gemiddelde en standaarddeviatie geven dus geen goede weergave van de verdeling. Andere onderzoekers zeggen wel een verbetering hierin te hebben bereikt <cite>[wan2014]</cite>. De kwaliteit van de schattingen lijkt echter ook niet optimaal te zijn bij een niet-normale verdeling.
+Onderzoekers hebben methoden ontwikkeld om de gemiddelde en standaarddeviatie op basis van de mediaan, range en steekproefgrootte te berekenen [<a href="#ref-huzo2005">3</a>]. Echter  in het algemeen wordt de mediaan en interkwartiele range (in plaats van de gemiddelde en standaarddeviatie) juist gerapporteerd omdat de uitkomst (hier overlevingsduur) geen normale verdeling volgt. De gemiddelde en standaarddeviatie geven dus geen goede weergave van de verdeling. Andere onderzoekers zeggen wel een verbetering hierin te hebben bereikt [<a href="#ref-wan2014">4</a>]. De kwaliteit van de schattingen lijkt echter ook niet optimaal te zijn bij een niet-normale verdeling.
 
-Er zijn wel methoden ontwikkeld om gepoolde schatters van medianen te krijgen, maar er wordt ook meteen aangegeven dat ze niet helemaal goed zijn <cite>[michiels2005]</cite>. De technische details zijn in een paper (ref 22 van <cite>[michiels2005]</cite>) dat niet makkelijk verkrijgbaar is. Andere onderzoekers stellen een andere methode voor, maar geven helaas weinig technische details <cite>[zang2013]</cite>. Er is helaas geen eenvoudige manier om op een goede manier hierover een meta-analyse uit te voeren. De eenvoudige optie is om de uitkomsten van de verschillende studies te beschrijven.
+Er zijn wel methoden ontwikkeld om gepoolde schatters van medianen te krijgen, maar er wordt ook meteen aangegeven dat ze niet helemaal goed zijn [<a href="#ref-michiels2005">5</a>]. De technische details zijn in een paper (ref 22 van [<a href="#ref-michiels2005">5</a>]) dat niet makkelijk verkrijgbaar is. Andere onderzoekers stellen een andere methode voor, maar geven helaas weinig technische details [<a href="#ref-zang2013">6</a>]. Er is helaas geen eenvoudige manier om op een goede manier hierover een meta-analyse uit te voeren. De eenvoudige optie is om de uitkomsten van de verschillende studies te beschrijven.
 
 ## Hoe kan ik een meta-analyse op kwaliteit van leven uitvoeren?
 
 *Ik ben bezig met een systematic review waarbij een van de uitkomsten kwaliteit van leven is. In vijf artikelen wordt kwaliteit van leven als uitkomstmaat beschreven. Het lastige is dat ze hiervoor verschillende algemene en ziektespecifieke vragenlijsten gebruiken. Kan ik deze op de een of andere manier aan elkaar gelijk stellen en hier toch een meta-analyse van maken?*
 
-In deze situatie kiest men er vaak voor om de uitkomsten van de verschillende studies om te zetten naar een maat voor effectgrootte, zoals bijvoorbeeld  de standardized mean difference (gemiddelde verschil tussen twee groepen gedeeld door de standaarddeviatie van dit verschil). Het kan echter moeilijk zijn om een klinische betekenis aan deze maat te geven. Onderzoekers hebben verschillende oplossingen hiervoor gevonden <cite>[thorland2011]</cite>.
+In deze situatie kiest men er vaak voor om de uitkomsten van de verschillende studies om te zetten naar een maat voor effectgrootte, zoals bijvoorbeeld  de standardized mean difference (gemiddelde verschil tussen twee groepen gedeeld door de standaarddeviatie van dit verschil). Het kan echter moeilijk zijn om een klinische betekenis aan deze maat te geven. Onderzoekers hebben verschillende oplossingen hiervoor gevonden [<a href="#ref-thorland2011">7</a>].
 
 ## Hoe kan ik de resultaten van verschillende studies in mijn scriptie samenvatten?
 
@@ -179,37 +179,27 @@ Veel studenten moeten in de loop van hun studie een of meer systematische review
 </tr>
 </table>
 
-- Een forest plot kan nog inzichtelijker zijn dan een tabel <cite>[lewis2001]</cite>. Als je geen meta-analyse uitvoert, kan je onderaan geen samenvattende maat geven, maar je kunt wel de betrouwbaarheidsintervallen voor alle studies onder elkaar zetten. Ook hier kan het informatief zijn om de studies op een bepaalde manier in groepen te presenteren. 
+- Een forest plot kan nog inzichtelijker zijn dan een tabel [<a href="#ref-lewis2001">8</a>]. Als je geen meta-analyse uitvoert, kan je onderaan geen samenvattende maat geven, maar je kunt wel de betrouwbaarheidsintervallen voor alle studies onder elkaar zetten. Ook hier kan het informatief zijn om de studies op een bepaalde manier in groepen te presenteren. 
 - Als je geïnteresseerd bent in een associatie tussen twee uitkomsten, bijvoorbeeld de proportie patiënten met diabetes en de gemiddelde bloed glucose bij ziekenhuisopname, overweeg een [bubble chart](https://en.wikipedia.org/wiki/Bubble_chart) te maken.
 
 ## Hoe kan ik een individual patient data meta-analyse uitvoeren?
 
-De aanwijzigen in dit artikel kunnen nuttig zijn <cite>[riley2015]</cite>.
+De aanwijzigen in dit artikel kunnen nuttig zijn [<a href="#ref-riley2015">9</a>].
 
 ## Referenties
 
-<biblio>
-1. field2010 Field AP, Gillett R. How to do a meta-analysis. Br J Math Stat Psychol. 2010 Nov;63(Pt 3):665-94. [DOI 10.1348/000711010X502733](http://dx.doi.org/10.1348/000711010X502733) 
-
-1. morris1988 Morris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios) and standardised ratios and rates. Br Med J (Clin Res Ed). 1988 May 7;296(6632):1313-6. <http://www.ncbi.nlm.nih.gov/pubmed/3133061>
-
-1. huzo2005 Hozo SP, Djulbegovic B, Hozo I. Estimating the mean and variance from the median, range, and the size of a sample. BMC Med Res Methodol. 2005 Apr 20;5:13. [DOI 10.1186/1471-2288-5-13](http://dx.doi.org/10.1186/1471-2288-5-13)
-
-1. wan2014 Wan X, Wang W, Liu J, Tong T. Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range. BMC Med Res Methodol. 2014 Dec 19;14:135. [DOI 10.1186/1471-2288-14-135](http://dx.doi.org/10.1186/1471-2288-14-135)
-
-1. michiels2005 Michiels S, Piedbois P, Burdett S, Syz N, Stewart L, Pignon JP. Meta-analysis when only the median survival times are known: a comparison with individual patient data results.  Int J Technol Assess Health Care. 2005 Winter;21(1):119-25. <http://www.ncbi.nlm.nih.gov/pubmed/15736523>
-
-1. zang2013 Zang J, Xiang C, He J. Synthesis of median survival time in meta-analysis. Epidemiology. 2013 Mar;24(2):337-8. [DOI 10.1097/EDE.0b013e318282a66c](http://dx.doi.org/10.1097/EDE.0b013e318282a66c)
-
-1. thompson2002 Thompson SG, Higgins JPT. How should meta-regression analyses be undertaken and interpreted? Stat Med. 2002 Jun 15;21(11):1559-73. [DOI 10.1002/sim.1187](http://dx.doi.org/10.1002/sim.1187)
-
-1. thorland2011 Thorlund K, Walter SD, Johnston BC, Furukawa TA, Guyatt GH. Pooling health-related quality of life outcomes in meta-analysis—a tutorial and review of methods for enhancing interpretability. Research Synthesis Methods. 2011; 2(3): 188–203. [DOI 10.1002/jrsm.46](http://dx.doi.org/10.1002/jrsm.46)
-
-1. lewis2001 Lewis S, Clarke M. Forest plots: trying to see the wood and the trees. BMJ 2001;322:1479. [DOI 10.1136/bmj.322.7300.1479](http://dx.doi.org/10.1136/bmj.322.7300.1479)
-
-1. riley2015 Riley RD, Price MJ, Jackson D, Wardle M, Gueyffier F, Wang J, Staessen JA, White IR. Multivariate meta-analysis using individual participant data. Research Synthesis Methods. 2015; 6(2): 157–174. [DOI 10.1002/jrsm.1129](http://dx.doi.org/10.1002/jrsm.1129)
-
-</biblio>
+<ol>
+<li id="ref-field2010">Field AP, Gillett R. How to do a meta-analysis. Br J Math Stat Psychol. 2010 Nov;63(Pt 3):665-94. <a href="http://dx.doi.org/10.1348/000711010X502733">DOI 10.1348/000711010X502733</a></li>
+<li id="ref-morris1988">Morris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios) and standardised ratios and rates. Br Med J (Clin Res Ed). 1988 May 7;296(6632):1313-6. <a href="http://www.ncbi.nlm.nih.gov/pubmed/3133061">http://www.ncbi.nlm.nih.gov/pubmed/3133061</a></li>
+<li id="ref-huzo2005">Hozo SP, Djulbegovic B, Hozo I. Estimating the mean and variance from the median, range, and the size of a sample. BMC Med Res Methodol. 2005 Apr 20;5:13. <a href="http://dx.doi.org/10.1186/1471-2288-5-13">DOI 10.1186/1471-2288-5-13</a></li>
+<li id="ref-wan2014">Wan X, Wang W, Liu J, Tong T. Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range. BMC Med Res Methodol. 2014 Dec 19;14:135. <a href="http://dx.doi.org/10.1186/1471-2288-14-135">DOI 10.1186/1471-2288-14-135</a></li>
+<li id="ref-michiels2005">Michiels S, Piedbois P, Burdett S, Syz N, Stewart L, Pignon JP. Meta-analysis when only the median survival times are known: a comparison with individual patient data results.  Int J Technol Assess Health Care. 2005 Winter;21(1):119-25. <a href="http://www.ncbi.nlm.nih.gov/pubmed/15736523">http://www.ncbi.nlm.nih.gov/pubmed/15736523</a></li>
+<li id="ref-zang2013">Zang J, Xiang C, He J. Synthesis of median survival time in meta-analysis. Epidemiology. 2013 Mar;24(2):337-8. <a href="http://dx.doi.org/10.1097/EDE.0b013e318282a66c">DOI 10.1097/EDE.0b013e318282a66c</a></li>
+<li id="ref-thorland2011">Thorlund K, Walter SD, Johnston BC, Furukawa TA, Guyatt GH. Pooling health-related quality of life outcomes in meta-analysis—a tutorial and review of methods for enhancing interpretability. Research Synthesis Methods. 2011; 2(3): 188–203. <a href="http://dx.doi.org/10.1002/jrsm.46">DOI 10.1002/jrsm.46</a></li>
+<li id="ref-lewis2001">Lewis S, Clarke M. Forest plots: trying to see the wood and the trees. BMJ 2001;322:1479. <a href="http://dx.doi.org/10.1136/bmj.322.7300.1479">DOI 10.1136/bmj.322.7300.1479</a></li>
+<li id="ref-riley2015">Riley RD, Price MJ, Jackson D, Wardle M, Gueyffier F, Wang J, Staessen JA, White IR. Multivariate meta-analysis using individual participant data. Research Synthesis Methods. 2015; 6(2): 157–174. <a href="http://dx.doi.org/10.1002/jrsm.1129">DOI 10.1002/jrsm.1129</a></li>
+<li id="ref-thompson2002">Thompson SG, Higgins JPT. How should meta-regression analyses be undertaken and interpreted? Stat Med. 2002 Jun 15;21(11):1559-73. <a href="http://dx.doi.org/10.1002/sim.1187">DOI 10.1002/sim.1187</a></li>
+</ol>
 
 ## Informatie op andere websites
 

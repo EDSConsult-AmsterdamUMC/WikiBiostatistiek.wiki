@@ -58,7 +58,7 @@ Er zijn geen vaste regels voor de volgorde waarin je variabelen in een tabel zet
 
 ## Hoe zorg ik voor een heldere en gebruiksvriendelijke presentatie van mijn multivariabele model?
 
-Dit artikel van Sullivan et al. <cite>[Sullivan2004]</cite> kan je daarbij wellicht helpen. Daarin wordt getoond hoe je de resultaten van je regressiemodel kunt vertalen in risicoscores.
+Dit artikel van Sullivan et al. [<a href="#ref-Sullivan2004">1</a>] kan je daarbij wellicht helpen. Daarin wordt getoond hoe je de resultaten van je regressiemodel kunt vertalen in risicoscores.
 
 ## Hoe selecteer ik mbv univariabele regressie factoren voor in een multivariabele regressie?
 
@@ -116,11 +116,11 @@ Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen l
 
 ## Referenties
 
-<biblio>
-1. Peduzzi1996 [Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. *J Clin Epidemiol*. 1996 Dec;49(12):1373-9.](http://dx.doi.org/10.1016/S0895-4356(96)00236-3)
-1. Harrel Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.
-1. Sullivan2004 pmid=15122742
-</biblio>
+<ol>
+<li id="ref-Sullivan2004">Sullivan LM et al.. Presentation of multivariate data for clinical use: The Framingham Study risk score functions. Stat Med. 2004;23(10):1631-60 <a href="https://pubmed.ncbi.nlm.nih.gov/15122742/">PMID: 15122742</a></li>
+<li id="ref-Peduzzi1996"><a href="http://dx.doi.org/10.1016/S0895-4356(96)00236-3">Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. <em>J Clin Epidemiol</em>. 1996 Dec;49(12):1373-9.</a></li>
+<li id="ref-Harrel">Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.</li>
+</ol>
 
 ## Aanvullende bronnen
 

@@ -92,13 +92,13 @@ Je kunt de test ook vinden via Analyze -> Nonparametric Tests -> Related Samples
 
 ## De Friedman-toets werkt niet bij ontbrekende data. Wat nu?
 
-Het is meestal niet aan te raden om de Friedman-toets te gebruiken als een deel van de data ontbreken. Als je wilt toetsen of de waardes van een meer dan twee maal gemeten, gepaarde, (semi-) continue variabele verschillen en er sprake is van ontbrekende waarden, kun je de Skillings–Mack-toets gebruiken <cite> [Chatfield2009] </cite>. Voorwaarde is wel dat de data met behulp van een incomplete block design zijn verzameld of [missing completely at random](Missing-values) zijn. Je kunt de waarde van de Skillings–Mack-toets berekenen met de *skilmack* command in Stata en de *Skillings.Mack* package in R. Deze toets is vooralsnog niet geïmplementeerd in SPSS (versies 28 en lager).
+Het is meestal niet aan te raden om de Friedman-toets te gebruiken als een deel van de data ontbreken. Als je wilt toetsen of de waardes van een meer dan twee maal gemeten, gepaarde, (semi-) continue variabele verschillen en er sprake is van ontbrekende waarden, kun je de Skillings–Mack-toets gebruiken [<a href="#ref-Chatfield2009">1</a>]. Voorwaarde is wel dat de data met behulp van een incomplete block design zijn verzameld of [missing completely at random](Missing-values) zijn. Je kunt de waarde van de Skillings–Mack-toets berekenen met de *skilmack* command in Stata en de *Skillings.Mack* package in R. Deze toets is vooralsnog niet geïmplementeerd in SPSS (versies 28 en lager).
 
 ## Referenties
 
-<biblio>
-1. Chatfield2009 Chatfield M, Mander A. [The Skillings–Mack test (Friedman test when there are missing data)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/). *Stata J*. 2009 April 1; 9(2): 299–305.
-</biblio>
+<ol>
+<li id="ref-Chatfield2009">Chatfield M, Mander A. <a href="http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/">The Skillings–Mack test (Friedman test when there are missing data)</a>. <em>Stata J</em>. 2009 April 1; 9(2): 299–305.</li>
+</ol>
 
 Terug naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
 

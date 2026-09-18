@@ -40,7 +40,7 @@ Een poweranalyse berekent het benodigd aantal proefpersonen (sample size) van ee
 
 ## Waarom doe ik een poweranalyse of steekproefgrootteberekening?
 
-Een van de meest gestelde vragen vooraf aan een studie is: hoeveel patiënten, proefpersonen of proefdieren heb ik in deze studie nodig? Een belangrijke vraag; een verkeerde steekproefgrootte kan ethische bezwaren opleveren. Een onderschatting van de steekproefgrootte kan er toe leiden dat een werkelijk effect niet door de studie gedetecteerd wordt en deelnemers dus voor niets zijn getest. De studie zal dan tot een fout-negatieve conclusie leiden. Een te grote steekproefgrootte kan ook tot bezwaren leiden. Als de interventie effectief blijkt, worden er onnodig veel deelnemers in de controlegroep behandeld. Als de interventie niet werkzaam blijkt, worden te veel deelnemers blootgesteld aan een ineffectieve interventie <cite>[jones2003 , florey1993]</cite>.
+Een van de meest gestelde vragen vooraf aan een studie is: hoeveel patiënten, proefpersonen of proefdieren heb ik in deze studie nodig? Een belangrijke vraag; een verkeerde steekproefgrootte kan ethische bezwaren opleveren. Een onderschatting van de steekproefgrootte kan er toe leiden dat een werkelijk effect niet door de studie gedetecteerd wordt en deelnemers dus voor niets zijn getest. De studie zal dan tot een fout-negatieve conclusie leiden. Een te grote steekproefgrootte kan ook tot bezwaren leiden. Als de interventie effectief blijkt, worden er onnodig veel deelnemers in de controlegroep behandeld. Als de interventie niet werkzaam blijkt, worden te veel deelnemers blootgesteld aan een ineffectieve interventie [<a href="#ref-jones2003">1</a>,<a href="#ref-florey1993">2</a>].
 
 ## Wanneer heb ik een poweranalyse nodig?
 
@@ -54,7 +54,7 @@ Andere programma's die powerberekeningen aanbieden zijn bijvoorbeeld [R](Statist
 
 ## Wat is de power van een studie?
 
-In de studie proberen we te bepalen of de groepen hetzelfde zijn (nul hypothese) of verschillend zijn (alternatieve hypothese) <cite>[#park2010]</cite>. We kunnen hierbij twee typen fouten maken: een type I fout (α) en een type II fout (β). We maken een type I fout als we ten onrechte de nul hypothese verwerpen (fout positief). We maken een type II fout als we ten onrechte de nul hypothese accepteren (fout negatief). De power van een studie is 1 - β. Het is dus 1 minus de kans op het ten onrechte accepteren van de nulhypothese. Grof gezegd is het de kans om een werkelijk effect in de populatie op te pikken in de studie.
+In de studie proberen we te bepalen of de groepen hetzelfde zijn (nul hypothese) of verschillend zijn (alternatieve hypothese) [<a href="#ref-park2010">3</a>]. We kunnen hierbij twee typen fouten maken: een type I fout (α) en een type II fout (β). We maken een type I fout als we ten onrechte de nul hypothese verwerpen (fout positief). We maken een type II fout als we ten onrechte de nul hypothese accepteren (fout negatief). De power van een studie is 1 - β. Het is dus 1 minus de kans op het ten onrechte accepteren van de nulhypothese. Grof gezegd is het de kans om een werkelijk effect in de populatie op te pikken in de studie.
 
 <table>
 <tr>
@@ -119,14 +119,14 @@ De power geeft de kans op het vinden van een verschil dat werkelijk bestaat (in 
 De gebruikelijke keuze voor α is 0,05, je accepteert dan een kans van 5% dat je conclusie over een verschil tussen beide groepen fout positief is. In tabel 1 zie je de samenhang tussen de hypothesen en conclusies uit de studie uitgedrukt in een 2 x 2 tabel. Een reden om de α te verlagen zou kunnen zijn dat er gecorrigeerd wordt voor [multiple testing](Multiple-testing). Een lager significantieniveau zal leiden tot een grotere sample size. Bijvoorbeeld: je verlaagt α naar 0,01 bij een power van 0,80 dan zal je benodigde sample size met ± 50% toenemen. De kans op een fout positieve conclusie is dan nog maar 1 procent. Als een effectief middel wordt vergeleken met een goedkoper alternatief kun je er ook voor kiezen om minder kans te lopen op een fout positieve conclusie, dus een lager α level te nemen. Je wilt geen effectief middel ten onrechte inruilen voor een niet effectief middel. In dit zelfde voorbeeld zou je wellicht ook de power te verlagen, je maakt je minder zorgen om een effectieve behandeling te missen, die heb je al. 
 
 - Eenzijdig of tweezijdige toets
-Je moet beslissen of er één dan wel tweezijdig getoetst gaat worden in de analyse. Gangbaar is tweezijdig. Eenzijdig toetsen is alleen verdedigbaar als het effect van een interventie onmogelijk anders kan zijn dan verwacht. Hierover is dan een uitgebreide verklaring nodig in een MEC-aanvraag of een publicatie. Bij sommige studies zijn er toch geldige overwegingen om éénzijdig te toetsen <cite>[knottnerus2001 , peace1989]</cite>. Tweezijdig toetsen geeft een hogere sample size dan eenzijdig toetsen. 
+Je moet beslissen of er één dan wel tweezijdig getoetst gaat worden in de analyse. Gangbaar is tweezijdig. Eenzijdig toetsen is alleen verdedigbaar als het effect van een interventie onmogelijk anders kan zijn dan verwacht. Hierover is dan een uitgebreide verklaring nodig in een MEC-aanvraag of een publicatie. Bij sommige studies zijn er toch geldige overwegingen om éénzijdig te toetsen [<a href="#ref-knottnerus2001">4</a>,<a href="#ref-peace1989">5</a>]. Tweezijdig toetsen geeft een hogere sample size dan eenzijdig toetsen. 
 
 - Verwacht of klinisch relevant effect dat je wilt kunnen aantonen
 Bij een studie die twee groepen vergelijkt, bijvoorbeeld een controle en experimentele groep, is dit bijvoorbeeld het verschil tussen de groepen in fractie successen (dichotome uitkomst maat: succes/falen) of het verschil tussen twee gemiddelden bij een continue uitkomstmaat (verschil in gemiddelde bloeddruk). Maar het kan ieder type effect zijn, afhankelijk van wat je studie primair beoogt te schatten. De grootte van het effect dat je gebruikt in je sample size berekening is leidend voor welk effect je straks met voldoende statistische zekerheid kunt schatten/aantonen. Er zijn twee manieren om tot je keuze te komen. 
 
-Ten eerste kun je nadenken over wat je verwacht dat het effect zal zijn. Een inschatting kun je mede maken op basis van eerdere bevindingen (literatuur of het resultaat van pilot studies). Let wel: het hoeft niet zo te zijn dat als 1 of 2 kleine studies een (positief) effect hebben beschreven, dat deze studies ook direct de meest realistische inschatting van de grootte van het werkelijke effect geven. Meestal is er sprake van enige vorm van publicatiebias (positieve resultaten vallen het meest op, worden het snelst gepubliceerd). Het kan dus verstandig om voor een reele inschatting van het effect iets lager in te zetten. Zie ook dit artikel dat uitleg geeft over hoe puntschattingen uit eerdere kleine pilotstudies niet altijd de beste raadgever zijn voor het plannen van een grote nieuwe studie <cite>[westlund2016]</cite>. 
+Ten eerste kun je nadenken over wat je verwacht dat het effect zal zijn. Een inschatting kun je mede maken op basis van eerdere bevindingen (literatuur of het resultaat van pilot studies). Let wel: het hoeft niet zo te zijn dat als 1 of 2 kleine studies een (positief) effect hebben beschreven, dat deze studies ook direct de meest realistische inschatting van de grootte van het werkelijke effect geven. Meestal is er sprake van enige vorm van publicatiebias (positieve resultaten vallen het meest op, worden het snelst gepubliceerd). Het kan dus verstandig om voor een reele inschatting van het effect iets lager in te zetten. Zie ook dit artikel dat uitleg geeft over hoe puntschattingen uit eerdere kleine pilotstudies niet altijd de beste raadgever zijn voor het plannen van een grote nieuwe studie [<a href="#ref-westlund2016">6</a>]. 
 
-Ten tweede kun je kun je de power baseren op het kleinste verschil dat je nog relevant zou vinden. Het (behandel)effect dat je gebruikt in de sample size berekening geeft dan het kleinste klinisch relevante verschil weer. Idee hierbij is dat als het werkelijke effect kleiner zou zijn, het niet de moeite is om de studie uit te voeren, omdat het dan niet tot verandering van praktijk zou leiden. Als je sterke aanwijzingen hebt dat het werkelijke effect groter te verwachten is dan het minimaal relevante effect, dan kun je ook voor dat grotere verwachte effect kiezen <cite>[EMAE9]</cite>.
+Ten tweede kun je kun je de power baseren op het kleinste verschil dat je nog relevant zou vinden. Het (behandel)effect dat je gebruikt in de sample size berekening geeft dan het kleinste klinisch relevante verschil weer. Idee hierbij is dat als het werkelijke effect kleiner zou zijn, het niet de moeite is om de studie uit te voeren, omdat het dan niet tot verandering van praktijk zou leiden. Als je sterke aanwijzingen hebt dat het werkelijke effect groter te verwachten is dan het minimaal relevante effect, dan kun je ook voor dat grotere verwachte effect kiezen [<a href="#ref-EMAE9">7</a>].
 
 Het is verstandig beide aspecten in het oog te houden: het gekozen effect moet zowel relevant zijn (dus niet te klein, het moet wel uitmaken) alsook realistisch (dus niet te optimistisch groot ingeschat).
 
@@ -162,8 +162,8 @@ Een sample size berekening houdt rekening met de invloed van niet systematische 
 ## Wanneer is een post hoc poweranalyse zinvol?
 
 Een poweranalyse wordt vooraf aan een onderzoek gedaan. Op dat moment heeft deze nut voor het plannen van een studie. Echter, wanneer er bij de analyse van een studie geen significant verschil wordt gevonden en er vooraf geen poweranalyse is gedaan, kan een post hoc poweranalyse soms helpen om de studieuitkomst te interpreteren. Het idee is dat een powerberekening wat inzicht geeft in de vraag of het niet significante resultaat (p waarde groter dan 0.05) te maken heeft met te weinig power, of dat je wel voldoende power had om een relevant effect te vinden, maar het effect niet gevonden is. In dat laatste geval is er sprake van een "true negative" resultaat, terwijl bij een te lage power je niet kan uitsluiten dat je met een "false negative" resultaat te maken hebt.
-Bij een significant studieresultaat is het niet meer relevant om naar de power van een studie te kijken. Er is een effect opgemerkt in de studie, de kans op het missen van een aanwezig effect is niet meer aan de orde <cite>[levine2001 , goodman1994 , lenth2001]</cite>.
-Let op: maak bij het achteraf beoordelen van de power van een studie geen gebruik van het in de studie observeerde effect. Het gevonden effect is (zeker in kleine studies) een veel te onbetrouwbare maat. Het is beter om te kijken welke power er was om een relevant geacht effect (op basis van literatuur of uit ervaring) te vinden <cite>[Gelman2019a, Gelman2019b]</cite>.
+Bij een significant studieresultaat is het niet meer relevant om naar de power van een studie te kijken. Er is een effect opgemerkt in de studie, de kans op het missen van een aanwezig effect is niet meer aan de orde [<a href="#ref-levine2001">8</a>,<a href="#ref-goodman1994">9</a>,<a href="#ref-lenth2001">10</a>].
+Let op: maak bij het achteraf beoordelen van de power van een studie geen gebruik van het in de studie observeerde effect. Het gevonden effect is (zeker in kleine studies) een veel te onbetrouwbare maat. Het is beter om te kijken welke power er was om een relevant geacht effect (op basis van literatuur of uit ervaring) te vinden [<a href="#ref-Gelman2019a">11</a>,<a href="#ref-Gelman2019b">12</a>].
 
 ## Hoe doe ik een post hoc poweranalyse?
 
@@ -203,16 +203,16 @@ Je kunt deze berekening met de R package [kappaSize](http://cran.r-project.org/w
 
 ### Hoe bereken ik een steekproefgrootte voor intraclass correlatie coefficient?
 
-De methoden hiervoor worden in dit artikel beschreven <cite>[zou2012]</cite>.
+De methoden hiervoor worden in dit artikel beschreven [<a href="#ref-zou2012">13</a>].
 
 ### Hoe wordt een groepsgrootteberekening aangepast bij een ‘clustered’ trial?
 
 In een 'clustered' trial randomiseer je groepen (clusters) in plaats van individuen. Groepen zijn bijvoorbeeld afdelingen in een ziekenhuis. De patiënten in de studie worden per afdeling gerandomiseerd dus krijgen per afdeling dezelfde interventie. Het voordeel van dit studie design is dat patiënten die verschillende interventies loten elkaar niet kunnen beïnvloeden (contamineren). Het nadeel is dat je in een clustered trial meer patiënten nodig hebt dan in een 'gewone' trial. 
-Er is een relatie tussen het aantal proefpersonen in een cluster en het aantal clusters dat je nodig hebt. Hoe meer proefpersonen zich in een cluster bevinden, hoe minder clusters je nodig hebt. Een voorbeeld betreft huisartspraktijken <cite>[kerry1998]</cite>:
+Er is een relatie tussen het aantal proefpersonen in een cluster en het aantal clusters dat je nodig hebt. Hoe meer proefpersonen zich in een cluster bevinden, hoe minder clusters je nodig hebt. Een voorbeeld betreft huisartspraktijken [<a href="#ref-kerry1998">14</a>]:
 
 > Na interventie (placebo/experiment) wil men bij patiënten een gemiddelde afname van 0,1 mmol/L cholesterol met een power van 90% en een significantie van 5% aantonen. De interventie wordt gerandomiseerd over huisartspraktijken. Bij 10 patiënten per praktijk zijn 558 praktijken nodig (4% meer patiënten dan in een trial waarbij per patiënt gerandomiseerd wordt). Bij 50 patiënten per praktijk heb ik 126 praktijken nodig (17% meer patiënten dan een gewone trial). Bij 500 patiënten per praktijk ben ik met 32 clusters klaar, maar ik heb bijna 3 keer zoveel patiënten nodig als in een gewone gerandomiseerde trial. De extra patiënten t.g.v. het clustereffect noemt men het designeffect of de inflatiefactor.
 
-Je hebt voor de berekening van de sample size bij een cluster-gerandomiseerde trial de volgende gegevens nodig: significantieniveau; power; standaarddeviatie; klinisch relevant verschil; het aantal patiënten per cluster (k); correlatie tussen patiënten in hetzelfde cluster $\rho$ (gebruikelijk is $\rho > 0,05$). Bij de berekening van steekproefgrootte bij cluster-gerandomiseerde trials wordt vaak aangeraden een zogenaamde inflatiefactor van $1+(n-1)\rho$ te gebruiken met n = de gemiddelde clustergrootte en $\rho$ de [intraclass correlatiecoëfficiënt](Intraclass-correlatie-coefficient). Er is een stap voor stap uitleg hierover verschenen <cite> [mccarthy2007]</cite>.
+Je hebt voor de berekening van de sample size bij een cluster-gerandomiseerde trial de volgende gegevens nodig: significantieniveau; power; standaarddeviatie; klinisch relevant verschil; het aantal patiënten per cluster (k); correlatie tussen patiënten in hetzelfde cluster $\rho$ (gebruikelijk is $\rho > 0,05$). Bij de berekening van steekproefgrootte bij cluster-gerandomiseerde trials wordt vaak aangeraden een zogenaamde inflatiefactor van $1+(n-1)\rho$ te gebruiken met n = de gemiddelde clustergrootte en $\rho$ de [intraclass correlatiecoëfficiënt](Intraclass-correlatie-coefficient). Er is een stap voor stap uitleg hierover verschenen [<a href="#ref-mccarthy2007">15</a>].
 
 ### Hoe kan ik een sample size berekening doen in een hiërarchisch design?
 
@@ -221,7 +221,7 @@ Voor de sample size berekening in een hiërarchisch design kunnen vaak de [simpe
 ### Kan ik bij een diagnostische studie een poweranalyse doen?
 
 Bij een diagnostische studie wordt vaak de [sensitiviteit en specificiteit](Diagnostisch-onderzoek#wat-wordt-bedoeld-met-sensitiviteit-en-specificiteit) van een diagnostisch instrument geanalyseerd. Uit een powerberekening vind je hoeveel positieve en negatieve mensen je nodig hebt om sensitiviteit en specificiteit met een bepaalde power te kunnen toetsen. Afhankelijk van hoe vaak beide typen voorkomen in de populatie heb je dan een bepaalde steekproefgrootte nodig. Je kunt je voorstellen dat het aantal van de meest zeldzame soort bepalend is voor de steekproefgrootte. Sample size voor sensitiviteit en specificiteit bereken je apart. 
-In [nQuery](Statistische-software#nquery-advisor) kun voor een poweranalyse op de sensitiviteit bijvoorbeeld het volgende doen. Bereken de sample size voor 1 proportie (kies: Proportions – one Group – Confidence Interval). De 'expected proportion' kun je opvatten als de beoogde sensitiviteit terwijl je met de 'distance from proportion to limit' de gewenste breedte (1 kant op) van het betrouwbaarheidsinterval rond de sensitiviteit aangeeft. De zo berekende sample size heeft betrekking op het aantal patienten dat positief scoort op de gouden standaard. Stel je verwacht in je studiepopulatie een 'prevalentie' van 0,33 dan moet je berekende sample size met (1/0,33=3) vermenigvuldigen voor het totaal benodigd aantal personen. Er zijn voorbeelden van dit soort berekeningen gepubliceerd <cite>[lameris2007]</cite>, ook zijn hiervoor nomograms gepubliceerd <cite>[carley2005]</cite>.
+In [nQuery](Statistische-software#nquery-advisor) kun voor een poweranalyse op de sensitiviteit bijvoorbeeld het volgende doen. Bereken de sample size voor 1 proportie (kies: Proportions – one Group – Confidence Interval). De 'expected proportion' kun je opvatten als de beoogde sensitiviteit terwijl je met de 'distance from proportion to limit' de gewenste breedte (1 kant op) van het betrouwbaarheidsinterval rond de sensitiviteit aangeeft. De zo berekende sample size heeft betrekking op het aantal patienten dat positief scoort op de gouden standaard. Stel je verwacht in je studiepopulatie een 'prevalentie' van 0,33 dan moet je berekende sample size met (1/0,33=3) vermenigvuldigen voor het totaal benodigd aantal personen. Er zijn voorbeelden van dit soort berekeningen gepubliceerd [<a href="#ref-lameris2007">16</a>], ook zijn hiervoor nomograms gepubliceerd [<a href="#ref-carley2005">17</a>].
 
 ### Welke informatie heb ik nodig voor een poweranalyse als ik een niet-parametrische test gebruik?
 
@@ -257,13 +257,13 @@ Je ziet dat in het tweede geval, bij een werkelijk percentage van 50% het moeili
 
 ### Hoeveel patiënten heb ik bij een pilot studie nodig?
 
-Er zijn geen duidelijke regels over hoeveel patiënten je meeneemt als je een pilot studie uitvoert. Als de doel van de pilot studie is om een schatting van de gemiddelde en standaarddeviatie te krijgen, raden sommige statistici 12 patiënten per groep aan <cite>[julios2005]</cite>. Als je een schatting van een proportie, Pearson's correlatie coëfficiënt, Cronbach's alpha coëfficiënt of de effect size wilt maken zijn andere aantallen nodig <cite>[hertzog2008]</cite>.
+Er zijn geen duidelijke regels over hoeveel patiënten je meeneemt als je een pilot studie uitvoert. Als de doel van de pilot studie is om een schatting van de gemiddelde en standaarddeviatie te krijgen, raden sommige statistici 12 patiënten per groep aan [<a href="#ref-julios2005">18</a>]. Als je een schatting van een proportie, Pearson's correlatie coëfficiënt, Cronbach's alpha coëfficiënt of de effect size wilt maken zijn andere aantallen nodig [<a href="#ref-hertzog2008">19</a>].
 
 ### Hoeveel patiënten heb ik minder nodig als ik een cross-over studie doe i.p.v. een studie met parallelle groepen?
 
 *Ik doe onderzoek bij gezonde proefpersonen; omdat ik ze blootstel aan straling, willen we het aantal proefpersonen beperken. Daarom overwegen we een cross-over design. In hoeverre kunnen we met dit ontwerp de groepsgrootte beperken?*
 
-Je kunt de volgende rekenregel toepassen om het contrast in steekproefomvang tussen het parallelle en cross-over design te bepalen <cite>[bonten2012]</cite> 
+Je kunt de volgende rekenregel toepassen om het contrast in steekproefomvang tussen het parallelle en cross-over design te bepalen [<a href="#ref-bonten2012">20</a>] 
 
 $n_{cross-over} = \frac{((1-r) * n_{parallel})}{2}$.
 
@@ -273,7 +273,7 @@ Hierbij is r de [correlatie](Correlatie) tussen metingen binnen dezelfde persone
 
 *In mijn studie wil ik het kijken naar het verband tussen een continue uitslag van een diagnostische test en een dichotome uitkomst (gouden standaard). Ik wil daarvoor een [logistische regressie](Logistische-regressie) te gebruiken en denk nu na over benodigde sample size. Ik heb verschillende aannames ingevoerd in zowel [nQuery](Statistische-software) als [PASS](Statistische-software), maar beide programma's geven verschillende benodigde groepsgroottes terug. Welke moet ik van uit gaan?*
 
-Ik heb de door nQuery <cite>[hsieh1989]</cite> en PASS <cite>[hsieh1998]</cite> genoemde referenties erbij genomen. Hieruit blijkt dat de berekening van nQuery een ‘upper bound’ benadering gebruikt waardoor die doorgaans hogere groepsgroottes zal berekenen dan benodigd. Ik raad je dus aan om voor jouw berekening niet nQuery te gebruiken, maar PASS of om de juiste formules <cite>[hsieh1998]</cite>zelf toe te passen.
+Ik heb de door nQuery [<a href="#ref-hsieh1989">21</a>] en PASS [<a href="#ref-hsieh1998">22</a>] genoemde referenties erbij genomen. Hieruit blijkt dat de berekening van nQuery een ‘upper bound’ benadering gebruikt waardoor die doorgaans hogere groepsgroottes zal berekenen dan benodigd. Ik raad je dus aan om voor jouw berekening niet nQuery te gebruiken, maar PASS of om de juiste formules [<a href="#ref-hsieh1998">22</a>]zelf toe te passen.
 
 ### Hoeveel patienten heb ik nodig voor een genome wide associatie studie?
 
@@ -301,11 +301,11 @@ Overigens zien we zelden zulke sterke associaties bij SNPs, meestal zijn de [odd
 
 *Ik wil een predictiemodel voor een binaire (0/1) uitkomst bouwen. Van hoeveel patiënten heb ik data nodig?*
 
-In deze situatie gaat het niet om het aantal patiënten, maar om het aantal events ("1") en non-events ("0"). Per parameter dat je in je predictiemodel schat, heb je minimaal 20 events en minimaal 20 non-events nodig <cite>[ogundimu2016]</cite>. Je hebt dus zoveel patiënten nodig dat het aannemelijk is dat je minimaal 20 events (bijvoorbeeld ziekenhuissterfte) en 20 non-events (bijvoorbeeld levend uit het ziekenhuis ontslagen) per parameter die je wil schatten. Maar om een goede schatting van de benodigde aantal kan het nodig zijn om ook andere factoren mee te nemen <cite>[smeden2018]</cite>.
+In deze situatie gaat het niet om het aantal patiënten, maar om het aantal events ("1") en non-events ("0"). Per parameter dat je in je predictiemodel schat, heb je minimaal 20 events en minimaal 20 non-events nodig [<a href="#ref-ogundimu2016">23</a>]. Je hebt dus zoveel patiënten nodig dat het aannemelijk is dat je minimaal 20 events (bijvoorbeeld ziekenhuissterfte) en 20 non-events (bijvoorbeeld levend uit het ziekenhuis ontslagen) per parameter die je wil schatten. Maar om een goede schatting van de benodigde aantal kan het nodig zijn om ook andere factoren mee te nemen [<a href="#ref-smeden2018">24</a>].
 
 *Ik wil een predictiemodel voor een continue uitkomst bouwen. Van hoeveel patiënten heb ik data nodig?*
 
-Het antwoord hierop is vrij complex, er zijn wel een aantal artikelen die handvatten rondom het aantal benodigde patiënten kunnen geven <cite>[knofczynski2007 , brooks2012]</cite>. 
+Het antwoord hierop is vrij complex, er zijn wel een aantal artikelen die handvatten rondom het aantal benodigde patiënten kunnen geven [<a href="#ref-knofczynski2007">25</a>,<a href="#ref-brooks2012">26</a>]. 
 
 Denk bij het plannen van een studie om een predictiemodel te bouwen ook aan de eventueel benodigde data voor het (intern)valideren van het model!
 
@@ -320,57 +320,31 @@ Als je met andere proporties werkt, kan het nodig zijn om de optie "Exact test f
 
 ## Referenties
 
-<biblio>
-1. park2010 Park HM. Hypothesis Testing and Statistical Power of a Test. 2010. [Link](http://hdl.handle.net/2022/19738)
-
-1. knottnerus2001 Knottnerus JA, Bouter LM. The ethics of sample size: Two-sided testing and one-sided thinking. Journal of Clinical Epidemiology. 2001 Feb; 54(2): 109-110. [DOI](https://doi.org/10.1016/S0895-4356(00)00276-6)
-
-1. westlund2016 Westlund E, Stuart EA. The Nonuse, Misuse, and Proper Use of Pilot Studies in Experimental Evaluation Research. American Journal of Evaluation. 2017 38(2), 246–261. [DOI](https://doi.org/10.1177/1098214016651489)
-
-1. EMAE9 European Medicines Agency. Note for guidance on statistical principles for clinical trials (CPMP/ICH/363/96). [download from ema website](https://www.ema.europa.eu/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf)
-
-1. peace1989 Peace KE. The alternative hypothesis: One-sided or two-sided? Journal of Clinical Epidemiology. 1989 42(5): 473-476. [DOI](https://doi.org/10.1016/0895-4356(89)90137-6)
-
-1. levine2001 Levine M, Ensom MHH. Post Hoc Power Analysis: An Idea Whose Time Has Passed? Pharmacotherapy. 2001 21(4):405-409. [DOI](https://doi.org/10.1592/phco.21.5.405.34503)
-
-1. goodman1994 Goodman SN, Berlin JA. The Use of Predicted Confidence Intervals When Planning Experiments and the Misuse of Power When Interpreting the Results. Annals Internal Medicine. 1994 121(3): 200-206. [DOI](https://doi.org/10.7326/0003-4819-121-3-199408010-00008)
-
-1. lenth2001 Lenth RV. Some Practical Guidelines for Effective Sample Size Determination. The American Statistician. 2001 55(3): 187-193. [DOI](https://www.jstor.org/stable/2685797)
-
-1. Gelman2019a Gelman A. Don’t Calculate Post-hoc Power Using Observed Estimate of Effect Size. Annals of Surgery. 2019 269(1):e9–e10. [DOI](https://doi.org/10.1097/SLA.0000000000002908)
-
-1. Gelman2019b Gelman A. Post-hoc Power Using Observed Estimate of Effect Size is too Noisy to be Useful. 2019 270(2):e64. [DOI](https://doi.org.10.1097/SLA.0000000000003089)
-
-1. mccarthy2007  McCarthy WF. Assessment of Sample Size and Power for the Analysis of Clustered Matched-Pair Data. COBRA Preprint Series. Working Paper 28. July 2007. [DOI](http://biostats.bepress.com/cobra/art28).
-
-1. lameris2007 Lameris W, van Randen A, Dijkgraaf MGW, Bossuyt PMM, Stoker J, Boermeester MA. Optimization of diagnostic imaging use in patients with acute abdominal pain (OPTIMA): Design and rationale. BMC Emerg Med. 2007 7: 9.  [DOI](https://dx.doi.org/10.1186%2F1471-227X-7-9).
-
-1. carley2005 Carley S, Dosman S, Jones SR, Harrison M. Simple nomograms to calculate sample size in diagnostic studies. Emergency Medicine Journal 2005 22(5) 180-181. [DOI](http://dx.doi.org/10.1136/emj.2003.011148)
-
-1. julios2005 Julious SA. Sample size of 12 per group rule of thumb for a pilot study. Pharmaceutical Statistics. 2005 4(4) 287-291. [DOI](https://doi.org/10.1002/pst.185).
-
-1. hertzog2008 Hertzog MA. Considerations in determining sample size for pilot studies. Research in Nursing and Health. 2008 31(2) 180-191. [DOI](https://doi.org/10.1002/nur.20247). 
-
-1. bonten2012 Bonten TN, Siegerink B, van der Bom JG. Cross-overstudies. Ned Tijdschr Geneeskd. 2012 156:A5542. [Link](https://www.ntvg.nl/artikelen/cross-overstudies)
-
-1. hsieh1989 Hsieh FY. Sample size tables for logistic regression. Statistics in Medicine. 1989 8(7) 795-802. [DOI](https://doi.org/10.1002/sim.4780080704) 
-
-1. hsieh1998 Hsieh FY, Bloch DA, Larsen MD. A simple method of sample size calculation for linear and logistic regression. Statistics in Medicine. 1998 17(14) 1623-1634. [DOI](https://doi.org/10.1002/(SICI)1097-0258(19980730)17:14<1623::AID-SIM871>3.0.CO;2-S)
-
-1. ogundimu2016 Ogundimu EO, Altman DG, Collins GS. Adequate sample size for developing prediction models is not simply related to events per variable. Journal of Clinical Epidemiology. 2016 76 175-182. [DOI](https://doi.org/10.1016/j.jclinepi.2016.02.031)
-
-1. smeden2018 van Smeden M, Moons KGM, de Groot JAH, Collins GS, Altman DG, Eijkemans MJC, Reitsma JB. Sample size for binary logistic prediction models: Beyond events per variable criteria. Statistical Methods in Medical Research 2018. [DOI](https://doi.org/10.1177/0962280218784726)
-
-1. knofczynski2007 Knofczynski GT, Mundfrom D. Sample Sizes When Using Multiple Linear Regression for Prediction. Educational and Psychological Measurement. 2007 68(3). [DOI](https://doi.org/10.1177/0013164407310131)
-
-1. brooks2012 Brooks GP, Barcikowski RS. The PEAR Method for Sample Sizes in Multiple Linear Regression. Multiple Linear Regression Viewpoints. 2012 38(2) 1-16. [Link](http://www.glmj.org/archives/articles/Brooks_v38n2.pdf)
-
-1. florey1993 Florey CD. Sample size for beginners. BMJ 1993 306 1181-4 [DOI](https://doi.org/10.1136/bmj.306.6886.1181)
-
-1. kerry1998 Kerry SM, Bland JM, Statistics notes: sample size in cluster randomization. BMJ 1998 volume 316(5):549. [DOI](https://doi.org/10.1136/bmj.316.7130.549)
-
-1. jones2003 Jones SR, Carley S, Harrison M.  An introduction to power and sample size estimation, Emergency Medicine Journal, 2003 20(5):453-458 [DOI](http://dx.doi.org/10.1136/emj.20.5.453)
-
-1. zou2012 Zou GY. Sample size formulas for estimating intraclass correlation coefficients with precision and assurance. Stat Med. 2012 31(29):3972-81. [DOI](http://dx.doi.org/10.1002/sim.5466) 
-
-</biblio>
+<ol>
+<li id="ref-jones2003">Jones SR, Carley S, Harrison M.  An introduction to power and sample size estimation, Emergency Medicine Journal, 2003 20(5):453-458 <a href="http://dx.doi.org/10.1136/emj.20.5.453">DOI</a></li>
+<li id="ref-florey1993">Florey CD. Sample size for beginners. BMJ 1993 306 1181-4 <a href="https://doi.org/10.1136/bmj.306.6886.1181">DOI</a></li>
+<li id="ref-park2010">Park HM. Hypothesis Testing and Statistical Power of a Test. 2010. <a href="http://hdl.handle.net/2022/19738">Link</a></li>
+<li id="ref-knottnerus2001">Knottnerus JA, Bouter LM. The ethics of sample size: Two-sided testing and one-sided thinking. Journal of Clinical Epidemiology. 2001 Feb; 54(2): 109-110. <a href="https://doi.org/10.1016/S0895-4356(00)00276-6">DOI</a></li>
+<li id="ref-peace1989">Peace KE. The alternative hypothesis: One-sided or two-sided? Journal of Clinical Epidemiology. 1989 42(5): 473-476. <a href="https://doi.org/10.1016/0895-4356(89)90137-6">DOI</a></li>
+<li id="ref-westlund2016">Westlund E, Stuart EA. The Nonuse, Misuse, and Proper Use of Pilot Studies in Experimental Evaluation Research. American Journal of Evaluation. 2017 38(2), 246–261. <a href="https://doi.org/10.1177/1098214016651489">DOI</a></li>
+<li id="ref-EMAE9">European Medicines Agency. Note for guidance on statistical principles for clinical trials (CPMP/ICH/363/96). <a href="https://www.ema.europa.eu/documents/scientific-guideline/ich-e-9-statistical-principles-clinical-trials-step-5_en.pdf">download from ema website</a></li>
+<li id="ref-levine2001">Levine M, Ensom MHH. Post Hoc Power Analysis: An Idea Whose Time Has Passed? Pharmacotherapy. 2001 21(4):405-409. <a href="https://doi.org/10.1592/phco.21.5.405.34503">DOI</a></li>
+<li id="ref-goodman1994">Goodman SN, Berlin JA. The Use of Predicted Confidence Intervals When Planning Experiments and the Misuse of Power When Interpreting the Results. Annals Internal Medicine. 1994 121(3): 200-206. <a href="https://doi.org/10.7326/0003-4819-121-3-199408010-00008">DOI</a></li>
+<li id="ref-lenth2001">Lenth RV. Some Practical Guidelines for Effective Sample Size Determination. The American Statistician. 2001 55(3): 187-193. <a href="https://www.jstor.org/stable/2685797">DOI</a></li>
+<li id="ref-Gelman2019a">Gelman A. Don’t Calculate Post-hoc Power Using Observed Estimate of Effect Size. Annals of Surgery. 2019 269(1):e9–e10. <a href="https://doi.org/10.1097/SLA.0000000000002908">DOI</a></li>
+<li id="ref-Gelman2019b">Gelman A. Post-hoc Power Using Observed Estimate of Effect Size is too Noisy to be Useful. 2019 270(2):e64. <a href="https://doi.org.10.1097/SLA.0000000000003089">DOI</a></li>
+<li id="ref-zou2012">Zou GY. Sample size formulas for estimating intraclass correlation coefficients with precision and assurance. Stat Med. 2012 31(29):3972-81. <a href="http://dx.doi.org/10.1002/sim.5466">DOI</a></li>
+<li id="ref-kerry1998">Kerry SM, Bland JM, Statistics notes: sample size in cluster randomization. BMJ 1998 volume 316(5):549. <a href="https://doi.org/10.1136/bmj.316.7130.549">DOI</a></li>
+<li id="ref-mccarthy2007">McCarthy WF. Assessment of Sample Size and Power for the Analysis of Clustered Matched-Pair Data. COBRA Preprint Series. Working Paper 28. July 2007. <a href="http://biostats.bepress.com/cobra/art28">DOI</a>.</li>
+<li id="ref-lameris2007">Lameris W, van Randen A, Dijkgraaf MGW, Bossuyt PMM, Stoker J, Boermeester MA. Optimization of diagnostic imaging use in patients with acute abdominal pain (OPTIMA): Design and rationale. BMC Emerg Med. 2007 7: 9.  <a href="https://dx.doi.org/10.1186%2F1471-227X-7-9">DOI</a>.</li>
+<li id="ref-carley2005">Carley S, Dosman S, Jones SR, Harrison M. Simple nomograms to calculate sample size in diagnostic studies. Emergency Medicine Journal 2005 22(5) 180-181. <a href="http://dx.doi.org/10.1136/emj.2003.011148">DOI</a></li>
+<li id="ref-julios2005">Julious SA. Sample size of 12 per group rule of thumb for a pilot study. Pharmaceutical Statistics. 2005 4(4) 287-291. <a href="https://doi.org/10.1002/pst.185">DOI</a>.</li>
+<li id="ref-hertzog2008">Hertzog MA. Considerations in determining sample size for pilot studies. Research in Nursing and Health. 2008 31(2) 180-191. <a href="https://doi.org/10.1002/nur.20247">DOI</a>.</li>
+<li id="ref-bonten2012">Bonten TN, Siegerink B, van der Bom JG. Cross-overstudies. Ned Tijdschr Geneeskd. 2012 156:A5542. <a href="https://www.ntvg.nl/artikelen/cross-overstudies">Link</a></li>
+<li id="ref-hsieh1989">Hsieh FY. Sample size tables for logistic regression. Statistics in Medicine. 1989 8(7) 795-802. <a href="https://doi.org/10.1002/sim.4780080704">DOI</a></li>
+<li id="ref-hsieh1998">Hsieh FY, Bloch DA, Larsen MD. A simple method of sample size calculation for linear and logistic regression. Statistics in Medicine. 1998 17(14) 1623-1634. <a href="https://doi.org/10.1002/(SICI)1097-0258(19980730)17:14<1623::AID-SIM871>3.0.CO;2-S">DOI</a></li>
+<li id="ref-ogundimu2016">Ogundimu EO, Altman DG, Collins GS. Adequate sample size for developing prediction models is not simply related to events per variable. Journal of Clinical Epidemiology. 2016 76 175-182. <a href="https://doi.org/10.1016/j.jclinepi.2016.02.031">DOI</a></li>
+<li id="ref-smeden2018">van Smeden M, Moons KGM, de Groot JAH, Collins GS, Altman DG, Eijkemans MJC, Reitsma JB. Sample size for binary logistic prediction models: Beyond events per variable criteria. Statistical Methods in Medical Research 2018. <a href="https://doi.org/10.1177/0962280218784726">DOI</a></li>
+<li id="ref-knofczynski2007">Knofczynski GT, Mundfrom D. Sample Sizes When Using Multiple Linear Regression for Prediction. Educational and Psychological Measurement. 2007 68(3). <a href="https://doi.org/10.1177/0013164407310131">DOI</a></li>
+<li id="ref-brooks2012">Brooks GP, Barcikowski RS. The PEAR Method for Sample Sizes in Multiple Linear Regression. Multiple Linear Regression Viewpoints. 2012 38(2) 1-16. <a href="http://www.glmj.org/archives/articles/Brooks_v38n2.pdf">Link</a></li>
+</ol>
