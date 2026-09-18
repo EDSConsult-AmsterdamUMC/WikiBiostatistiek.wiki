@@ -76,7 +76,7 @@
 <li><a href="Intraclass-correlatie-coefficient">intraclass correlatie coefficient</a></li>
 </ul></td>
   <td><ul>
-observationeel-onderzoek
+<li>observationeel onderzoek</li>
 <li><a href="Diagnostisch-onderzoek">diagnostisch onderzoek</a></li>
 <li><a href="Systematische-reviews">systematische reviews</a></li>
 <li><a href="Meta-analyse">meta-analyse</a></li>
