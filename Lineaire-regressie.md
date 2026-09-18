@@ -315,7 +315,7 @@ Bekijken we nu het verschil in cortisolwaarden bij toename van 1 unit X:
 
 Dan is dit, gebruikmakend van de rekenregels, gelijk aan:
 
-> cortisol = <span style="background-color:lightgrey> exp(intercept + B*X) </span style> * exp(B) 
+> cortisol = exp(intercept + B*X)*exp(B) 
 
 Nu is het gearceerde gedeelte van bovenstaande vergelijking precies gelijk aan de cortisolwaarde op het "beginpunt", dus inderdaad: een unit extra X geeft vermenigvuldiging van de cortisolwaarde met de factor exp(B). En ook inderdaad: indien de exp(B) = 0.97, dan geeft vermenigvuldiging hiermee een afname van 3%.
 
