@@ -2,6 +2,14 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Wanneer gebruik ik de McNemar toets?](#wanneer-gebruik-ik-de-mcnemar-toets)
+- [Kan ik de McNemar gebruiken bij het vergelijken van sens en spec van twee testen uitgevoerd bij dezelfde patienten ?](#kan-ik-de-mcnemar-gebruiken-bij-het-vergelijken-van-sens-en-spec-van-twee-testen-uitgevoerd-bij-dezelfde-patienten)
+- [Kan ik bij een 0 in mijn 2x2 tabel de McNemar toets nog gebruiken?](#kan-ik-bij-een-0-in-mijn-2x2-tabel-de-mcnemar-toets-nog-gebruiken)
+- [Waar vind ik de McNemar test in SPSS?](#waar-vind-ik-de-mcnemar-test-in-spss)
+- [Referenties](#referenties)
+
 De McNemar toets is een toets voor het vergelijken van [gepaarde](KEUZE-TOETS#heb-ik-gepaarde-of-ongepaarde-data) proporties. Bijvoorbeeld bij het vergelijken van een voor en een na meting. De toets wordt ook wel McNemar's test of symmetry of McNemar symmetry chi-square test genoemd, omdat er gekeken wordt of de cellen van de 2x2 tabel symmetrisch verdeeld zijn.
 
 Als de twee metingen niet gepaard zijn (maar bij verschillende groepen patienten bepaald), wordt er voor het vergelijken van proporties gebruik gemaakt van de [Chi-kwadraat toets](Chi-kwadraat-toets) of [Fisher's exact toets](Fisher's-exact-toets).
@@ -82,6 +90,4 @@ Je vindt de McNemar toets in SPSS 16 onder Analyze -> Nonparametric Tests -> Leg
 
 ## Referenties
 
-<ul>
-<li></li>
-</ul>
+-

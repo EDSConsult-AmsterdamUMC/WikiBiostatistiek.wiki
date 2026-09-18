@@ -3,6 +3,19 @@
 > **Auteur:** prof. dr. R.J. de Haan  
 > **Co-auteur:** M. Soete
 
+## Inhoud
+
+- [Relatief risico](#relatief-risico)
+- [Relatieve risicoreductie](#relatieve-risicoreductie)
+- [Absolute risicoreductie](#absolute-risicoreductie)
+- [Number Needed to Treat](#number-needed-to-treat)
+- [Odds ratio](#odds-ratio)
+- [Hoe kan ik in SPSS het betrouwbaarheidsinterval van een odds ratio krijgen als ik enkel een kruistabel heb?](#hoe-kan-ik-in-spss-het-betrouwbaarheidsinterval-van-een-odds-ratio-krijgen-als-ik-enkel-een-kruistabel-heb)
+- [Hoe werkt de diagnostische odds ratio?](#hoe-werkt-de-diagnostische-odds-ratio)
+- [Hoe transformeer ik een OR van onder de 1 naar een OR boven de 1?](#hoe-transformeer-ik-een-or-van-onder-de-1-naar-een-or-boven-de-1)
+- [Kan ik een OR interpreteren als een RR?](#kan-ik-een-or-interpreteren-als-een-rr)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+
 Een associatie tussen twee [dichotome/binaire variabelen](KEUZE-TOETS#binaire-variabelen) kan worden weergegeven als een 2x2 kruistabel (*contingency table*). Er bestaan verschillende manieren om dergelijke associaties te kwantificeren. 
 
 ## Relatief risico
@@ -10,13 +23,11 @@ Een associatie tussen twee [dichotome/binaire variabelen](KEUZE-TOETS#binaire-va
 Het relatieve risico (RR), ook wel risk ratio genoemd, is een bekende associatiemaat voor variabelen met twee uitkomstcategorieën. De maat drukt de sterkte uit van het verband tussen een determinant en een uitkomst. De waarden van het RR liggen tussen 0 (maximale negatieve associatie) en +oneindig (maximale positieve associatie), terwijl bij het ontbreken van associatie het RR gelijk is aan 1.
 Laten we ervan uitgaan dat we in een grootschalige, placebogecontroleerde klinische trial (n=4444) het effect willen onderzoek van langdurig statine gebruik op de reductie van sterfte. De onderzoekgroep wordt gevormd door patiënten die een myocard infarct hebben gehad of lijden aan angina pectoris. De trial laat de volgende resultaten zien.
 
-<center>
 <table>
 <tr><td></td><td> wel sterfte</td><td>geen sterfte</td><td>totaal</td></tr>
 <tr><td>statine   </td><td>182 (a)   </td><td>2039 (b)</td><td>2221 (a+b)</td></tr>
 <tr><td>placebo   </td><td>256 (c)   </td><td>1967 (d)</td><td>2223 (c+d)</td></tr>
 </table>
-</center>
 
 Het RR wordt berekend door:
 
@@ -47,13 +58,11 @@ De inverse van de ARR is de Number Needed to Treat (NNT). Deze maat geeft goed i
 De associatie tussen variabelen met twee uitkomstcategorieën kan ook uitgedrukt worden in een odds ratio (OR). De keuze tussen OR en RR is afhankelijk van het onderzoeksdesign. In het trialvoorbeeld van hiervoor is er sprake van een prospectieve studieopzet, die de mogelijkheid biedt om een absolute kans uit te rekenen op het optreden van een bepaalde uitkomst. In andere onderzoekssituaties, zoals in case-control onderzoek of retrospectief onderzoek, is het niet mogelijk deze absolute kans direct te berekenen worden, en moet een alternatieve associatiemaat worden gebruikt: de odds ratio (OR). De OR kan gezien worden als een schatter van het RR, waarbij het niet gaat om het berekenen van absolute kansen op de uitkomstvariabelen, maar om de relatieve kansen daarvan. Net als bij het RR liggen de waarden van de OR tussen 0 (maximale negatieve associatie) en +oneindig (maximale positieve associatie), terwijl bij het ontbreken van associatie de OR gelijk is aan 1.
 Laten we ervan uitgaan dat we in een case-control studie de associatie willen onderzoeken tussen roken en het krijgen van een cardiovasculaire aandoening (voorbeeld ontleend aan “Inleiding in de toegepaste biostatistiek” van J.W.R Twisk, Elsevier Gezondheidszorg, Maarssen, 2007). Onder de cases met een cardiovasculaire aandoening (=147) bevinden zich 86 rokers (59%), in de controlegroep zonder cardiovasculaire aandoening (n=53) roken 14 personen (26%).
 
-<center>
 <table>
 <tr><td></td><td> cardiov aandoening</td><td>geen cardiov aandoening</td></tr>
 <tr><td>roken   </td><td>86 (a)   </td><td>14 (b)</td></tr>
 <tr><td>niet roken   </td><td>61 (c)   </td><td>39 (d)</td></tr>
 </table>
-</center>
 
 De OR wordt berekend door:
 
@@ -98,20 +107,17 @@ Uiteraard kun je voor deze data ook een odds ratio bepalen door een univariabele
 
 De odds ratio, afgekort als OR, is een associatiemaat voor variabelen met twee uitkomstcategorieën. De odds ratio wordt in de geneeskunde vaak toegepast als risicomaat voor de associatie van een risicofactor met een ziektetoestand. Ook kan de odds ratio worden gebruikt bij het evalueren van [diagnostische testen](Diagnostisch-onderzoek), we spreken dan van de diagnostische odds ratio. De 2x2 tabel ziet er dan als volgt uit.
 
-<center>
 <table>
 <tr><td></td><td>Wel ziekte</td><td>Geen ziekte</td><td>totaal</td></tr>
 <tr><td>Positieve testuitslag</td><td>a</td><td>b</td><td>a+b</td></tr>
 <tr><td>Negatieve testuitslag</td><td>c</td><td>d</td><td>c+d</td></tr>
 <tr><td>totaal</td><td>a+c</td><td>b+d</td><td>a+b+c+d</td></tr>
 </table>
-</center>
+
  
 a is dan het aantal van de 'waar-positieven' en die frequentie is, tenzij bij gebrek aan associatie, relatief gezien altijd hoger bij diegenen die een positieve testuitslag hebben dan bij de 'negatieven' a/(a+b)> c/(c+d) en hoger dan de prevalentie (a+c)/(a+b+c+d). 'Waar-positieven' zijn personen die (terecht) positief zijn omdat ze ook tevens ziek zijn. b is dan de frequentie van de 'vals-positieven', deze scoren positief op de test maar zijn niet ziek, c is het aantal 'vals-negatieven', d is het aantal 'waar-negatieven'. De diagnostische OR is hier het product der 'waren' (a*d) gedeeld door het product der 'valsen' (b*c):
 
-<blockquote>
-<p>$OR = \frac{a/b}{c/d}=\frac{a*d}{b*c}.$</p>
-</blockquote>
+> $OR = \frac{a/b}{c/d}=\frac{a*d}{b*c}.$
 
 Is de OR van test A groter dan die van test B dan is test A diagnostisch beter dan test B. 
  
@@ -133,10 +139,6 @@ Je hebt gelijk, een OR van 1.068 betekent dat de odds op mortaliteit 7% hoger is
 
 ## Aanvullende bronnen
 
-<ul>
-<li>Een voorbeeld van het gebruik van de diagnostische odds ratio: [M. Soete (2009). The odds ratio gives proof that the PSA-test does not meet the formal requirements for  a screening test, rapid response, BMJ.](http://www.bmj.com/content/339/bmj.b3537?tab=responses)</li>
-</ul>
+- Een voorbeeld van het gebruik van de diagnostische odds ratio: [M. Soete (2009). The odds ratio gives proof that the PSA-test does not meet the formal requirements for  a screening test, rapid response, BMJ.](http://www.bmj.com/content/339/bmj.b3537?tab=responses)
 
-<ul>
-<li>[TheStatsGeek - Interpreting odds and odds ratios](http://thestatsgeek.com/2015/01/03/interpreting-odds-and-odds-ratios/) Een heldere (engelstalige) uitleg over wat de odds betekent en waarom we deze zoveel gebruiken.</li>
-</ul>
+- [TheStatsGeek - Interpreting odds and odds ratios](http://thestatsgeek.com/2015/01/03/interpreting-odds-and-odds-ratios/) Een heldere (engelstalige) uitleg over wat de odds betekent en waarom we deze zoveel gebruiken.

@@ -12,12 +12,8 @@ In [R](Statistische-software#r) kun je voor het uitvoeren van een multinomiale l
 
 ## Referenties
 
-<ul>
-<li>[UCLA uitleg over ordinale logistische regressie in R](https://stats.oarc.ucla.edu/r/dae/ordinal-logistic-regression/).</li>
-</ul>
+- [UCLA uitleg over ordinale logistische regressie in R](https://stats.oarc.ucla.edu/r/dae/ordinal-logistic-regression/).
 
-<div style="background-color:#e8f1ff; margin:0.5em; padding:1em; border:1px solid #C8D0DC;">
 Terug naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
 
-Terug naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse. 
-<div>
+Terug naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse.

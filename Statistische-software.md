@@ -2,26 +2,35 @@
 
 > **Auteur:** dr. ir. N van Geloven
 
+## Inhoud
+
+- [Algemene statistische pakketten](#algemene-statistische-pakketten)
+  - [SPSS](#spss)
+  - [R](#r)
+  - [Stata](#stata)
+  - [SAS](#sas)
+- [Randomisatiesoftware](#randomisatiesoftware)
+- [Steekproefgrootteberekeningen en poweranalyses](#steekproefgrootteberekeningen-en-poweranalyses)
+  - [nQuery Advisor](#nquery-advisor)
+  - [PASS](#pass)
+- [Meta-analyses](#meta-analyses)
+
 ## Algemene statistische pakketten
 
 ### SPSS
 
 SPSS (voluit: *Statistical Package for the Social Sciences*) is verreweg het meest gebruikte pakket in het medisch onderzoek vanwege de gebruiksvriendelijkheid (bijna alle analyses zijn via menu's te starten). 
 
-<ul>
-<li>[Handleiding basisanalyses in SPSS](https://wikistatistiek.amc.nl/images/Handleiding_voor_SPSS_20_%28versie_1.0%29.pdf)  geschreven door Saskia le Cessie (LUMC) - Deze handleiding beperkt zich tot de binnen het medisch onderzoek meest gebruikte statistische methoden zoals beschrijvende statistiek, het maken van grafieken, de statistische methoden voor het vergelijken van twee of meer groepen waarnemingen, het berekenen van correlaties en het uitvoeren van lineaire, logistische en Cox proportional hazard regressie.</li>
-</ul>
+- [Handleiding basisanalyses in SPSS](https://wikistatistiek.amc.nl/images/Handleiding_voor_SPSS_20_%28versie_1.0%29.pdf)  geschreven door Saskia le Cessie (LUMC) - Deze handleiding beperkt zich tot de binnen het medisch onderzoek meest gebruikte statistische methoden zoals beschrijvende statistiek, het maken van grafieken, de statistische methoden voor het vergelijken van twee of meer groepen waarnemingen, het berekenen van correlaties en het uitvoeren van lineaire, logistische en Cox proportional hazard regressie.
 
 ### R
 
 R is een vrij verkrijgbaar statistisch pakket te downloaden op [http://www.r-project.org](http://www.r-project.org/). Ga naar Download -> CRAN, selecteer een 'mirror' en installeer het pakket. Omdat R een zogeheten open source structuur kent, zijn nieuwe statistische ontwikkeling direct beschikbaar via nieuwe downloadbare packages. Het is een zeer krachtig en flexibel pakket.
 
-<ul>
-<li>Introductiemanual : [Simple statistical analyses in R.pdf](http://cran.r-project.org/doc/contrib/Verzani-SimpleR.pdf). Als je de eerste paar pagina's van deze manual doorloopt, weet je de basics van het pakket.</li>
-<li>[Short-refcard](http://cran.r-project.org/doc/contrib/Short-refcard.pdf) Handige spiekkaart met veelgebruikte functies in R.</li>
-<li>Handig Youtube instructiefilmpjes over het importeren data uit SPSS in R: [filmpje1](http://youtu.be/gQTASLjgviE), [filmpje2](http://youtu.be/jGPl8I6lSsM), [filmpje3](http://youtu.be/9kImnwZHQyc).</li>
-<li>Youtube kanaal ['Intro to R'](http://www.youtube.com/playlist?list=PLOU2XLYxmsIK9qQfztXeybpHvru-TrqAP).</li>
-</ul>
+- Introductiemanual : [Simple statistical analyses in R.pdf](http://cran.r-project.org/doc/contrib/Verzani-SimpleR.pdf). Als je de eerste paar pagina's van deze manual doorloopt, weet je de basics van het pakket.
+- [Short-refcard](http://cran.r-project.org/doc/contrib/Short-refcard.pdf) Handige spiekkaart met veelgebruikte functies in R.
+- Handig Youtube instructiefilmpjes over het importeren data uit SPSS in R: [filmpje1](http://youtu.be/gQTASLjgviE), [filmpje2](http://youtu.be/jGPl8I6lSsM), [filmpje3](http://youtu.be/9kImnwZHQyc).
+- Youtube kanaal ['Intro to R'](http://www.youtube.com/playlist?list=PLOU2XLYxmsIK9qQfztXeybpHvru-TrqAP).
 
 ### Stata
 
@@ -49,17 +58,11 @@ PASS is een alternatief programma voor het berekenen van [sample sizes](Powerana
 
 Binnen de algemene statistiekpakketten zijn er meerdere opties voor het uitvoeren van meta-analyses:
 
-<ul>
-<li>Er zijn diverse packages voor R om meta-analyses uit te voeren. Een goed startpunt is [de CRAN task view meta-analysis](https://cran.r-project.org/web/views/MetaAnalysis.html). </li>
-</ul>
+- Er zijn diverse packages voor R om meta-analyses uit te voeren. Een goed startpunt is [de CRAN task view meta-analysis](https://cran.r-project.org/web/views/MetaAnalysis.html). 
 
-<ul>
-<li>STATA heeft sinds versie 16 een meta-analyse command, bovendien zijn er diverse packages voor meta-analyse geschreven. Je kunt op deze [STATA website](https://www.stata.com/support/faqs/statistics/meta-analysis/) meer hierover lezen.</li>
-</ul>
+- STATA heeft sinds versie 16 een meta-analyse command, bovendien zijn er diverse packages voor meta-analyse geschreven. Je kunt op deze [STATA website](https://www.stata.com/support/faqs/statistics/meta-analysis/) meer hierover lezen.
 
-<ul>
-<li>Ook de meest recente versies van SPSS bieden verschillende voorgeprogrammeerde routines. In [deze SPSS-documentatie](https://www.ibm.com/docs/en/spss-statistics/28.0.0?topic=features-meta-analysis) vind je welke.</li>
-</ul>
+- Ook de meest recente versies van SPSS bieden verschillende voorgeprogrammeerde routines. In [deze SPSS-documentatie](https://www.ibm.com/docs/en/spss-statistics/28.0.0?topic=features-meta-analysis) vind je welke.
 
 Naast de algemene statistiekpakketten is Review Manager (RevMan) een veelgebruikte optie. RevMan is ontworpen om een Cochrane Review te schrijven en faciliteert (als enige in dit rijtje) zowel data-extractie als verschillende typen meta-analyses. De (offline) desktopversie ([RevMan 5](https://community.cochrane.org/news/what-you-need-know-about-improvements-data-management-revman)) wordt echter niet langer ondersteund door Cochrane. In plaats daarvan is RevMan Web gekomen, daarvoor is een Cochrane-account nodig.
 

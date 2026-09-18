@@ -3,6 +3,34 @@
 > **Auteur:** dr. M.D.J. Wolvers  
 > **Co-auteur:** Jeroen Hoogland en Nan van Geloven
 
+## Inhoud
+
+- [Wat is multivariabele regressie?](#wat-is-multivariabele-regressie)
+- [Waarvoor kun je multivariabele regressie gebruiken?](#waarvoor-kun-je-multivariabele-regressie-gebruiken)
+  - [Beschrijven](#beschrijven)
+  - [Voorspellen](#voorspellen)
+  - [Verklaren](#verklaren)
+    - [Experimenteel onderzoek](#experimenteel-onderzoek)
+      - [Multivariabele regressie voor efficiëntie](#multivariabele-regressie-voor-efficiëntie)
+    - [Observationeel onderzoek](#observationeel-onderzoek)
+      - [Multivariabele regressie om te corrigeren voor confounding](#multivariabele-regressie-om-te-corrigeren-voor-confounding)
+      - [Table 2 fallacy](#table-2-fallacy)
+  - [Let op: Vaak is verklaren wel degelijk het doel!](#let-op-vaak-is-verklaren-wel-degelijk-het-doel)
+- [Veelgestelde vragen](#veelgestelde-vragen)
+  - [Wat is overfitting en waarom is dat een probleem?](#wat-is-overfitting-en-waarom-is-dat-een-probleem)
+  - [Hoe kies ik welke variabelen ik meeneem in mijn multivariabele model?](#hoe-kies-ik-welke-variabelen-ik-meeneem-in-mijn-multivariabele-model)
+  - [Ik heb backwards selection gebruikt - hoe interpreteer ik mijn resultaten?](#ik-heb-backwards-selection-gebruikt---hoe-interpreteer-ik-mijn-resultaten)
+  - [Hoe kan ik het best mijn variabelen selecteren, dmv handmatige selectie of met een automatische procedure?](#hoe-kan-ik-het-best-mijn-variabelen-selecteren-dmv-handmatige-selectie-of-met-een-automatische-procedure)
+  - [Hoe rapporteer ik de resultaten van mijn multivariabele model?](#hoe-rapporteer-ik-de-resultaten-van-mijn-multivariabele-model)
+  - [Hoe zorg ik voor een heldere en gebruiksvriendelijke presentatie van mijn multivariabele model?](#hoe-zorg-ik-voor-een-heldere-en-gebruiksvriendelijke-presentatie-van-mijn-multivariabele-model)
+  - [Hoe selecteer ik mbv univariabele regressiefactoren voor in een multivariabele regressie?](#hoe-selecteer-ik-mbv-univariabele-regressiefactoren-voor-in-een-multivariabele-regressie)
+  - [Hoe kies ik welke variabelen ik in mijn model moet meenemen?](#hoe-kies-ik-welke-variabelen-ik-in-mijn-model-moet-meenemen)
+  - [Er is overlap tussen twee van onze voorspellers, mogen deze samen in een multivariabel model?](#er-is-overlap-tussen-twee-van-onze-voorspellers-mogen-deze-samen-in-een-multivariabel-model)
+  - [Hoe moet ik corrigeren voor baseline waardes?](#hoe-moet-ik-corrigeren-voor-baseline-waardes)
+- [Referenties](#referenties)
+  - [Aanvullende bronnen](#aanvullende-bronnen)
+- [Verder lezen](#verder-lezen)
+
 # Wat is multivariabele regressie?
 
 Multivariabele regressie is een vorm van regressie waarbij er meerdere variabelen tegelijkertijd gerelateerd worden aan een uitkomstmaat. Deze variabelen worden ook wel covariaten, voorspellers, predictoren, onafhankelijke variabelen of factoren genoemd. De meeste multivariabele regressiemodellen in de klinische literatuur behoren tot de familie van [generalized linear models](https://en.wikipedia.org/wiki/Generalized_linear_model). Dit omvat naast [lineaire regressie](Lineaire-regressie) ook [logistische](Logistische-regressie) en [multinomiale logistische regressie](Multinomiale-logistische-regressie). Daarnaast is [Cox regressie](Survival-analyse#cox-regressie) een veelgebruikte vorm van multivariabele regressie. Deze pagina richt zich op de algemene principes van regressie met meerdere covariaten en gaat uit van een dataset met [onafhankelijke observaties](Herhaalde-metingen).
@@ -58,10 +86,8 @@ Om tot een concrete onderzoeksvraag en estimand te komen, kan het nuttig zijn om
 
 Een multivariabel regressiemodel is een gereedschap dat kan worden gebruikt voor het corrigeren van confounding en selection bias. Er zijn meerdere manieren waarop dit gerealiseerd kan worden, zoals
  
-<ol>
-<li>een *sufficient adjustment set* opnemen als covariaten in een multivariabel regressiemodel <cite>[Greenland1999]</cite>. </li>
-<li>of, in meerdere stappen, *inverse propensity score weighting* (IPSW) of *inverse probability of treatment weights*  (IPTW) gebruiken. Daarbij wordt multivariabele regressiemodel gebruikt om een weging mee te geven aan observaties (meestal: patiënten) in de uiteindelijke analyse <cite>[Chesnaye2021]</cite>. </li>
-</ol>
+1. een *sufficient adjustment set* opnemen als covariaten in een multivariabel regressiemodel <cite>[Greenland1999]</cite>. 
+1. of, in meerdere stappen, *inverse propensity score weighting* (IPSW) of *inverse probability of treatment weights*  (IPTW) gebruiken. Daarbij wordt multivariabele regressiemodel gebruikt om een weging mee te geven aan observaties (meestal: patiënten) in de uiteindelijke analyse <cite>[Chesnaye2021]</cite>. 
 In beide scenario’s is een aanpak te prefereren waarbij van tevoren in een statistisch analyseplan voor elke onderzoeksvraag is vastgesteld en beargumenteerd hoe elke variabelen word gebruikt om een zo relevant mogelijk schatting van de estimand op te leveren. Het is raadzaam om bij het vaststellen van de set van confounders gebruik te maken van *directed acyclic graphs* (DAGs). [Deze introductie](https://cran.r-project.org/web/packages/ggdag/vignettes/intro-to-dags.html) in R en [deze gratis online cursus](https://www.edx.org/learn/data-analysis/harvard-university-causal-diagrams-draw-your-assumptions-before-your-conclusions) zijn mogelijk nuttige startpunten.
 
 #### Table 2 fallacy
@@ -136,58 +162,48 @@ Indien de overlap tussen twee voorspellers hoog is, dan zal het model zoals je z
 
 ''Wij doen een onderzoek naar het voorspellers van fysiek functioneren na totale heup prothesen. Onze uitkomst maat van fysiek functioneren, HOOS (Hip disability and Osteoarthristis Outcome Score), drukt de functie uit op een schaal van 0-100 gemeten op de baseline en na 2 jaar. De volgende regressies met als voorspeller leeftijd en als afhankelijke variabele de HOOS zijn gedaan.
 
-<ul>
-<li>''1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503</li>
-<li>''2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503</li>
-<li>''3. uitkomst HOOS verschil score tussen 2 jaar en baseline, predictor leeftijd (ongecorrigeerd), p-waarde voor leeftijd: 0.048</li>
-</ul>
+- ''1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
+- ''2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
+- ''3. uitkomst HOOS verschil score tussen 2 jaar en baseline, predictor leeftijd (ongecorrigeerd), p-waarde voor leeftijd: 0.048
 
 ''Zoals u ziet is er een verschil in significantie afhankelijk van de correctie voor baseline. Welke uitkomst moet ik gebruiken?
 
 Je onderzoeksvraag verdient mogelijk nog wat aanscherping. Zie [deze paragraaf](Multivariabele-regressie-voorlopig#let-op-vaak-is-verklaren-wel-degelijk-het-doel).
-<ul>
-<li>Het gebruik van de term voorspellers, lijkt te duiden op het zo goed mogelijk willen 'voorspellen' van fysiek functioneren na totale heupprothese. </li>
-<li>De term 'correctie', en het interpreteren van de p-waarden, duidt echter op een 'verklarende' onderzoeksvraag. Het antwoord hieronder leunt dan ook op deze laatste interpretatie van je onderzoeksdoel. </li>
-</ul>
+- Het gebruik van de term voorspellers, lijkt te duiden op het zo goed mogelijk willen 'voorspellen' van fysiek functioneren na totale heupprothese. 
+- De term 'correctie', en het interpreteren van de p-waarden, duidt echter op een 'verklarende' onderzoeksvraag. Het antwoord hieronder leunt dan ook op deze laatste interpretatie van je onderzoeksdoel. 
 
 Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen leeftijd en HOOS score op baseline de schijnbare significantie in model 3 veroorzaakt. In het algemeen is het aan te raden de baseline score als covariaat mee te geven in het model, zie ook de [EMA Guideline on adjustment for baseline covariates](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials), paragraaf 4.2.6, daar staat ook de te verwachten overeenstemming van model 1 en 2 genoemd.
 
 # Referenties
 
 <biblio>
-<ol>
-<li>Carlin2024 Carlin, J. B., & Moreno-Betancur, M. (2024). On the uses and abuses of regression models: A call for reform of statistical practice and teaching. arXiv. [DOI:10.48550/arXiv.2309.06668](https://doi.org/10.48550/arXiv.2309.06668)</li>
-<li>Hamaker2020 pmid=33186867</li>
-<li>Hernan2019 Miguel A. Hernán, John Hsu & Brian Healy (2019) A Second Chance to Get Causal Inference Right: A Classification of Data Science Tasks, CHANCE, 32:1, 42-49, [DOI:10.1080/09332480.2019.1579578](https://doi.org/10.1080/09332480.2019.1579578)</li>
-<li>Hernan2018 pmid=29565659</li>
-<li>Shmueli2010 Shmueli, G. (2010). To explain or to predict? Statistical Science, 25(3), 289–310. [DOI:10.1214/10-STS330](https://doi.org/10.1214/10-STS330) </li>
-<li>Note1 Voorbeeld uit: Steyerberg, E. W., Moons, K. G. M., van der Windt, D. A., Hayden, J. A., Perel, P., Schroter, S., Riley, R. D., Hemingway, H., & Altman, D. G. (2013). Prognosis Research Strategy (PROGRESS) 3: Prognostic Model Research. PLOS Medicine, 10(2), e1001381. [DOI:10.1371/journal.pmed.1001381](https://doi.org/10.1371/journal.pmed.1001381)</li>
-<li>Westreich2013 Daniel Westreich, Sander Greenland, The Table 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients, American Journal of Epidemiology, Volume 177, Issue 4, 15 February 2013, Pages 292–298, [DOI:10.1093/aje/kws412](https://doi.org/10.1093/aje/kws412)</li>
-<li>Chesnaye2021 pmid=35035932</li>
-<li>Greenland1999 pmid=9888278</li>
-<li>Hernan2016 pmid=26994063</li>
-<li>Goetghebeur2020 Goetghebeur, E., le Cessie, S., De Stavola, B., Moodie, E. E. M., & Waernbaum, I. (2020). Formulating causal questions and principled statistical answers. Statistics in Medicine, 39(30), 4922–4948. [DOI:10.1002/sim.8741](https://doi.org/10.1002/sim.8741)</li>
-<li>Livingston2010 Livingston E, Cao J, Dimick JB. Tread Carefully With Stepwise Regression. Arch Surg. 2010;145(11):1039–1040. [doi:10.1001/archsurg.2010.240](https://doi.org/10.1001/archsurg.2010.240)</li>
-<li>McNeish2015 McNeish, D. (2015). Using Lasso for Predictor Selection and to Assuage Overfitting: A Method Long Overlooked in Behavioral Sciences. Multivariate Behavioral Research, 50(5), 471–484. [DOI:10.1080/00273171.2015.1036965](https://doi.org/10.1080/00273171.2015.1036965)</li>
-<li>Friedrich2022 pmid=36384320</li>
-<li>Babyak2004 pmid=15184705</li>
-<li>Luijken2023 pmid=36946319</li>
-</ol>
+1. Carlin2024 Carlin, J. B., & Moreno-Betancur, M. (2024). On the uses and abuses of regression models: A call for reform of statistical practice and teaching. arXiv. [DOI:10.48550/arXiv.2309.06668](https://doi.org/10.48550/arXiv.2309.06668)
+1. Hamaker2020 pmid=33186867
+1. Hernan2019 Miguel A. Hernán, John Hsu & Brian Healy (2019) A Second Chance to Get Causal Inference Right: A Classification of Data Science Tasks, CHANCE, 32:1, 42-49, [DOI:10.1080/09332480.2019.1579578](https://doi.org/10.1080/09332480.2019.1579578)
+1. Hernan2018 pmid=29565659
+1. Shmueli2010 Shmueli, G. (2010). To explain or to predict? Statistical Science, 25(3), 289–310. [DOI:10.1214/10-STS330](https://doi.org/10.1214/10-STS330) 
+1. Note1 Voorbeeld uit: Steyerberg, E. W., Moons, K. G. M., van der Windt, D. A., Hayden, J. A., Perel, P., Schroter, S., Riley, R. D., Hemingway, H., & Altman, D. G. (2013). Prognosis Research Strategy (PROGRESS) 3: Prognostic Model Research. PLOS Medicine, 10(2), e1001381. [DOI:10.1371/journal.pmed.1001381](https://doi.org/10.1371/journal.pmed.1001381)
+1. Westreich2013 Daniel Westreich, Sander Greenland, The Table 2 Fallacy: Presenting and Interpreting Confounder and Modifier Coefficients, American Journal of Epidemiology, Volume 177, Issue 4, 15 February 2013, Pages 292–298, [DOI:10.1093/aje/kws412](https://doi.org/10.1093/aje/kws412)
+1. Chesnaye2021 pmid=35035932
+1. Greenland1999 pmid=9888278
+1. Hernan2016 pmid=26994063
+1. Goetghebeur2020 Goetghebeur, E., le Cessie, S., De Stavola, B., Moodie, E. E. M., & Waernbaum, I. (2020). Formulating causal questions and principled statistical answers. Statistics in Medicine, 39(30), 4922–4948. [DOI:10.1002/sim.8741](https://doi.org/10.1002/sim.8741)
+1. Livingston2010 Livingston E, Cao J, Dimick JB. Tread Carefully With Stepwise Regression. Arch Surg. 2010;145(11):1039–1040. [doi:10.1001/archsurg.2010.240](https://doi.org/10.1001/archsurg.2010.240)
+1. McNeish2015 McNeish, D. (2015). Using Lasso for Predictor Selection and to Assuage Overfitting: A Method Long Overlooked in Behavioral Sciences. Multivariate Behavioral Research, 50(5), 471–484. [DOI:10.1080/00273171.2015.1036965](https://doi.org/10.1080/00273171.2015.1036965)
+1. Friedrich2022 pmid=36384320
+1. Babyak2004 pmid=15184705
+1. Luijken2023 pmid=36946319
 
-<ol>
-<li>Peduzzi1996 [Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. *J Clin Epidemiol*. 1996 Dec;49(12):1373-9.](http://dx.doi.org/10.1016/S0895-4356(96)00236-3)</li>
-<li>Harrel Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.</li>
-<li>Sullivan2004 pmid=15122742</li>
-</ol>
+1. Peduzzi1996 [Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. *J Clin Epidemiol*. 1996 Dec;49(12):1373-9.](http://dx.doi.org/10.1016/S0895-4356(96)00236-3)
+1. Harrel Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.
+1. Sullivan2004 pmid=15122742
 </biblio>
 
 ## Aanvullende bronnen
 
-<ul>
-<li>[Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials)</li>
-<li>[Guideline on the investigation of subgroups in confirmatory clinical trials](https://www.ema.europa.eu/en/investigation-subgroups-confirmatory-clinical-trials-scientific-guideline)</li>
-<li>[Everything You Always Wanted to Know About Evaluating Prediction Models (But Were Too Afraid to Ask)](http://www.ncbi.nlm.nih.gov/pubmed/21030068) Andrew J. Vickers and Angel M. Cronin, Urology Volume 76, Issue 6, December 2010, Pages 1298-1301. </li>
-</ul>
+- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials)
+- [Guideline on the investigation of subgroups in confirmatory clinical trials](https://www.ema.europa.eu/en/investigation-subgroups-confirmatory-clinical-trials-scientific-guideline)
+- [Everything You Always Wanted to Know About Evaluating Prediction Models (But Were Too Afraid to Ask)](http://www.ncbi.nlm.nih.gov/pubmed/21030068) Andrew J. Vickers and Angel M. Cronin, Urology Volume 76, Issue 6, December 2010, Pages 1298-1301. 
 
 # Verder lezen
 

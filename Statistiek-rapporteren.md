@@ -2,6 +2,13 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Hoe rapporteer ik de de resultaten van niet significante bevindingen?](#hoe-rapporteer-ik-de-de-resultaten-van-niet-significante-bevindingen)
+- [Hoe rapporteer ik zeer kleine p waarden?](#hoe-rapporteer-ik-zeer-kleine-p-waarden)
+- [Richtlijnen](#richtlijnen)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+
 ## Hoe rapporteer ik de de resultaten van niet significante bevindingen?
 
 ''Momenteel zijn wij bezig met het opschrijven van een onderzoek waarbij wij logistische regressie hebben gebruikt. Er bestaat enige twijfel hoe wij deze uitkomsten het best kunnen noteren in het uiteindelijke artikel. Het gaat om de resultaten met een niet significante uitkomst waarbij we nu de p-waarde hebben genoteerd en daarbij de B waarde (wanneer significant noteren we OR en confidence interval). 
@@ -23,18 +30,14 @@ In het algemeen is afronden ok, alleen als er dan 0.00 uitkomt is onduidelijk of
 
 ## Richtlijnen
 
-<ul>
-<li>[The SAMPL Guidelines.](http://www.equator-network.org/reporting-guidelines/sampl/) Basic Statistical Reporting for Articles Published in Biomedical Journals: The “Statistical Analyses and Methods in the Published Literature” or The SAMPL Guidelines</li>
-<li>[CONSORT statement](http://www.consort-statement.org/) The CONsolidated Standards of Reporting Trials Statement is intended to improve the reporting of a randomized controlled trial (RCT), enabling readers to understand a trial's design, conduct, analysis and interpretation, and to assess the validity of its results</li>
-<li>[EMA Scientific guideline](https://www.ema.europa.eu/en/ich-e9-statistical-principles-clinical-trials-scientific-guideline) ICH Topic E9 Statistical Principles for Clinical Trials</li>
-<li>[Statisticians in the Pharmaceutical Industry: Guidelines For Standard Operating Procedures for Good Statistical Practice in Clinical Research](https://journals.sagepub.com/doi/epdf/10.1177/009286159402800237) - Richtlijnen voor het volgens GCP standaarden uitvoeren en rapporteren van statistische analyses.</li>
-</ul>
+- [The SAMPL Guidelines.](http://www.equator-network.org/reporting-guidelines/sampl/) Basic Statistical Reporting for Articles Published in Biomedical Journals: The “Statistical Analyses and Methods in the Published Literature” or The SAMPL Guidelines
+- [CONSORT statement](http://www.consort-statement.org/) The CONsolidated Standards of Reporting Trials Statement is intended to improve the reporting of a randomized controlled trial (RCT), enabling readers to understand a trial's design, conduct, analysis and interpretation, and to assess the validity of its results
+- [EMA Scientific guideline](https://www.ema.europa.eu/en/ich-e9-statistical-principles-clinical-trials-scientific-guideline) ICH Topic E9 Statistical Principles for Clinical Trials
+- [Statisticians in the Pharmaceutical Industry: Guidelines For Standard Operating Procedures for Good Statistical Practice in Clinical Research](https://journals.sagepub.com/doi/epdf/10.1177/009286159402800237) - Richtlijnen voor het volgens GCP standaarden uitvoeren en rapporteren van statistische analyses.
 
 ## Aanvullende bronnen
 
-<ul>
-<li>[The Equator Network](http://www.equator-network.org/) biedt alle laatste versies van guidelines behorend bij specifieke designs (meta-analyse, diagnostische studie, observationele studie etc.)</li>
-<li>[Writing the Empirical Journal Article, Daryl J. Bem](https://psychology.yale.edu/sites/default/files/bemempirical.pdf) - Veel nuttige adviezen over wat er in een artikel moet staan. Ook adviezen over taalgebruik/vorm en over het beantwoorden van commentaar van reviewers.</li>
-<li>[Gardner MJ, Machin D, Campbell MJ, “Use of Check Lists in Assessing the Statistical Content of Medical Studies” BMJ. 1986;292:810-2](http://www.ncbi.nlm.nih.gov/pubmed/3082452)</li>
-<li>[Bailar JC, Mosteller F, “Guidelines for Statistical Reporting in Articles for Medical Journals” Ann Intern Med. 1988;108:226-73](http://www.ncbi.nlm.nih.gov/pubmed/3341656)</li>
-</ul>
+- [The Equator Network](http://www.equator-network.org/) biedt alle laatste versies van guidelines behorend bij specifieke designs (meta-analyse, diagnostische studie, observationele studie etc.)
+- [Writing the Empirical Journal Article, Daryl J. Bem](https://psychology.yale.edu/sites/default/files/bemempirical.pdf) - Veel nuttige adviezen over wat er in een artikel moet staan. Ook adviezen over taalgebruik/vorm en over het beantwoorden van commentaar van reviewers.
+- [Gardner MJ, Machin D, Campbell MJ, “Use of Check Lists in Assessing the Statistical Content of Medical Studies” BMJ. 1986;292:810-2](http://www.ncbi.nlm.nih.gov/pubmed/3082452)
+- [Bailar JC, Mosteller F, “Guidelines for Statistical Reporting in Articles for Medical Journals” Ann Intern Med. 1988;108:226-73](http://www.ncbi.nlm.nih.gov/pubmed/3341656)

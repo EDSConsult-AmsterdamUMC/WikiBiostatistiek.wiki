@@ -3,6 +3,27 @@
 > **Auteur:** prof dr R.J. de Haan  
 > **Co-auteur:** prof dr J.W.R. Twisk
 
+## Inhoud
+
+- [Wanneer gebruik ik een logistisch regressiemodel?](#wanneer-gebruik-ik-een-logistisch-regressiemodel)
+- [Hoe werkt logistische regressie?](#hoe-werkt-logistische-regressie)
+- [Hoe interpreteer ik mijn SPSS output bij gebruik van een enkelvoudig logistisch model?](#hoe-interpreteer-ik-mijn-spss-output-bij-gebruik-van-een-enkelvoudig-logistisch-model)
+- [Hoe interpreteer ik mijn SPSS output bij gebruik van een meervoudig logistisch model?](#hoe-interpreteer-ik-mijn-spss-output-bij-gebruik-van-een-meervoudig-logistisch-model)
+- [Hoe interpreteer ik de output van een continue voorspeller een logistisch model?](#hoe-interpreteer-ik-de-output-van-een-continue-voorspeller-een-logistisch-model)
+- [Hoe interpreteer ik de output van een categorische voorspeller in een logistisch model?](#hoe-interpreteer-ik-de-output-van-een-categorische-voorspeller-in-een-logistisch-model)
+- [Hoe bepaal ik of ik age als continue voorspeller of opgedeeld in categorieën meegeef aan het model?](#hoe-bepaal-ik-of-ik-age-als-continue-voorspeller-of-opgedeeld-in-categorieën-meegeef-aan-het-model)
+- [Moet ik mijn ordinale predictor als categorische variabele meegeven in het logistisch model?](#moet-ik-mijn-ordinale-predictor-als-categorische-variabele-meegeven-in-het-logistisch-model)
+- [Wat betekenen de regressiecoëfficiënten in een logistisch model?](#wat-betekenen-de-regressiecoëfficiënten-in-een-logistisch-model)
+- [Kan ik adjusted proporties krijgen uit mijn logistisch model?](#kan-ik-adjusted-proporties-krijgen-uit-mijn-logistisch-model)
+- [Mijn logistische regressie lukt niet vanwege een 0 in mijn 2x2 tabel, wat nu?](#mijn-logistische-regressie-lukt-niet-vanwege-een-0-in-mijn-2x2-tabel-wat-nu)
+- [Ik krijg een hele grote odds ratio uit mijn logistische regressie, wat kan er mis zijn?](#ik-krijg-een-hele-grote-odds-ratio-uit-mijn-logistische-regressie-wat-kan-er-mis-zijn)
+- [Ik wil een logistische regressie doen op een dataset met gematchte patiënten, hoe doe ik dat in SPSS?](#ik-wil-een-logistische-regressie-doen-op-een-dataset-met-gematchte-patiënten-hoe-doe-ik-dat-in-spss)
+- [Het effect van een scheef verdeelde voorspeller is anders in een logistisch model dan in een Mann-Whitney-test, wat nu?](#het-effect-van-een-scheef-verdeelde-voorspeller-is-anders-in-een-logistisch-model-dan-in-een-mann-whitney-test-wat-nu)
+- [Komt univariabele logistische regressie overeen met een [Chi-kwadraat toets](Chi-kwadraat-toets)?](#komt-univariabele-logistische-regressie-overeen-met-een-chi-kwadraat-toetschi-kwadraat-toets)
+- [Waar vind ik logistische regressie in SPSS?](#waar-vind-ik-logistische-regressie-in-spss)
+- [Hoeveel variabelen mag ik meegeven aan mijn model?](#hoeveel-variabelen-mag-ik-meegeven-aan-mijn-model)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+
 ## Wanneer gebruik ik een logistisch regressiemodel?
 
 Met logistische regressie kan je een [dichotome uitkomstvariabele](KEUZE-TOETS#van-welk-type-is-mijn-data) (dood versus leven, wel of geen klachten, etc.) relateren aan één of meerdere predictoren. Het basis idee achter logistische regressie is dat je de uitkomstvariabele zodanig transformeert dat er een soort [lineaire regressie](Lineaire-regressie) mogelijk is. De logistische regressiecoëfficiënten van de onafhankelijke variabelen in het model kunnen vervolgens worden omgezet in odds ratio’s.
@@ -13,10 +34,7 @@ In tegenstelling tot bij [lineaire regressie](Lineaire-regressie) gelden bij log
 
 In een logistisch regressiemodel wordt niet de dichotome uitkomst zelf gemodelleerd, maar de kans op die uitkomst. Omdat een kans loopt van minimum 0 tot maximaal 1 en bij lineaire regressie de uitkomstvariabele continu moet zijn, kunnen we de kans niet rechtstreeks als uitkomstvariabele gebruiken. We kunnen wel gebruik maken van de relatieve kans: de [odds](https://nl.wikipedia.org/wiki/Odds). Immers, de odds kan gezien worden als een continue variabele die loopt van 0 tot oneindig. Vervolgens moet er statistisch nog iets aanvullends worden gedaan. De odds loopt van 0 tot oneindig, waarden onder de 0 zijn niet mogelijk. Als uitkomstvariabele wordt daarom niet de odds gebruikt, maar de natuurlijke logaritme van de odds. Deze ln(odds), ook wel logit genoemd, kan alle waarden tussen min oneindig en oneindig aannemen. In de logistische regressievergelijking
 
-<blockquote>
-<p>$</p>
-</blockquote>
-\ln(odds)=a+b_1X_1+b_2X_2+\cdots+b_kX_k$ 
+> $\ln(odds)=a+b_1X_1+b_2X_2+\cdots+b_kX_k$ 
 
 is de natuurlijke logaritme van de odds de uitkomstvariabele, is $a$ de constante, zijn $X_i,  (i = 1,2, .., k)$ de verklarende variabelen of covariaten, en vormen $b_1, b_2, \ldots b_k$ de logistische regressiecoëfficiënten.
 
@@ -55,9 +73,7 @@ In een case-control onderzoek wordt bij 100 patiënten en 100 controlepersonen d
 
 De odds ratio (OR) voor roken in vergelijking tot niet-roken op het krijgen van een hartinfarct kan op de volgende manier berekend worden:
 
-<blockquote>
-<p>$OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3,93.$ </p>
-</blockquote>
+> $OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3,93.$ 
 
 Het 95% [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) loopt van 1,70 tot 7,86. Er is een significante associatie, want de waarde van de nulhypothese (er is geen associatie: OR = 1) ligt buiten het betrouwbaarheidsinterval.
 
@@ -68,7 +84,7 @@ We gaan deze analyse herhalen, maar nu met behulp van logistische regressie. Als
   <th colspan="10">Variables in the Equation</th>
 </tr>
 <tr>
-  <td>colspan="2" rowspan="2"|&nbsp;</td>
+  <td colspan="2" rowspan="2">&nbsp;</td>
   <td width="70" style="background:#faecc8" rowspan="2">B</td>
   <td width="70" rowspan="2">S.E.</td>
   <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
@@ -119,7 +135,7 @@ SPSS laat in de concluderende tabel “Variables in the Equation” de  volgende
   <th colspan="10">Variables in the Equation</th>
 </tr>
 <tr>
-  <td>colspan="2" rowspan="2"|&nbsp;</td>
+  <td colspan="2" rowspan="2">&nbsp;</td>
   <td width="70" style="background:#faecc8" rowspan="2">B</td>
   <td width="70" rowspan="2">S.E.</td>
   <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
@@ -196,7 +212,7 @@ Je interpretatie per minuut is juist. Om een meer sprekende OR te krijgen zou oo
   <th colspan="10">Variables in the Equation</th>
 </tr>
 <tr>
-  <td>colspan="2" rowspan="2"|&nbsp;</td>
+  <td colspan="2" rowspan="2">&nbsp;</td>
   <td width="70" style="background:#faecc8" rowspan="2">B</td>
   <td width="70" rowspan="2">S.E.</td>
   <td width="70" style="background:#faecc8" rowspan="2">Wald</td>
@@ -305,9 +321,7 @@ Overigens lijkt de variabele HIV in dit model niet significant bij te dragen (ov
 
 Statistisch is het mooier om age als continue voorspeller mee te nemen en daarbij een lineaire relatie te veronderstellen, omdat je dan maar 1 parameter hoeft te schatten, je houdt dan meer ruimte over in het model voor het schatten van andere effecten. Die ene parameter staat voor het extra risico per jaar en je veronderstelt dan dat het effect van een jaar extra niet afhangt van de startleeftijd. Bijv leeftijd 21 t.o.v. leeftijd 20 geeft dan evenveel 'extra risico' als leeftijd 76 t.o.v. leeftijd 75. Om te checken of die aanname redelijk is om te maken in jouw data, zou je de data eerst een keer ingedeeld in (4, eventueel meer, je moet wel een redelijk aantal personen per categorie overhouden) categorieën te analyseren. Je kunt dan kijken of de risicoschatting inderdaad mooi 'linear' oploopt. Bijv:
 
-<blockquote>
-<p><table></p>
-</blockquote>
+> <table>
 <tr>
   <td width="70">categorie</td>
   <td width="70">OR</td>
@@ -332,9 +346,7 @@ Statistisch is het mooier om age als continue voorspeller mee te nemen en daarbi
 
 loopt prachtig linear op (iedere 10 jaar verder wordt de OR vermenigvuldigd met 1.1), terwijl een uitslag als
 
-<blockquote>
-<p><table></p>
-</blockquote>
+> <table>
 <tr>
   <td width="70">categorie</td>
   <td width="70">OR</td>
@@ -374,24 +386,15 @@ Wanneer je de variabele niet als categorische variabele opgeeft, dan wordt er ee
 
 De eerste interpretatie is de juiste. OR van 0.951 zegt inderdaad dat met ieder levensjaar de kans (eigenlijk de odds) op onderzoek krijgen met ~5% afneemt. De a is meestal niet van belang. Die geeft binnen het model de intercept weer (dus de verwachte waarde bij een leeftijd van 0). De a staat op de logit schaal genoteerd. De proportie behorend bij een a van -0.05 kan als volgt hieruit berekend worden:
 
-<blockquote>
-<p>$</p>
-</blockquote>
-\ln(odds)= \ln{\frac{p}{1-p}} = -0.05$
+> $\ln(odds)= \ln{\frac{p}{1-p}} = -0.05$
 
-<blockquote>
-<p>$</p>
-</blockquote>
-p = \frac{e^{-0.05}}{1+e^{-0.05}} = 0.49.$
+> $p = \frac{e^{-0.05}}{1+e^{-0.05}} = 0.49.$
 
 Je ziet dus dat er voor kinderen met leeftijd 0 een proportie van 0.49 onderzoek ja geschat wordt. Vaak is een patiënt met de covariabele waarde 0 niet aanwezig binnen de studiepopulatie en heeft deze intercept minder betekenis, maar het is wel goed om te kijken of deze waarde redelijk lijkt.
 
 De b staat ook genoteerd in de logit context. Een negatieve b betekent dat de kans op onderzoek afneemt bij toenemende leeftijd. De b is direct gekoppeld aan de OR. 
 
-<blockquote>
-<p>$</p>
-</blockquote>
-OR = e^{b} = e^{-0.0556} = 0.95$
+> $OR = e^{b} = e^{-0.0556} = 0.95$
 
 Let er dus op dat de regressiecoëfficiënten (a en b) niet op dezelfde manier geïnterpreteerd kunnen worden als bij [lineaire regressie](Lineaire-regressie).
 
@@ -401,21 +404,15 @@ Let er dus op dat de regressiecoëfficiënten (a en b) niet op dezelfde manier g
 
 Meestal worden inderdaad [univariable en multivariable](Multivariabele-regressie) odds ratios gepresenteerd. Je kunt echter ook geadjusteerde proporties berekenen. Het is daarvoor gebruikelijk om de voorspelde frequenties te berekenen voor een patiënt die voor alle corrigeerde variabelen de gemiddelde waarde heeft. Met behulp van de formule van de logistische regressie waarbij je voor de corrigerende variabelen de gemiddelde waarde invult en voor de variabele van interesse (interventie versus usual care) een keer een 0 en een keer een 1. Als het model bijvoorbeeld is:
 
-<blockquote>
-<p>ln(odds_neurologische afwijking) = intercept + B1 * interventie + B2 * age_at_baseline,</p>
-</blockquote>
+> ln(odds_neurologische afwijking) = intercept + B1 * interventie + B2 * age_at_baseline,
 
 en de gemiddelde leeftijd op baseline van alle patiënten was 63, dan geldt voor de 'usual care groep':
 
-<blockquote>
-<p>ln(odds_neurologische afwijking}) = intercept + B2 * 63,</p>
-</blockquote>
+> ln(odds_neurologische afwijking}) = intercept + B2 * 63,
 
 en voor de interventiegroep:
 
-<blockquote>
-<p>ln(odds_neurologische afwijking) = intercept + B1 * 1 + B2 * 63.</p>
-</blockquote>
+> ln(odds_neurologische afwijking) = intercept + B1 * 1 + B2 * 63.
 
 De intercept, B1 en B2 lees je af uit de coëfficiëntentabel van de logistische regressie.
 
@@ -423,9 +420,7 @@ De zo gevonden 'log odds'-getallen kun je terugrekenen naar proporties, want ln(
 
 Dus als je uit de 'log odds' weer de P terug wilt vinden, dan kun je (door de inverse transformatie erop los te laten, [hier](https://stats.oarc.ucla.edu/other/mult-pkg/faq/general/faq-how-do-i-interpret-odds-ratios-in-logistic-regression/) staat dat uitgewerkt) gebruiken:
 
-<blockquote>
-<p>P = exp(ln(odds))/(1+exp(ln(odds))), waarbij exp staat voor 'e tot de macht'.</p>
-</blockquote>
+> P = exp(ln(odds))/(1+exp(ln(odds))), waarbij exp staat voor 'e tot de macht'.
 
 De P is 'kans op het event', maar kan ook geïnterpreteerd worden als (voorspelde) proportie events. De voorspelde proportie events in de twee groepen voor patiënten met alle andere covariaten op hun gemiddelde is een goede weergave van het 'geadjusteerde' effect.
 
@@ -433,9 +428,7 @@ De P is 'kans op het event', maar kan ook geïnterpreteerd worden als (voorspeld
 
 ''Ik heb een binaire uitkomstmaat (wel of geen detectie) waarvoor ik met logistische regressie aan de gang ben gegaan. Nu kom ik echter bij een voorspellende factor (ook binair) waarbij ik in de war raak. Ik heb een 2x2 tabel gemaakt om een odds ratio te berekenen (ter controle omdat de logistische regressie niet werkt), maar kom dan niet verder.
 
-<blockquote>
-<p><table></p>
-</blockquote>
+> <table>
 <tr>
   <td></td>
   <td>Wel detectie</td>
@@ -506,13 +499,9 @@ Een vuistregel is dat bij logistische regressie het aantal parameters in een [mu
 
 ## Aanvullende bronnen
 
-<ul>
-<li>[Course material on logistic regression](https://isqr.uni-freiburg.de/reginmed2011/logistic.pdf) from the web based distance learning course - Regression Models as a Tool in Medical Research - International School of Quantitative Research, University of Freiburg.</li>
-<li>[Course material on the use of categorical predictors (in logistic regression)](https://isqr.uni-freiburg.de/reginmed2011/categorical.pdf) from the web based distance learning course - Regression Models as a Tool in Medical Research - International School of Quantitative Research, University of Freiburg.</li>
-</ul>
+- [Course material on logistic regression](https://isqr.uni-freiburg.de/reginmed2011/logistic.pdf) from the web based distance learning course - Regression Models as a Tool in Medical Research - International School of Quantitative Research, University of Freiburg.
+- [Course material on the use of categorical predictors (in logistic regression)](https://isqr.uni-freiburg.de/reginmed2011/categorical.pdf) from the web based distance learning course - Regression Models as a Tool in Medical Research - International School of Quantitative Research, University of Freiburg.
 
-<div style="background-color:#e8f1ff; margin:0.5em; padding:1em; border:1px solid #C8D0DC;">
 Terug naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
 
-Terug naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse. 
-<div>
+Terug naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse.

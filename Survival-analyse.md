@@ -3,27 +3,46 @@
 > **Auteur:** dr. ir. N van Geloven  
 > **Co-auteur:** dr. R.B. Geskus
 
+## Inhoud
+
+- [Kaplan-Meier-analyse](#kaplan-meier-analyse)
+  - [Wanneer gebruik ik een Kaplan-Meier-analyse?](#wanneer-gebruik-ik-een-kaplan-meier-analyse)
+  - [Hoe test ik of Kaplan-Meier survival curves van elkaar verschillen?](#hoe-test-ik-of-kaplan-meier-survival-curves-van-elkaar-verschillen)
+  - [Mijn Kaplan-Meier curves kruisen, mag ik dan nog de log-rank test gebruiken?](#mijn-kaplan-meier-curves-kruisen-mag-ik-dan-nog-de-log-rank-test-gebruiken)
+  - [Ik heb veel gecensureerde patiënten, kan ik de Breslow of Tarone-Ware test gebruiken in plaats van de log-rank test?](#ik-heb-veel-gecensureerde-patiënten-kan-ik-de-breslow-of-tarone-ware-test-gebruiken-in-plaats-van-de-log-rank-test)
+  - [Kan ik meerdere aparte Kaplan-Meier curves bij elkaar in 1 grafiek plotten?](#kan-ik-meerdere-aparte-kaplan-meier-curves-bij-elkaar-in-1-grafiek-plotten)
+  - [Hoe kan ik mijn logrank analyse doen over alleen het eerste jaar van de follow up?](#hoe-kan-ik-mijn-logrank-analyse-doen-over-alleen-het-eerste-jaar-van-de-follow-up)
+  - [Hoe ga ik om met patiënten die vanwege overlijden niet meer het event van interesse kunnen krijgen?](#hoe-ga-ik-om-met-patiënten-die-vanwege-overlijden-niet-meer-het-event-van-interesse-kunnen-krijgen)
+  - [Hoe bereken ik de 'events per person year'?](#hoe-bereken-ik-de-events-per-person-year)
+  - [Waar vind ik de Kaplan-Meier-analyse in SPSS?](#waar-vind-ik-de-kaplan-meier-analyse-in-spss)
+- [Cox-regressie](#cox-regressie)
+  - [Wanneer gebruik ik een Cox proportional hazards model?](#wanneer-gebruik-ik-een-cox-proportional-hazards-model)
+  - [Hoe test ik de proportional hazards-aanname binnen een Cox-model?](#hoe-test-ik-de-proportional-hazards-aanname-binnen-een-cox-model)
+  - [Mijn variabelen lijken niet te voldoen aan de proportional hazards-aanname, mag ik ze nu niet meenemen in de Cox-regressie?](#mijn-variabelen-lijken-niet-te-voldoen-aan-de-proportional-hazards-aanname-mag-ik-ze-nu-niet-meenemen-in-de-cox-regressie)
+  - [Hoe kan ik de output lezen van de analyse van een categorische variabele in een Cox-model?](#hoe-kan-ik-de-output-lezen-van-de-analyse-van-een-categorische-variabele-in-een-cox-model)
+  - [Hoe rapporteer ik de resultaten van een categorische variabele in een Cox-model?](#hoe-rapporteer-ik-de-resultaten-van-een-categorische-variabele-in-een-cox-model)
+  - [Mijn Cox-regressie convergeert niet, heb ik wel de juiste analyse gebruikt?](#mijn-cox-regressie-convergeert-niet-heb-ik-wel-de-juiste-analyse-gebruikt)
+  - [Waar vind ik het Cox proportional hazards model in SPSS?](#waar-vind-ik-het-cox-proportional-hazards-model-in-spss)
+- [Bronnen met betrekking tot concurrerende risico's](#bronnen-met-betrekking-tot-concurrerende-risicos)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+
 Survival analyse wordt gebruikt voor data die informatie geeft over de tijd tot het optreden van een bepaald event. Met tijd wordt in deze bedoeld het aantal jaren, maanden of weken vanaf de start van de follow-up van een patiënt tot aan het optreden van een event. Het event kan overlijden zijn (vandaar de naam survival analyse), maar ook een relapse, herstel of een ander helder gedefinieerd eindpunt. In het algemeen wordt er bij survival analyse vanuit gegaan dat er maar één type risico is en dat een event per individu maar hoogstens één keer kan optreden. Bij meerdere/concurrerende risico's of meerdere herhalingen van een event zijn meer geavanceerde analyse technieken nodig zoals recurrent event analyse of [competing risk analyse](Survival-analyse#bronnen-met-betrekking-tot-concurrerende-risicos).
 
 Bij het meten van tijd-tot-event data is vaak sprake van gecensureerde waarnemingen. Hierbij heb je iets aan informatie over de 'survival time' van een patiënt, maar weet je niet precies hoe lang de tijd-tot-event is. Een voorbeeld. Stel dat in een studie patiënten over een periode van twaalf weken gevolgd worden. Censurering (Eng.: censoring) kan op drie manieren optreden:
 
-<ul>
-<li>Een patiënt is gevolgd vanaf het begin van de studie tot aan het eind van de 12-weekse studieperiode. Op dat moment heeft de patiënt het event nog niet gekregen. We weten nu alleen dat de tijd-tot-event van deze persoon langer is dan 12 weken.</li>
-<li>Een patiënt trekt zich terug uit de studie na 6 weken, dus voor het eind van de studieperiode. Van deze persoon weten we alleen dat de tijd-tot event langer is dan 6 weken. Of een patiënt start aan de studie maar raakt na het laatste contact op 8 weken 'lost to follow-up'. Ook van deze patiënt weten we alleen dat de eventvrije periode langer is dan 8 weken.</li>
-<li>Een patiënt kan niet tot het einde gevolgd worden doordat hij een ander type event krijgt. Bijvoorbeeld: we onderzoeken tijd tot relapse na operatie, maar een patiënt overlijdt tijdens de studie zonder een relapse gehad te hebben. </li>
-</ul>
+- Een patiënt is gevolgd vanaf het begin van de studie tot aan het eind van de 12-weekse studieperiode. Op dat moment heeft de patiënt het event nog niet gekregen. We weten nu alleen dat de tijd-tot-event van deze persoon langer is dan 12 weken.
+- Een patiënt trekt zich terug uit de studie na 6 weken, dus voor het eind van de studieperiode. Van deze persoon weten we alleen dat de tijd-tot event langer is dan 6 weken. Of een patiënt start aan de studie maar raakt na het laatste contact op 8 weken 'lost to follow-up'. Ook van deze patiënt weten we alleen dat de eventvrije periode langer is dan 8 weken.
+- Een patiënt kan niet tot het einde gevolgd worden doordat hij een ander type event krijgt. Bijvoorbeeld: we onderzoeken tijd tot relapse na operatie, maar een patiënt overlijdt tijdens de studie zonder een relapse gehad te hebben. 
 
 # Kaplan-Meier-analyse
 
 ## Wanneer gebruik ik een Kaplan-Meier-analyse?
 
 Om de tijd tot het optreden van het event voor de gehele steekproef te kwantificeren, wordt er vaak een Kaplan-Meier-analyse gebruikt. De Kaplan-Meier-analyse is een niet-parametrische aanpak. Dat wil zeggen dat er geen aanname gedaan wordt ten aanzien van het soort verdeling (normaal, gamma etc.) van de event tijden. Toch zitten er wel een paar aannames achter deze methode:
-<ul>
-<li>De prognose van patiënten die vroeg of laat zijn geïncludeerd in de studie is gelijk.</li>
-<li>Patiënten die gecensureerd zijn op een bepaald tijdstip hebben dezelfde prognose als patiënten die op datzelfde tijdstip wel in de studie zijn gebleven (en op dat moment nog geen event hebben gehad). Er wordt niet aan deze aanname voldaan als bijvoorbeeld personen met een grote kans op een event vlak voordat het event optreedt de studie verlaten. </li>
-<li>De tijdstippen waarop de events optreden zijn exact bekend.</li>
-<li>Patiënten worden vanaf het begin van de onderzochte periode gevolgd. Als er bijvoorbeeld pas 10 dagen na interventie gestart wordt met het volgen van survival status van patiënten, dan zullen patiënten die in de eerste 10 dagen reeds overleden zijn niet vertegenwoordigd zijn in de studie. Een Kaplan-Meier-analyse geeft dan geen goede inschatting van de echte survival tijd. Survival modellen die rekening houden met dit verschijnsel worden late entry survival modellen genoemd. </li>
-</ul>
+- De prognose van patiënten die vroeg of laat zijn geïncludeerd in de studie is gelijk.
+- Patiënten die gecensureerd zijn op een bepaald tijdstip hebben dezelfde prognose als patiënten die op datzelfde tijdstip wel in de studie zijn gebleven (en op dat moment nog geen event hebben gehad). Er wordt niet aan deze aanname voldaan als bijvoorbeeld personen met een grote kans op een event vlak voordat het event optreedt de studie verlaten. 
+- De tijdstippen waarop de events optreden zijn exact bekend.
+- Patiënten worden vanaf het begin van de onderzochte periode gevolgd. Als er bijvoorbeeld pas 10 dagen na interventie gestart wordt met het volgen van survival status van patiënten, dan zullen patiënten die in de eerste 10 dagen reeds overleden zijn niet vertegenwoordigd zijn in de studie. Een Kaplan-Meier-analyse geeft dan geen goede inschatting van de echte survival tijd. Survival modellen die rekening houden met dit verschijnsel worden late entry survival modellen genoemd. 
 
 De basisgedachte achter de Kaplan-Meierprocedure is het opdelen van de tijdsschaal. Op ieder moment dat er bij één of meerdere patiënten een event optreedt, wordt de kans daarop geschat door het aantal events op dat moment te delen door het aantal personen dat op dat moment nog in de studie zit (i.e. niet eerder al een event heeft gehad of gecensureerd is).  De survival functie (of cumulatieve proportie van 'survivors') combineert deze schattingen over alle tijdstippen. Op deze manier wordt het resultaat minimaal beïnvloed door patiënten die halverwege de rit gecensureerd raken. Een Kaplan-Meier-analyse resulteert in een 'life table' en een 'survival curve'. 
 
@@ -134,19 +153,13 @@ Het Cox-model maakt een belangrijke aanname: de proportional hazards assumptie. 
 
 Er zijn meerdere manieren om de PH-aanname van een Cox-model te testen:
  
-<ul>
-<li>Grafisch</li>
-</ul>
+- Grafisch
 Als een variabele in het model voldoet aan de proportional hazards (PH) aanname, dan zullen de geschatte overlevingscurves, op de zogenaamde log-schaal, voor de waardes van deze variabele parallel lopen. Je kunt hier naar kijken door in het Cox-model de variabele voor welke je de PH-aanname wilt onderzoeken niet meer als covariaat, maar als stratum mee te geven en te vragen om log-minus-log survival plots. De resulterende lijnen moeten op het oog parallel lopen (zeker elkaar niet kruisen) om te voldoen aan de PH-aanname voor deze variabele. Voor iedere variabele in het model is een dergelijke plot nodig. In deze [voorbeeldsyntax](Voorbeeldsyntax-SPSS) kun je zien hoe het maken van een log-minus-log-plot er in SPSS syntax uit komt te zien.
  
-<ul>
-<li>Testen van (Schoenfeld-) residuen</li>
-</ul>
+- Testen van (Schoenfeld-) residuen
 Er kan een formele test gedaan worden m.b.v. Schoenfeldresiduen. Er is geen standaardfunctie hiervoor in [SPSS](Statistische-software). In [Stata](Statistische-software#stata) (functie estat phtest) of [R](Statistische-software#r) (functie cox.zph) kan het wel direct.
 
-<ul>
-<li>Toevoegen van een tijdsafhankelijke variabele</li>
-</ul>
+- Toevoegen van een tijdsafhankelijke variabele
 Anticiperend op het mogelijk niet voldoen aan de PH-aanname kun je ook een tijdsafhankelijk Cox-model draaien met daarin een tijdsafhankelijke variabele opgenomen (bijvoorbeeld GENDER*T). Als deze tijdsafhankelijke variabele significant bijdraagt aan het model, is er blijkbaar niet aan de PH-aanname voldaan.
 
 ## Mijn variabelen lijken niet te voldoen aan de proportional hazards-aanname, mag ik ze nu niet meenemen in de Cox-regressie?
@@ -168,7 +181,7 @@ Het is niet zo dat als de lijnen kruisen dat je de variabele dan sowieso niet me
   <th colspan="10">Variables in the Equation</th>
 </tr>
 <tr>
-  <td>colspan="2" rowspan="2"|&nbsp;</td>
+  <td colspan="2" rowspan="2">&nbsp;</td>
   <td width="70" rowspan="2">B</td>
   <td width="70" rowspan="2">S.E.</td>
   <td width="70" rowspan="2">Wald</td>
@@ -248,25 +261,21 @@ Je vindt deze in SPSS 28 onder Analyze -> Survival -> Cox Regression of Cox w/ T
 
 # Bronnen met betrekking tot concurrerende risico's
 
-<ul>
-<li>[www.competingrisks.org](http://www.competingrisks.org) “Data Analysis with Competing Risks and Intermediate States” by Ronald B. Geskus. Forthcoming July 2015 by Chapman and Hall/CRC, ISBN 9781466570351</li>
-<li>[Competing risk analysis using R: an easy guide for clinicians - Technical Report, L Scrucca, A Santucci and F Aversa, Bone Marrow Transplantation (2007) 40, 381-387](http://www.nature.com/bmt/journal/v40/n4/pdf/1705727a.pdf)</li>
-<li>[Concurrerende risico's in klinisch onderzoek, Rob C.M. van Kruijsdijk, Marinus J.C. Eijkemans en Frank L.J. Visseren, Ned Tijdschr Geneeskd. 2012;156:A5176](https://www.ntvg.nl/artikelen/concurrerende-risicos-klinisch-onderzoek)</li>
-<li>[Verduijn M, Grootendorst DC, Dekker FW, Jager KJ, le Cessie S. The analysis of competing events like cause-specific mortality--beware of the Kaplan-Meier method. Nephrol Dial Transplant. 2011 Jan;26(1):56-61. doi: 10.1093/ndt/gfq661](http://www.ncbi.nlm.nih.gov/pubmed/21059831)</li>
-</ul>
+- [www.competingrisks.org](http://www.competingrisks.org) “Data Analysis with Competing Risks and Intermediate States” by Ronald B. Geskus. Forthcoming July 2015 by Chapman and Hall/CRC, ISBN 9781466570351
+- [Competing risk analysis using R: an easy guide for clinicians - Technical Report, L Scrucca, A Santucci and F Aversa, Bone Marrow Transplantation (2007) 40, 381-387](http://www.nature.com/bmt/journal/v40/n4/pdf/1705727a.pdf)
+- [Concurrerende risico's in klinisch onderzoek, Rob C.M. van Kruijsdijk, Marinus J.C. Eijkemans en Frank L.J. Visseren, Ned Tijdschr Geneeskd. 2012;156:A5176](https://www.ntvg.nl/artikelen/concurrerende-risicos-klinisch-onderzoek)
+- [Verduijn M, Grootendorst DC, Dekker FW, Jager KJ, le Cessie S. The analysis of competing events like cause-specific mortality--beware of the Kaplan-Meier method. Nephrol Dial Transplant. 2011 Jan;26(1):56-61. doi: 10.1093/ndt/gfq661](http://www.ncbi.nlm.nih.gov/pubmed/21059831)
 
 # Aanvullende bronnen
 
-<ul>
-<li>[Altman DG, Bland JM. Time to event (survival) data. BMJ 1998;317:468-9.](http://www.bmj.com/cgi/reprint/317/7156/468)</li>
-<li>[Bewick V, Cheek L, Ball J. Statistics review 12: Survival analysis. Critical Care 2004, 8:389-394.](https://pubmed.ncbi.nlm.nih.gov/15469602/)</li>
-<li>[Bland JM, Altman DG. Survival probabilities. The Kaplan-Meier method. BMJ 1998;317:1572.](http://www.bmj.com/cgi/reprint/317/7172/1572)</li>
-<li>[Bland JM and Altman DG. The log rank test. BMJ 2004;Vol 328 may 2004.](http://www.bmj.com/cgi/reprint/328/7447/1073)</li>
-<li>[An Introduction to Survival Analysis - by Mark Stevenson from EpiCentre, IVABS, Massey University](http://www.biecek.pl/statystykaMedyczna/Stevenson_survival_analysis_195.721.pdf). 31 pagina's cursusmateriaal (Engels) met voorbeeldsyntax in [R](Statistische-software#r).</li>
-<li>[Singh R and Mukhopadhyay K. Survival analysis in clinical trials: Basics and must know areas. Perspect Clin Res. 2011 Oct-Dec; 2(4): 145–148.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227332/) </li>
-<li>Hosmer, D. W., and S. Lemeshow. 1999. Applied Survival Analysis. New York: John Wiley and Sons.</li>
-<li>Kleinbaum, D. G. 1996. Survival Analysis: A Self-Learning Text. New York: Springer-Verlag.</li>
-<li>Norusis, M. 2004. SPSS 13.0 Advanced Statistical Procedures Companion. Upper Saddle-River, N.J.: Prentice Hall, Inc..</li>
-<li>[R tutorial survival analyse](http://youtu.be/YQ9538U8cPc) - Youtube-video met uitleg over uitvoeren van een survivalanalyse in [R](Statistische-software#r).</li>
-<li>[R tutorial Cox analyse](http://youtu.be/wTLsw-Ckfvw) - Youtube-video met uitleg over uitvoeren van een Cox-analyse in [R](Statistische-software#r).</li>
-</ul>
+- [Altman DG, Bland JM. Time to event (survival) data. BMJ 1998;317:468-9.](http://www.bmj.com/cgi/reprint/317/7156/468)
+- [Bewick V, Cheek L, Ball J. Statistics review 12: Survival analysis. Critical Care 2004, 8:389-394.](https://pubmed.ncbi.nlm.nih.gov/15469602/)
+- [Bland JM, Altman DG. Survival probabilities. The Kaplan-Meier method. BMJ 1998;317:1572.](http://www.bmj.com/cgi/reprint/317/7172/1572)
+- [Bland JM and Altman DG. The log rank test. BMJ 2004;Vol 328 may 2004.](http://www.bmj.com/cgi/reprint/328/7447/1073)
+- [An Introduction to Survival Analysis - by Mark Stevenson from EpiCentre, IVABS, Massey University](http://www.biecek.pl/statystykaMedyczna/Stevenson_survival_analysis_195.721.pdf). 31 pagina's cursusmateriaal (Engels) met voorbeeldsyntax in [R](Statistische-software#r).
+- [Singh R and Mukhopadhyay K. Survival analysis in clinical trials: Basics and must know areas. Perspect Clin Res. 2011 Oct-Dec; 2(4): 145–148.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227332/) 
+- Hosmer, D. W., and S. Lemeshow. 1999. Applied Survival Analysis. New York: John Wiley and Sons.
+- Kleinbaum, D. G. 1996. Survival Analysis: A Self-Learning Text. New York: Springer-Verlag.
+- Norusis, M. 2004. SPSS 13.0 Advanced Statistical Procedures Companion. Upper Saddle-River, N.J.: Prentice Hall, Inc..
+- [R tutorial survival analyse](http://youtu.be/YQ9538U8cPc) - Youtube-video met uitleg over uitvoeren van een survivalanalyse in [R](Statistische-software#r).
+- [R tutorial Cox analyse](http://youtu.be/wTLsw-Ckfvw) - Youtube-video met uitleg over uitvoeren van een Cox-analyse in [R](Statistische-software#r).

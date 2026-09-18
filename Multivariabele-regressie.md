@@ -2,6 +2,22 @@
 
 > **Auteur:** dr. ir. N van Geloven
 
+## Inhoud
+
+- [Hoe interpreteer ik een verschillende uitkomst in een univariabel en multivariabel model?](#hoe-interpreteer-ik-een-verschillende-uitkomst-in-een-univariabel-en-multivariabel-model)
+- [Hoe kies ik welke variabelen ik meeneem in mijn multivariabele model?](#hoe-kies-ik-welke-variabelen-ik-meeneem-in-mijn-multivariabele-model)
+- [Ik heb backwards selection gebruikt - hoe interpreteer ik mijn resultaten?](#ik-heb-backwards-selection-gebruikt---hoe-interpreteer-ik-mijn-resultaten)
+- [Hoe kan ik het best mijn variabelen selecteren, dmv handmatige selectie of met een automatische procedure?](#hoe-kan-ik-het-best-mijn-variabelen-selecteren-dmv-handmatige-selectie-of-met-een-automatische-procedure)
+- [Hoe rapporteer ik de resultaten van mijn multivariabele model?](#hoe-rapporteer-ik-de-resultaten-van-mijn-multivariabele-model)
+- [Hoe zorg ik voor een heldere en gebruiksvriendelijke presentatie van mijn multivariabele model?](#hoe-zorg-ik-voor-een-heldere-en-gebruiksvriendelijke-presentatie-van-mijn-multivariabele-model)
+- [Hoe selecteer ik mbv univariabele regressie factoren voor in een multivariabele regressie?](#hoe-selecteer-ik-mbv-univariabele-regressie-factoren-voor-in-een-multivariabele-regressie)
+- [Wanneer is het noodzakelijk om leeftijd en geslacht als covariaat mee te nemen in mijn analyses?](#wanneer-is-het-noodzakelijk-om-leeftijd-en-geslacht-als-covariaat-mee-te-nemen-in-mijn-analyses)
+- [Hoe kies ik welke variabelen ik in mijn model moet meenemen?](#hoe-kies-ik-welke-variabelen-ik-in-mijn-model-moet-meenemen)
+- [Er is overlap tussen twee van onze voorspellers, mogen deze samen in een multivariabel model?](#er-is-overlap-tussen-twee-van-onze-voorspellers-mogen-deze-samen-in-een-multivariabel-model)
+- [Hoe moet ik corrigeren voor baseline waardes?](#hoe-moet-ik-corrigeren-voor-baseline-waardes)
+- [Referenties](#referenties)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+
 Bij een multivariabele regressie worden er meerdere voorspellers tegelijkertijd gerelateerd aan de uitkomstmaat. Vaak wordt een multivariabel regressiemodel gebruikt om te corrigeren voor mogelijke confounders.
 
 ## Hoe interpreteer ik een verschillende uitkomst in een univariabel en multivariabel model?
@@ -15,10 +31,8 @@ Als een variabele in je multivariabele model niet significant is, dan betekent h
 ''Ik heb 90 patienten waarbij ik baseline parameters heb verzamled (9 lab parameters en 13 klinische parameters). Met een non-parameterische test heb ik gevonden dat 1 lab parameter en enkele klinische parameters verschillend zijn tussen beide uitkomst groepen (=diagnose wel/niet na 2 jaar). Nu wilde ik kijken welke parameters het beste voorspellend zijn voor uitkomst. Ik heb backward logistische regressie gedaan met de parameters die eerder een significant verschil lieten zien, maar ik weet niet zeker of dit de beste keuze is. Mogelijk moet het anders of moeten er meer parameters in of moeten parameters gecombineerd worden?
 
 In jouw geval waarin je 90 patienten hebt en het effect van 21 (9+13) variabelen wilt testen, heb je niet genoeg patienten om al deze variabelen in 1 multivariabel model te testen (hetgeen natuurlijk het mooist zou zijn). Er moet dus een keuze gemaakt worden welke variabelen meegegeven gaan worden in een multivariabel model. Er bestaat geen consensus over de beste wijze om variabelen te selecteren, maar de keuze maak je altijd op basis van twee criteria:
-<ul>
-<li>1. Van welke variabelen verwacht ik een effect / welke variabelen vind ik relevant?</li>
-<li>2. Voor welke variabelen geeft de data aan dat er een effect zou kunnen optreden (welke wijst het model als significant aan)?</li>
-</ul>
+- 1. Van welke variabelen verwacht ik een effect / welke variabelen vind ik relevant?
+- 2. Voor welke variabelen geeft de data aan dat er een effect zou kunnen optreden (welke wijst het model als significant aan)?
 Wat jij hebt gedaan is een soort univariabele preselectie van variabelen, waarbij je de variabelen eerst los test en degene die daar significant uitkomen meegeeft in een multivariabel model. Hoewel er methodologische nadelen te noemen zijn van deze aanpak, is het een veel gebruikte. Hierbij probeer je vraag 2 te beantwoorden. Je beschrijft echter dat je deze preselectie op basis van een niet-parametrische toets hebt gedaan, en dus niet op basis van hetzelfde (logistische?) model als waarin je de multivariabele analyse hebt gedaan. Als je hetzelfde model gebruikt, zou het de analyse consistenter maken. Verder is het zaak om bij de preselectie niet te streng te zijn met afwijzing. Een p-waarde van 0,10 of 0,20 zou hiervoor aangehouden kunnen worden. Je uiteindelijke conclusies zullen gebaseerd zijn op het multivariabele model waar je wel met een gebruikelijke strenge p-waarde kunt rekenen.
 Kijk ook nog eens kritisch naar de variabelen in het kader van vraag 1. Het combineren van variabelen ten slotte is ook een goede manier om het aantal te testen variabelen te verkleinen.
 
@@ -76,13 +90,11 @@ Zie hierbij ook de voorgaande vraag over [preselectie](Multivariabele-regressie#
 *Ik heb een databestand met een heleboel variabelen. Ik ben op zoek naar een zo eenvoudig mogelijk (en dus makkelijk toepasbaar) voorspellend model. Hoe kies ik welke variabelen ik in mijn model moet meenemen?*
 
 Er zijn veel verschillende manieren om een multivariabele model te bouwen. We geven hier een voorbeeld van een eenvoudige procedure. Deze procedure is toepasbaar op verschillende vormen van regressie analyse. 
-<ul>
-<li>**Stap 1**. Voer een reeks regressie analyses uit, waarbij je steeds een verklarende variabel tegelijk meeneemt. Noteer bij elke analyse de p-waarde van de verklarende variabel in de regressie analyse.</li>
-<li>**Stap 2**. Neem alle variabelen die in stap 1 een p-waarde kleiner dan 0.3 hebben. Voer een regressie analyse met deze variabelen allemaal tegelijk. </li>
-<li>**Stap 3**. Verwijder de variabel uit stap 2 met de grootste p-waarde en voer de regressie analyse opnieuw uit.</li>
-<li>**Stap 4**. Herhaal stap 3 totdat alle variabelen die nog in het model zijn een p-waarde kleiner dan 0.05 hebben. </li>
-<li>**Stap 5**. Als alle variabelen een p-waarde kleiner dan 0.05 hebben, heb je je uiteindelijke model. Je kunt dit model verder in je manuscript beschrijven.</li>
-</ul>
+- **Stap 1**. Voer een reeks regressie analyses uit, waarbij je steeds een verklarende variabel tegelijk meeneemt. Noteer bij elke analyse de p-waarde van de verklarende variabel in de regressie analyse.
+- **Stap 2**. Neem alle variabelen die in stap 1 een p-waarde kleiner dan 0.3 hebben. Voer een regressie analyse met deze variabelen allemaal tegelijk. 
+- **Stap 3**. Verwijder de variabel uit stap 2 met de grootste p-waarde en voer de regressie analyse opnieuw uit.
+- **Stap 4**. Herhaal stap 3 totdat alle variabelen die nog in het model zijn een p-waarde kleiner dan 0.05 hebben. 
+- **Stap 5**. Als alle variabelen een p-waarde kleiner dan 0.05 hebben, heb je je uiteindelijke model. Je kunt dit model verder in je manuscript beschrijven.
 
 ## Er is overlap tussen twee van onze voorspellers, mogen deze samen in een multivariabel model?
 
@@ -94,11 +106,9 @@ De mate van overlap tussen de twee voorspellers mag inderdaad niet te hoog zijn,
 
 ''Wij doen een onderzoek naar het voorspellers van fysiek functioneren na totale heup prothesen. Onze uitkomst maat van fysiek functioneren, HOOS (Hip disability and Osteoarthristis Outcome Score), drukt de functie uit op een schaal van 0-100 gemeten op de baseline en na 2 jaar. De volgende regressies met als voorspeller leeftijd en als afhankelijke variabele de HOOS zijn gedaan.
 
-<ul>
-<li>''1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503</li>
-<li>''2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503</li>
-<li>''3. uitkomst HOOS verschil score tussen 2 jaar en baseline, predictor leeftijd (ongecorrigeerd), p-waarde voor leeftijd: 0.048</li>
-</ul>
+- ''1: uitkomst HOOS absolute uitkomst op 2 jaar, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
+- ''2: uitkomst HOOS verschil score tussen 2 jaar en baseline, predictoren leeftijd + baseline HOOS, p-waarde voor leeftijd: 0.503
+- ''3. uitkomst HOOS verschil score tussen 2 jaar en baseline, predictor leeftijd (ongecorrigeerd), p-waarde voor leeftijd: 0.048
 
 ''Zoals u ziet is er een verschil in significantie afhankelijk van de correctie voor baseline. Welke uitkomst moet ik gebruiken?
 
@@ -107,27 +117,17 @@ Een waarschijnlijke verklaring van jouw uitkomsten is dat de correlatie tussen l
 ## Referenties
 
 <biblio>
-<ol>
-<li>Peduzzi1996 [Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. *J Clin Epidemiol*. 1996 Dec;49(12):1373-9.](http://dx.doi.org/10.1016/S0895-4356(96)00236-3)</li>
-<li>Harrel Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.</li>
-<li>Sullivan2004 pmid=15122742</li>
-</ol>
+1. Peduzzi1996 [Peduzzi P, Concato J, Kemper E, Holford TR, Feinstein AR. A simulation study of the number of events per variable in logistic regression analysis. *J Clin Epidemiol*. 1996 Dec;49(12):1373-9.](http://dx.doi.org/10.1016/S0895-4356(96)00236-3)
+1. Harrel Regression Modeling Strategies with Applications to Linear Models, Logistic Regression and Survival Analysis. Frank E. Harrell, Jun, Springer-Verlag, New York, 2001. No. of pages: 568. ISBN 0-387-95232-2.
+1. Sullivan2004 pmid=15122742
 </biblio>
 
 ## Aanvullende bronnen
 
-<ul>
-<li>[Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials)</li>
-</ul>
+- [Guideline on adjustment for baseline covariates in clinical trials](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-adjustment-baseline-covariates-clinical-trials)
 
-<ul>
-<li>[Guideline on the investigation of subgroups in confirmatory clinical trials](https://www.ema.europa.eu/en/investigation-subgroups-confirmatory-clinical-trials-scientific-guideline)</li>
-</ul>
+- [Guideline on the investigation of subgroups in confirmatory clinical trials](https://www.ema.europa.eu/en/investigation-subgroups-confirmatory-clinical-trials-scientific-guideline)
 
-<ul>
-<li>[What you see may not be what you get: a brief, nontechnical introduction to overfitting in regression-type models, Babyak M.A., Psychosom Med. 2004 May-Jun;66(3):411-21](http://www.ncbi.nlm.nih.gov/pubmed/15184705)</li>
-</ul>
+- [What you see may not be what you get: a brief, nontechnical introduction to overfitting in regression-type models, Babyak M.A., Psychosom Med. 2004 May-Jun;66(3):411-21](http://www.ncbi.nlm.nih.gov/pubmed/15184705)
 
-<ul>
-<li>[Everything You Always Wanted to Know About Evaluating Prediction Models (But Were Too Afraid to Ask)](http://www.ncbi.nlm.nih.gov/pubmed/21030068) Andrew J. Vickers and Angel M. Cronin, Urology Volume 76, Issue 6, December 2010, Pages 1298-1301. </li>
-</ul>
+- [Everything You Always Wanted to Know About Evaluating Prediction Models (But Were Too Afraid to Ask)](http://www.ncbi.nlm.nih.gov/pubmed/21030068) Andrew J. Vickers and Angel M. Cronin, Urology Volume 76, Issue 6, December 2010, Pages 1298-1301.

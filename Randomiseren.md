@@ -3,6 +3,25 @@
 > **Auteur:** dr. J.M. Binnekade  
 > **Co-auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Wat is randomiseren?](#wat-is-randomiseren)
+- [Wanneer randomiseren?](#wanneer-randomiseren)
+- [Waarom randomiseren?](#waarom-randomiseren)
+- [Wat doet randomisatie niet?](#wat-doet-randomisatie-niet)
+- [Welke methoden zijn ongeschikt voor randomisatie?](#welke-methoden-zijn-ongeschikt-voor-randomisatie)
+- [Welke software is beschikbaar voor randomisatie?](#welke-software-is-beschikbaar-voor-randomisatie)
+- [Welke typen randomisatie zijn er?](#welke-typen-randomisatie-zijn-er)
+  - [Simpele randomisatie](#simpele-randomisatie)
+  - [Blokrandomisatie](#blokrandomisatie)
+  - [Gestratificeerde randomisatie](#gestratificeerde-randomisatie)
+  - [Minimisatie](#minimisatie)
+- [Vragen over randomisatie](#vragen-over-randomisatie)
+  - [Kan ik op volgorde van aanmelding randomiseren ?](#kan-ik-op-volgorde-van-aanmelding-randomiseren)
+  - [Kan het bij gestratificeerde randomisatie voorkomen dat bepaalde patiënten niet meer geïncludeerd kunnen worden?](#kan-het-bij-gestratificeerde-randomisatie-voorkomen-dat-bepaalde-patiënten-niet-meer-geïncludeerd-kunnen-worden)
+  - [Een van onze trialpatiënten is uitgevallen, is het verstandig om de randomisatieplek weer vrij te maken en te vergeven aan een nieuwe patiënt?](#een-van-onze-trialpatiënten-is-uitgevallen-is-het-verstandig-om-de-randomisatieplek-weer-vrij-te-maken-en-te-vergeven-aan-een-nieuwe-patiënt)
+- [Referenties](#referenties)
+
 Randomisatie is een techniek waarmee patiënten, proefpersonen of proefdieren op basis van toeval (loting) worden toegewezen aan een van de groepen  van een experimenteel onderzoek. 
 
 ## Wat is randomiseren?
@@ -17,11 +36,9 @@ In experimenteel onderzoek waarbij twee of meer groepen worden vergeleken en waa
 
 Er zijn drie redenen om te randomiseren: 
 
-<ol>
-<li>Idealiter bestaat het verschil tussen de armen van een studie alleen uit het effect van de therapie, de interventie. Door te randomiseren worden alle andere factoren die het therapie effect kunnen beïnvloeden door het toeval verdeeld over de beide groepen. Dit zorgt ervoor dat het effect van bekende en onbekende (prognostische) factoren at random wordt verdeeld over beide studiearmen. </li>
-<li>Randomisatie helpt bij het blinderen van de interventie voor de behandelaars en de proefpersonen. Het voorkomt dat er patronen van patiëntreacties herkend worden waardoor de toewijzing aan een van de studiearmen bekend wordt aan de behandelaar.  </li>
-<li>Randomisatie levert groepen op die een willekeurige steekproef zijn van de onderzoekspopulatie waarmee aan een voorwaarde wordt voldaan voor het toepassen van de standaard statistische testen die gebaseerd zijn op kanstheorie.</li>
-</ol>
+1. Idealiter bestaat het verschil tussen de armen van een studie alleen uit het effect van de therapie, de interventie. Door te randomiseren worden alle andere factoren die het therapie effect kunnen beïnvloeden door het toeval verdeeld over de beide groepen. Dit zorgt ervoor dat het effect van bekende en onbekende (prognostische) factoren at random wordt verdeeld over beide studiearmen. 
+1. Randomisatie helpt bij het blinderen van de interventie voor de behandelaars en de proefpersonen. Het voorkomt dat er patronen van patiëntreacties herkend worden waardoor de toewijzing aan een van de studiearmen bekend wordt aan de behandelaar.  
+1. Randomisatie levert groepen op die een willekeurige steekproef zijn van de onderzoekspopulatie waarmee aan een voorwaarde wordt voldaan voor het toepassen van de standaard statistische testen die gebaseerd zijn op kanstheorie.
 
 ## Wat doet randomisatie niet?
 
@@ -189,36 +206,20 @@ Samenvattend is het in het algemeen af te raden om randomisatieposities 'vrij te
 ## Referenties
 
 <biblio>
-<ol>
-<li>kernan1999 Kernan WN, Viscoli CM, Makuch RW, Brass LM, Horwitz RI. Stratified randomization for clinical trials. J Clin Epidemiol. 1999 Jan;52(1):19-26. [DOI 10.1016/S0895-4356(98)00138-3](http://dx.doi.org/10.1016/S0895-4356(98)00138-3)</li>
-</ol>
+1. kernan1999 Kernan WN, Viscoli CM, Makuch RW, Brass LM, Horwitz RI. Stratified randomization for clinical trials. J Clin Epidemiol. 1999 Jan;52(1):19-26. [DOI 10.1016/S0895-4356(98)00138-3](http://dx.doi.org/10.1016/S0895-4356(98)00138-3)
 
-<ol>
-<li>altman2005 DG Altman, JM Bland. Treatment allocation by minimization. BMJ. 2005 April 9; 330(7495): 843. [DOI 10.1136/bmj.330.7495.843](http://dx.doi.org/10.1136/bmj.330.7495.843)</li>
-</ol>
+1. altman2005 DG Altman, JM Bland. Treatment allocation by minimization. BMJ. 2005 April 9; 330(7495): 843. [DOI 10.1136/bmj.330.7495.843](http://dx.doi.org/10.1136/bmj.330.7495.843)
 
-<ol>
-<li>scott2002 Scott NW, McPherson GC, Ramsay CR, Campbell MK. The method of minimization for allocation to clinical trials. a review. Control Clin Trials. 2002 Dec;23(6):662-74. [DOI 10.1016/S0197-2456(02)00242-8](http://dx.doi.org/10.1016/S0197-2456(02)00242-8)</li>
-</ol>
+1. scott2002 Scott NW, McPherson GC, Ramsay CR, Campbell MK. The method of minimization for allocation to clinical trials. a review. Control Clin Trials. 2002 Dec;23(6):662-74. [DOI 10.1016/S0197-2456(02)00242-8](http://dx.doi.org/10.1016/S0197-2456(02)00242-8)
 
-<ol>
-<li>schulz2002 Schulz KF, Grimes DA. Generation of allocation sequences in randomised trials: chance, not choice. Lancet. 2002 Feb 9;359(9305):515-9. [DOI 10.1016/S0140-6736(02)07683-3](http://dx.doi.org/10.1016/S0140-6736(02)07683-3)</li>
-</ol>
+1. schulz2002 Schulz KF, Grimes DA. Generation of allocation sequences in randomised trials: chance, not choice. Lancet. 2002 Feb 9;359(9305):515-9. [DOI 10.1016/S0140-6736(02)07683-3](http://dx.doi.org/10.1016/S0140-6736(02)07683-3)
 
-<ol>
-<li>kang2008 Kang M, Ragan BG, Park JH. Issues in outcomes research: an overview of randomization techniques for clinical trials. J Athl Train. 2008 Apr-Jun;43(2):215-21. [DOI 10.4085/1062-6050-43.2.215.](http://dx.doi.org/10.4085/1062-6050-43.2.215)</li>
-</ol>
+1. kang2008 Kang M, Ragan BG, Park JH. Issues in outcomes research: an overview of randomization techniques for clinical trials. J Athl Train. 2008 Apr-Jun;43(2):215-21. [DOI 10.4085/1062-6050-43.2.215.](http://dx.doi.org/10.4085/1062-6050-43.2.215)
 
-<ol>
-<li>pocock1979 Pocock SJ. Allocation of patients to treatment in clinical trials. Biometrics 1979; 35: 183-197 [DOI 10.2307/2529944](http://dx.doi.org/10.2307/2529944)</li>
-</ol>
+1. pocock1979 Pocock SJ. Allocation of patients to treatment in clinical trials. Biometrics 1979; 35: 183-197 [DOI 10.2307/2529944](http://dx.doi.org/10.2307/2529944)
 
-<ol>
-<li>Kahan2012 Kahan BC, Morris TP. Reporting and analysis of trials using stratified randomisation in leading medical journals: review and reanalysis. BMJ 2012; 345 :e5840 [DOI 10.1136/bmj.e5840](http://dx.doi.org/10.1136/bmj.e5840)</li>
-</ol>
+1. Kahan2012 Kahan BC, Morris TP. Reporting and analysis of trials using stratified randomisation in leading medical journals: review and reanalysis. BMJ 2012; 345 :e5840 [DOI 10.1136/bmj.e5840](http://dx.doi.org/10.1136/bmj.e5840)
 
-<ol>
-<li>Kahan2011 Kahan, B. C. and Morris, T. P. (2012), Improper analysis of trials randomised using stratified blocks or minimisation. Statist. Med., 31: 328–340 [DOI: 10.1002/sim.4431](http://dx.doi.org/10.1002/sim.4431)</li>
-</ol>
+1. Kahan2011 Kahan, B. C. and Morris, T. P. (2012), Improper analysis of trials randomised using stratified blocks or minimisation. Statist. Med., 31: 328–340 [DOI: 10.1002/sim.4431](http://dx.doi.org/10.1002/sim.4431)
 
 </biblio>

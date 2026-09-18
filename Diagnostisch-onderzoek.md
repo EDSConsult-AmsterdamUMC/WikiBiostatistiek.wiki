@@ -3,13 +3,26 @@
 > **Auteur:** M. Soete  
 > **Co-auteur:** dr. ir. N van Geloven
 
+## Inhoud
+
+- [Wat is diagnostische accuraatheid?](#wat-is-diagnostische-accuraatheid)
+- [Welke maten zijn er om diagnostische accuraatheid uit te drukken?](#welke-maten-zijn-er-om-diagnostische-accuraatheid-uit-te-drukken)
+- [Wat wordt bedoeld met sensitiviteit en specificiteit?](#wat-wordt-bedoeld-met-sensitiviteit-en-specificiteit)
+- [Hoe kies ik de geschikte maat voor diagnostische accuraatheid?](#hoe-kies-ik-de-geschikte-maat-voor-diagnostische-accuraatheid)
+- [Kan ik het relatief aantal goed geclassificeerde personen gebruiken als maat voor diagnostische accuraatheid?](#kan-ik-het-relatief-aantal-goed-geclassificeerde-personen-gebruiken-als-maat-voor-diagnostische-accuraatheid)
+- [Hoe kan ik grafisch de diagnostische accuraatheid weergeven?](#hoe-kan-ik-grafisch-de-diagnostische-accuraatheid-weergeven)
+- [Hoe analyseer ik de betrouwbaarheid van mijn meetmethode?](#hoe-analyseer-ik-de-betrouwbaarheid-van-mijn-meetmethode)
+- [Hoe toets ik het verschil in sensitiviteit en specificiteit tussen twee diagnostische instrumenten?](#hoe-toets-ik-het-verschil-in-sensitiviteit-en-specificiteit-tussen-twee-diagnostische-instrumenten)
+- [Hoe kan ik in SPSS het verschil in sens en spec tussen twee ongepaarde diagnostische instrumenten toetsen?](#hoe-kan-ik-in-spss-het-verschil-in-sens-en-spec-tussen-twee-ongepaarde-diagnostische-instrumenten-toetsen)
+- [Hoe kan ik het verschil toetsen tussen twee gepaarde positief of negatief predictieve waarden?](#hoe-kan-ik-het-verschil-toetsen-tussen-twee-gepaarde-positief-of-negatief-predictieve-waarden)
+- [Hoe kan ik toetsen of er een verschil bestaat tussen 2 gepaarde AUC's?](#hoe-kan-ik-toetsen-of-er-een-verschil-bestaat-tussen-2-gepaarde-aucs)
+- [Referenties](#referenties)
+
 Bij diagnostisch onderzoek, het onderzoeken van meetinstrumenten, gaat het vaak om de volgende drie 
 vragen:
-<ul>
-<li>Is het instrument [valide/accuraat](Diagnostisch-onderzoek#wat-is-diagnostische-accuraatheid) (meet het instrument wat hij moet meten en kan het meetinstrument onderscheid maken tussen zieke en niet zieke mensen, of onderscheid tussen ernstige klachten en niet ernstige klachten)?</li>
-<li>Is het [betrouwbaar](Diagnostisch-onderzoek#hoe-analyseer-ik-de-betrouwbaarheid-van-mijn-meetmethode) (levert het meetinstrument dezelfde resultaten op bij herhaling door een of door verschillende personen en bij verschillende proefpersonen)?</li>
-<li>Is het responsief (kan het meetinstrument een verandering aantonen)?</li>
-</ul>
+- Is het instrument [valide/accuraat](Diagnostisch-onderzoek#wat-is-diagnostische-accuraatheid) (meet het instrument wat hij moet meten en kan het meetinstrument onderscheid maken tussen zieke en niet zieke mensen, of onderscheid tussen ernstige klachten en niet ernstige klachten)?
+- Is het [betrouwbaar](Diagnostisch-onderzoek#hoe-analyseer-ik-de-betrouwbaarheid-van-mijn-meetmethode) (levert het meetinstrument dezelfde resultaten op bij herhaling door een of door verschillende personen en bij verschillende proefpersonen)?
+- Is het responsief (kan het meetinstrument een verandering aantonen)?
 
 ## Wat is diagnostische accuraatheid?
 
@@ -49,10 +62,8 @@ Vaker worden bij continue testuitslagen empirische ROC-curven geconstrueerd. Ze 
 ## Hoe analyseer ik de betrouwbaarheid van mijn meetmethode?
 
 Als je naar de betrouwbaarheid van een meetinstrument (of meetmethode) kijkt, worden vaak de volgende analyses gedaan:
-<ul>
-<li>Inter-observer agreement (2 of meer beoordelaars)</li>
-<li>Intra-observer agreement (meerdere beoordelingen van 1 beoordelaar)</li>
-</ul>
+- Inter-observer agreement (2 of meer beoordelaars)
+- Intra-observer agreement (meerdere beoordelingen van 1 beoordelaar)
 Inter-observer agreement geeft aan in hoeverre verschillende observers tot hetzelfde oordeel komen bij het uitvoeren van eenzelfde meting. Het geeft daarmee aan hoe gevoelig de metingen zijn voor de persoon die de metingen verricht. Bij intra-observer agreement wordt gekeken in hoeverre een observer tot hetzelfde oordeel komt bij het herhaalderlijk uitvoeren van een meting. 
 
 Voor deze analyses worden vaak de [intraclass correlatie coefficient](Intraclass-correlatie-coefficient) en [Cohen's kappa](Cohen's-kappa) gebruikt.
@@ -69,7 +80,6 @@ De [McNemar toets](McNemar-toets) hoort bij een [gepaarde](KEUZE-TOETS#heb-ik-ge
 
 Hiervoor is het nodig om de testuitslagen van de twee testen onder elkaar in 1 variabele te hebben staan. Daarnaast staat een variabele die aangeeft welke test het betreft en daarnaast staat aangegeven een variabele met de werkelijke uitslag (gouden standaard). Als volgt:
 
-<center>
 <table>
 <tr><td>patiënt</td><td>testuitslag</td><td>type test</td><td>gouden standaard</td></tr>
 <tr><td>1</td><td>pos</td><td>ERCP</td><td>pos</td></tr>
@@ -77,7 +87,6 @@ Hiervoor is het nodig om de testuitslagen van de twee testen onder elkaar in 1 v
 <tr><td>3</td><td>neg</td><td>ERCP</td><td>neg</td></tr>
 <tr><td>4</td><td>etc</td><td>etc</td><td>etc</td></tr>
 </table>
-</center>
 
 Voor het vergelijken van de sensitiviteit moet er vervolgens een selectie gemaakt worden op de volgens de gouden standaard positieven (bijv via ‘Data -> Select Cases’). In deze patiëntselectie kan de [Chi-kwadraat toets](Chi-kwadraat-toets) gedaan worden gebruik makend van de variabelen ‘testuitslag’ en ‘type test’ (via analyze -> crosstabs). Voor het vergelijken van de specificiteit is juist selectie op gouden standaard = neg nodig.
 
@@ -99,13 +108,11 @@ Dan zal de vergelijking van de AUCs rekening moeten houden met de gepaardheid. D
 
 ## Referenties
 
-<ul>
-<li>[Bland J.M., Altman D.G. Statistical methods for assessing agreement between two methods of clinical measurement, Lancet 1986, 1:307-310)](http://www-users.york.ac.uk/~mb55/meas/ba.pdf)</li>
-<li>[Obuchowski, N.A., Estimating and Comparing Diagnostic Tests’ Accuracy When the Gold Standard Is Not Binary, Academic Radiology, Vol 12, No 9, September 2005](http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B75BK-4GX1KJT-P&_user=1299343&_rdoc=1&_fmt=&_orig=search&_sort=d&_docanchor=&view=c&_searchStrId=1067743623&_rerunOrigin=google&_acct=C000024218&_version=1&_urlVersion=0&_userid=1299343&md5=caba74827f6ba005daf6b5e96d310c59)</li>
-<li>[ROC curve op www.anaesthetist.com](http://www.anaesthetist.com/mnm/stats/roc/Findex.htm) Zeer veel uitleg over allerhande toepassingen van de ROC curve.</li>
-<li>A. Šimundić. Measures of diagnostic accuracy: basic definitions. Medical and Biological Sciences, 2008, 22/4; 61-65</li>
-<li>T.G. Tape. Interpretating diagnostic tests. Internettekst, laatste raadpleging: 24.11.2010. </li>
-<li>K.E. Thornton & D.P. Carmody. Traumatic Brain Injury Rehabilitation. Efficacy Review of Computers, Strategies, QEEG Guided Neurofeedback and Medications, Technical Report #1 of the Brain Foundation. Internettekst, laatste raadpleging: 24.11.2010.</li>
-<li>M. Davidson. The interpretation of diagnostic tests: a primer for physiotherapists.  Australian Journal for Physiotherapists, 2002, 48:227-233.</li>
-<li>[Hanley JA, McNeil BJ. A Method of Comparing the Areas under Receiver Operating Characteristic Curves Derived from the Same Cases. Radiology 1983.](http://www.medicine.mcgill.ca/epidemiology/hanley/software/Hanley_McNeil_Radiology_83.pdf) A simple though somewhat rough way to test the difference between two AUCs derived from the same cases.</li>
-</ul>
+- [Bland J.M., Altman D.G. Statistical methods for assessing agreement between two methods of clinical measurement, Lancet 1986, 1:307-310)](http://www-users.york.ac.uk/~mb55/meas/ba.pdf)
+- [Obuchowski, N.A., Estimating and Comparing Diagnostic Tests’ Accuracy When the Gold Standard Is Not Binary, Academic Radiology, Vol 12, No 9, September 2005](http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B75BK-4GX1KJT-P&_user=1299343&_rdoc=1&_fmt=&_orig=search&_sort=d&_docanchor=&view=c&_searchStrId=1067743623&_rerunOrigin=google&_acct=C000024218&_version=1&_urlVersion=0&_userid=1299343&md5=caba74827f6ba005daf6b5e96d310c59)
+- [ROC curve op www.anaesthetist.com](http://www.anaesthetist.com/mnm/stats/roc/Findex.htm) Zeer veel uitleg over allerhande toepassingen van de ROC curve.
+- A. Šimundić. Measures of diagnostic accuracy: basic definitions. Medical and Biological Sciences, 2008, 22/4; 61-65
+- T.G. Tape. Interpretating diagnostic tests. Internettekst, laatste raadpleging: 24.11.2010. 
+- K.E. Thornton & D.P. Carmody. Traumatic Brain Injury Rehabilitation. Efficacy Review of Computers, Strategies, QEEG Guided Neurofeedback and Medications, Technical Report #1 of the Brain Foundation. Internettekst, laatste raadpleging: 24.11.2010.
+- M. Davidson. The interpretation of diagnostic tests: a primer for physiotherapists.  Australian Journal for Physiotherapists, 2002, 48:227-233.
+- [Hanley JA, McNeil BJ. A Method of Comparing the Areas under Receiver Operating Characteristic Curves Derived from the Same Cases. Radiology 1983.](http://www.medicine.mcgill.ca/epidemiology/hanley/software/Hanley_McNeil_Radiology_83.pdf) A simple though somewhat rough way to test the difference between two AUCs derived from the same cases.

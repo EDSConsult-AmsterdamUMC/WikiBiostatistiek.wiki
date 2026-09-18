@@ -1,18 +1,30 @@
 # Systematische reviews
 
+
+## Inhoud
+
+- [Systematische reviews en meta-analyses](#systematische-reviews-en-meta-analyses)
+- [Een onderzoeksprotocol schrijven en publiceren of archiveren](#een-onderzoeksprotocol-schrijven-en-publiceren-of-archiveren)
+- [Het definiëren van de onderzoeksvraag](#het-definiëren-van-de-onderzoeksvraag)
+- [Het zoeken naar literatuur en het hanteren van de gekozen in- en exclusiecriteria](#het-zoeken-naar-literatuur-en-het-hanteren-van-de-gekozen-in--en-exclusiecriteria)
+- [Het beoordelen van de methodologische kwaliteit](#het-beoordelen-van-de-methodologische-kwaliteit)
+- [De extractie van de data en het omrekenen van de uitkomstparameters](#de-extractie-van-de-data-en-het-omrekenen-van-de-uitkomstparameters)
+- [Presenteren en interpreteren van resultaten](#presenteren-en-interpreteren-van-resultaten)
+- [Resultaten rapporteren](#resultaten-rapporteren)
+- [Referenties](#referenties)
+- [Informatie op andere websites](#informatie-op-andere-websites)
+
 Een systematisch review is een samenvatting van de literatuur over een specifiek onderwerp waarin op een transparante en gestructureerde wijze data verzameld en beschreven wordt om vertekening te voorkomen. Een systematische review kan kwalitatieve en/of kwantitatieve onderzoeken beschrijven.
 
 ## Systematische reviews en meta-analyses
 
 Er zijn verschillende fases bij het uitvoeren van een systematische review: 
-<ol>
-<li>het definiëren van de onderzoeksvraag</li>
-<li>het gestructureerd zoeken in elektronische literatuur-databases en het hanteren van de gekozen in- en exclusiecriteria om de benodigde literatuur te selecteren</li>
-<li>het op methodologische kwaliteit beoordelen van de publicaties, </li>
-<li>de extractie van de benodigde gegevens uit de gekozen artikelen, </li>
-<li>het gestructureerd samenvatten van de uitkomsten van de studies en </li>
-<li>het rapporteren van de resultaten van de systematische review. </li>
-</ol>
+1. het definiëren van de onderzoeksvraag
+1. het gestructureerd zoeken in elektronische literatuur-databases en het hanteren van de gekozen in- en exclusiecriteria om de benodigde literatuur te selecteren
+1. het op methodologische kwaliteit beoordelen van de publicaties, 
+1. de extractie van de benodigde gegevens uit de gekozen artikelen, 
+1. het gestructureerd samenvatten van de uitkomsten van de studies en 
+1. het rapporteren van de resultaten van de systematische review. 
 
 Bij een systematische review van prognostische studies, kan een andere indeling van deze fases nuttig zijn <cite>[riley2019]</cite>. Bij sommige systematische reviews wordt ook een [meta-analyse](Meta-analyse) uitgevoerd om de resultaten uit verschillende, maar methodologisch vergelijkbare studies statistisch samen te vatten <cite>[field2010]</cite>.
 
@@ -64,72 +76,42 @@ Tot slot is het belangrijk om in de rapportage of publicatie duidelijk en met de
 
 <biblio>
 
-<ol>
-<ol>
-<li>riley2019 Riley RD, Moons KGM, Snell KIE, Ensor J, Hooft L, Altman DG, Hayden J, Collins GS, Debray TPA. A guide to systematic review and meta-analysis of prognostic factor studies. BMJ. 2019 Jan 30;364:k4597. [DOI 10.1136/bmj.k4597](http://dx.doi.org/10.1136/bmj.k4597)</li>
-</ol>
-</ol>
+  1. riley2019 Riley RD, Moons KGM, Snell KIE, Ensor J, Hooft L, Altman DG, Hayden J, Collins GS, Debray TPA. A guide to systematic review and meta-analysis of prognostic factor studies. BMJ. 2019 Jan 30;364:k4597. [DOI 10.1136/bmj.k4597](http://dx.doi.org/10.1136/bmj.k4597)
 
-<ol>
-<li>field2010 Field AP, Gillett R. How to do a meta-analysis. Br J Math Stat Psychol. 2010 Nov;63(Pt 3):665-94. [DOI 10.1348/000711010X502733](http://dx.doi.org/10.1348/000711010X502733) </li>
-</ol>
+1. field2010 Field AP, Gillett R. How to do a meta-analysis. Br J Math Stat Psychol. 2010 Nov;63(Pt 3):665-94. [DOI 10.1348/000711010X502733](http://dx.doi.org/10.1348/000711010X502733) 
 
-<ol>
-<li>moher2015 Moher D, Shamseer L, Clarke M, Ghersi D, Liberati A, Petticrew M, Shekelle P, Stewart LA; PRISMA-P Group. Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement. Syst Rev. 2015 Jan 1;4:1. [DOI 10.1186/2046-4053-4-1](http://dx.doi.org/10.1186/2046-4053-4-1).</li>
-</ol>
+1. moher2015 Moher D, Shamseer L, Clarke M, Ghersi D, Liberati A, Petticrew M, Shekelle P, Stewart LA; PRISMA-P Group. Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement. Syst Rev. 2015 Jan 1;4:1. [DOI 10.1186/2046-4053-4-1](http://dx.doi.org/10.1186/2046-4053-4-1).
 
-<ol>
-<li>mcgowan2016 McGowan J, Sampson M, Salzwedel DM, Cogo E, Foerster V, Lefebvre C. PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement. J Clin Epidemiol. 2016 Jul;75:40-6.[DOI 10.1016/j.jclinepi.2016.01.021](http://dx.doi.org/10.1016/j.jclinepi.2016.01.021). </li>
-</ol>
+1. mcgowan2016 McGowan J, Sampson M, Salzwedel DM, Cogo E, Foerster V, Lefebvre C. PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement. J Clin Epidemiol. 2016 Jul;75:40-6.[DOI 10.1016/j.jclinepi.2016.01.021](http://dx.doi.org/10.1016/j.jclinepi.2016.01.021). 
 
-<ol>
-<li>higgins2011 Higgins JP, Altman DG, Gøtzsche PC, Jüni P, Moher D, Oxman AD, Savovic J, Schulz KF, Weeks L, Sterne JA; Cochrane Bias Methods Group; Cochrane Statistical Methods Group. The Cochrane Collaboration's tool for assessing risk of bias in randomised trials. BMJ. 2011 Oct 18;343:d5928. [DOI 10.1136/bmj.d5928](http://dx.doi.org/10.1136/bmj.d5928).</li>
-</ol>
+1. higgins2011 Higgins JP, Altman DG, Gøtzsche PC, Jüni P, Moher D, Oxman AD, Savovic J, Schulz KF, Weeks L, Sterne JA; Cochrane Bias Methods Group; Cochrane Statistical Methods Group. The Cochrane Collaboration's tool for assessing risk of bias in randomised trials. BMJ. 2011 Oct 18;343:d5928. [DOI 10.1136/bmj.d5928](http://dx.doi.org/10.1136/bmj.d5928).
 
-<ol>
-<li>whiting2011 Whiting PF, Rutjes AW, Westwood ME, Mallett S, Deeks JJ, Reitsma JB, Leeflang MM, Sterne JA, Bossuyt PM; QUADAS-2 Group. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. Ann Intern Med. 2011 Oct 18;155(8):529-36. [DOI 10.7326/0003-4819-155-8-201110180-00009](http://dx.doi.org/10.7326/0003-4819-155-8-201110180-00009).</li>
-</ol>
+1. whiting2011 Whiting PF, Rutjes AW, Westwood ME, Mallett S, Deeks JJ, Reitsma JB, Leeflang MM, Sterne JA, Bossuyt PM; QUADAS-2 Group. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. Ann Intern Med. 2011 Oct 18;155(8):529-36. [DOI 10.7326/0003-4819-155-8-201110180-00009](http://dx.doi.org/10.7326/0003-4819-155-8-201110180-00009).
 
-<ol>
-<li>murad2018 Murad MH, Sultan S, Haffar S, Bazerbachi F. Methodological quality and synthesis of case series and case reports. BMJ Evid Based Med. 2018 Apr;23(2):60-63. [DOI 10.1136/bmjebm-2017-110853](http://dx.doi.org/10.1136/bmjebm-2017-110853). </li>
-</ol>
+1. murad2018 Murad MH, Sultan S, Haffar S, Bazerbachi F. Methodological quality and synthesis of case series and case reports. BMJ Evid Based Med. 2018 Apr;23(2):60-63. [DOI 10.1136/bmjebm-2017-110853](http://dx.doi.org/10.1136/bmjebm-2017-110853). 
 
-<ol>
-<li>moher2009 Moher D, Liberati A, Tetzlaff J, Altman DG; PRISMA Group. Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. J Clin Epidemiol. 2009 Oct;62(10):1006-12. [DOI 10.1016/j.jclinepi.2009.06.005](http://dx.doi.org/10.1016/j.jclinepi.2009.06.005).</li>
-</ol>
+1. moher2009 Moher D, Liberati A, Tetzlaff J, Altman DG; PRISMA Group. Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement. J Clin Epidemiol. 2009 Oct;62(10):1006-12. [DOI 10.1016/j.jclinepi.2009.06.005](http://dx.doi.org/10.1016/j.jclinepi.2009.06.005).
 
-<ol>
-<li>mcinnes2018 McInnes MDF, Moher D, Thombs BD, McGrath TA, Bossuyt PM; the PRISMA-DTA Group, Clifford T, Cohen JF, Deeks JJ, Gatsonis C, Hooft L, Hunt HA, Hyde CJ, Korevaar DA, Leeflang MMG, Macaskill P, Reitsma JB, Rodin R, Rutjes AWS, Salameh JP, Stevens A, Takwoingi Y, Tonelli M, Weeks L, Whiting P, Willis BH. Preferred Reporting Items for a Systematic Review and Meta-analysis of Diagnostic Test Accuracy Studies: The PRISMA-DTA Statement. JAMA. 2018 Jan 23;319(4):388-396. [DOI 10.1001/jama.2017.19163](http://dx.doi.org/10.1001/jama.2017.19163).</li>
-</ol>
+1. mcinnes2018 McInnes MDF, Moher D, Thombs BD, McGrath TA, Bossuyt PM; the PRISMA-DTA Group, Clifford T, Cohen JF, Deeks JJ, Gatsonis C, Hooft L, Hunt HA, Hyde CJ, Korevaar DA, Leeflang MMG, Macaskill P, Reitsma JB, Rodin R, Rutjes AWS, Salameh JP, Stevens A, Takwoingi Y, Tonelli M, Weeks L, Whiting P, Willis BH. Preferred Reporting Items for a Systematic Review and Meta-analysis of Diagnostic Test Accuracy Studies: The PRISMA-DTA Statement. JAMA. 2018 Jan 23;319(4):388-396. [DOI 10.1001/jama.2017.19163](http://dx.doi.org/10.1001/jama.2017.19163).
 
-<ol>
-<li>zorzela2016 Zorzela L, Loke YK, Ioannidis JP, Golder S, Santaguida P, Altman DG, Moher D, Vohra S; PRISMAHarms Group. PRISMA harms checklist: improving harms reporting in systematic reviews. BMJ. 2016 Feb 1;352:i157. [DOI 10.1136/bmj.i157](http://dx.doi.org/10.1136/bmj.i157).</li>
-</ol>
+1. zorzela2016 Zorzela L, Loke YK, Ioannidis JP, Golder S, Santaguida P, Altman DG, Moher D, Vohra S; PRISMAHarms Group. PRISMA harms checklist: improving harms reporting in systematic reviews. BMJ. 2016 Feb 1;352:i157. [DOI 10.1136/bmj.i157](http://dx.doi.org/10.1136/bmj.i157).
 
-<ol>
-<li>hutton2015 Hutton B, Salanti G, Caldwell DM, Chaimani A, Schmid CH, Cameron C, Ioannidis JP, Straus S, Thorlund K, Jansen JP, Mulrow C, Catalá-López F, Gøtzsche PC, Dickersin K, Boutron I, Altman DG, Moher D. The PRISMA extension statement for reporting of systematic reviews incorporating network meta-analyses of health care interventions: checklist and explanations. Ann Intern Med. 2015 Jun 2;162(11):777-84. [DOI 10.7326/M14-2385](http://dx.doi.org/10.7326/M14-2385).</li>
-</ol>
+1. hutton2015 Hutton B, Salanti G, Caldwell DM, Chaimani A, Schmid CH, Cameron C, Ioannidis JP, Straus S, Thorlund K, Jansen JP, Mulrow C, Catalá-López F, Gøtzsche PC, Dickersin K, Boutron I, Altman DG, Moher D. The PRISMA extension statement for reporting of systematic reviews incorporating network meta-analyses of health care interventions: checklist and explanations. Ann Intern Med. 2015 Jun 2;162(11):777-84. [DOI 10.7326/M14-2385](http://dx.doi.org/10.7326/M14-2385).
 
-<ol>
-<li>stewart2015 Stewart LA, Clarke M, Rovers M, Riley RD, Simmonds M, Stewart G, Tierney JF; PRISMA-IPD Development Group. Preferred Reporting Items for Systematic Review and Meta-Analyses of individual participant data: the PRISMA-IPD Statement. JAMA. 2015 Apr 28;313(16):1657-65. [DOI 10.1001/jama.2015.3656](http://dx.doi.org/10.1001/jama.2015.3656).</li>
-</ol>
+1. stewart2015 Stewart LA, Clarke M, Rovers M, Riley RD, Simmonds M, Stewart G, Tierney JF; PRISMA-IPD Development Group. Preferred Reporting Items for Systematic Review and Meta-Analyses of individual participant data: the PRISMA-IPD Statement. JAMA. 2015 Apr 28;313(16):1657-65. [DOI 10.1001/jama.2015.3656](http://dx.doi.org/10.1001/jama.2015.3656).
 
-<ol>
-<li>tong2012 Tong A, Flemming K, McInnes E, Oliver S, Craig J. Enhancing transparency in reporting the synthesis of qualitative research: ENTREQ. BMC Med Res Methodol. 2012 Nov 27;12:181. [DOI 10.1186/1471-2288-12-181](http://dx.doi.org/10.1186/1471-2288-12-181).</li>
-</ol>
+1. tong2012 Tong A, Flemming K, McInnes E, Oliver S, Craig J. Enhancing transparency in reporting the synthesis of qualitative research: ENTREQ. BMC Med Res Methodol. 2012 Nov 27;12:181. [DOI 10.1186/1471-2288-12-181](http://dx.doi.org/10.1186/1471-2288-12-181).
 
 </biblio>
 
 ## Informatie op andere websites
 
-<ul>
-<li>[Cochrane Netherlands](https://netherlands.cochrane.org/) is één van de centra die wereldwijd het werk van Cochrane vertegenwoordigt.</li>
-<li>[The Cochrane Handbook for Systematic Reviews](http://handbook-5-1.cochrane.org/).</li>
-<li>Cochrane Reviews en de protocollen hiervan worden in [The Cochrane Library](https://www.cochranelibrary.com/) gepubliceerd.</li>
-<li>Onderzoekers kunnen een protocol aanmelden bij [PROSPERO](https://www.crd.york.ac.uk/prospero/) international prospective register of systematic reviews om het openbaar te archiveren.</li>
-<li>The [Newcastle-Ottawa Scale](http://www.ohri.ca/programs/clinical_epidemiology/oxford.asp) (NOS) for assessing the quality of nonrandomised studies in meta-analyses.</li>
-<li>[Cochrane Methods Prognosis Review Group Tools](https://methods.cochrane.org/prognosis/our-publications).</li>
-<li>[Cochrane Qualitative and Implementation Methods Group](https://methods.cochrane.org/qi/welcome) </li>
-<li>[The Equator Network](https://www.equator-network.org/) heeft een bibliotheek van richtlijnen over welke informatie in een wetenschappelijke artikel hoort te zijn.</li>
-<li>[The GRADE working group](http://www.gradeworkinggroup.org/).</li>
-</ul>
+- [Cochrane Netherlands](https://netherlands.cochrane.org/) is één van de centra die wereldwijd het werk van Cochrane vertegenwoordigt.
+- [The Cochrane Handbook for Systematic Reviews](http://handbook-5-1.cochrane.org/).
+- Cochrane Reviews en de protocollen hiervan worden in [The Cochrane Library](https://www.cochranelibrary.com/) gepubliceerd.
+- Onderzoekers kunnen een protocol aanmelden bij [PROSPERO](https://www.crd.york.ac.uk/prospero/) international prospective register of systematic reviews om het openbaar te archiveren.
+- The [Newcastle-Ottawa Scale](http://www.ohri.ca/programs/clinical_epidemiology/oxford.asp) (NOS) for assessing the quality of nonrandomised studies in meta-analyses.
+- [Cochrane Methods Prognosis Review Group Tools](https://methods.cochrane.org/prognosis/our-publications).
+- [Cochrane Qualitative and Implementation Methods Group](https://methods.cochrane.org/qi/welcome) 
+- [The Equator Network](https://www.equator-network.org/) heeft een bibliotheek van richtlijnen over welke informatie in een wetenschappelijke artikel hoort te zijn.
+- [The GRADE working group](http://www.gradeworkinggroup.org/).

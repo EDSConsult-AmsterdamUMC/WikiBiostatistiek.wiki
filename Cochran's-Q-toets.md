@@ -39,6 +39,4 @@ Je vindt de test op twee plaatsen: 1) via Analyze -> Nonparametric Tests -> Lega
 
 ## Referenties
 
-<ul>
-<li>[Youtube-filmpje met hoe de test in SPSS te gebruiken](http://www.youtube.com/watch?v=td5lZvp07Kg)</li>
-</ul>
+- [Youtube-filmpje met hoe de test in SPSS te gebruiken](http://www.youtube.com/watch?v=td5lZvp07Kg)

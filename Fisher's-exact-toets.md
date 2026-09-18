@@ -3,6 +3,20 @@
 > **Auteur:** dr. ir. N. van Geloven  
 > **Co-auteur:** dr. R. Holman
 
+## Inhoud
+
+- [Wanneer gebruik ik Fisher's exact test?](#wanneer-gebruik-ik-fishers-exact-test)
+- [Moet ik Chi-kwadraat of Fisher's exact toetsen gebruiken?](#moet-ik-chi-kwadraat-of-fishers-exact-toetsen-gebruiken)
+- [Ik heb in mijn controlearm 0 events, kan ik het verschil tussen beide armen nog wel toetsen?](#ik-heb-in-mijn-controlearm-0-events-kan-ik-het-verschil-tussen-beide-armen-nog-wel-toetsen)
+- [Ik heb in mijn controlearm 0 events, hoe reken ik nu de odds ratio uit?](#ik-heb-in-mijn-controlearm-0-events-hoe-reken-ik-nu-de-odds-ratio-uit)
+- [Waar vind ik Fisher's exact test in SPSS?](#waar-vind-ik-fishers-exact-test-in-spss)
+- [Ik heb meer dan twee categorieën. Kan ik dan ook Fisher's exact toets gebruiken?](#ik-heb-meer-dan-twee-categorieën-kan-ik-dan-ook-fishers-exact-toets-gebruiken)
+- [Ik krijg iedere keer een andere p-waarde uit mijn Fisher exact toets, hoe kan dat?](#ik-krijg-iedere-keer-een-andere-p-waarde-uit-mijn-fisher-exact-toets-hoe-kan-dat)
+- [Mijn calculator geeft een andere 2-zijdige p-waarde uit de Fisher exact test dan SPSS, hoe kan dat?](#mijn-calculator-geeft-een-andere-2-zijdige-p-waarde-uit-de-fisher-exact-test-dan-spss-hoe-kan-dat)
+- [Moet ik een tweezijdig p-waarde of twee keer de eenzijdig p-waarde vermelden?](#moet-ik-een-tweezijdig-p-waarde-of-twee-keer-de-eenzijdig-p-waarde-vermelden)
+- [Kan ik Fisher's exact toets ook bij grotere steekproeven gebruiken?](#kan-ik-fishers-exact-toets-ook-bij-grotere-steekproeven-gebruiken)
+- [Referenties](#referenties)
+
 Fisher's exact toets beoordeelt of het verschil tussen proporties werkelijk bestaat of slechts "toevallig" is.
 
 ## Wanneer gebruik ik Fisher's exact test?
@@ -11,9 +25,7 @@ Fisher's exact test kan gebruikt worden om te toetsen of het verschil tussen twe
 
 Voorbeeld van een klassieke 2x2 tabel:
 
-<blockquote>
-<p><table></p>
-</blockquote>
+> <table>
 <tr>
   <td align="left" width="70"></td>
   <td align="right" width="70">Cases</td>
@@ -92,13 +104,9 @@ Fisher’s exact test is – zoals de naam zeg – een exacte toets. De p-waarde
 ## Referenties
 
 <biblio>
-<ol>
-<li>fay2010 Fay MP. Confidence intervals that match Fisher's exact or Blaker's exact tests. Biostatistics. 2010 Apr;11(2):373-4. [DOI 10.1093/biostatistics/kxp050](http://dx.doi.org/10.1093/biostatistics/kxp050)</li>
-<li>freeman1951 Freeman GH, Halton TR. Note on exact treatment of contingency, goodness-of-fit and other problems of significance. Biometrika. 1951; 38: 141-149. [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/14848119)</li>
-</ol>
+1. fay2010 Fay MP. Confidence intervals that match Fisher's exact or Blaker's exact tests. Biostatistics. 2010 Apr;11(2):373-4. [DOI 10.1093/biostatistics/kxp050](http://dx.doi.org/10.1093/biostatistics/kxp050)
+1. freeman1951 Freeman GH, Halton TR. Note on exact treatment of contingency, goodness-of-fit and other problems of significance. Biometrika. 1951; 38: 141-149. [Pubmed](http://www.ncbi.nlm.nih.gov/pubmed/14848119)
 </biblio>
 
-<ul>
-<li>Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.</li>
-<li>Mehta, C. R.& Patel, N. R. 1997. Exact inference in categorical data. Biometrics, 53(1), 112-117.</li>
-</ul>
+- Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.
+- Mehta, C. R.& Patel, N. R. 1997. Exact inference in categorical data. Biometrics, 53(1), 112-117.

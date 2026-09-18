@@ -1,14 +1,26 @@
 # Power analysis (English)
 
+
+## Inhoud
+
+- [Reasons for performing sample size calculations](#reasons-for-performing-sample-size-calculations)
+- [Power and statistical significance](#power-and-statistical-significance)
+- [Information required to calculate a sample size](#information-required-to-calculate-a-sample-size)
+- [Sources of information for sample size calculations](#sources-of-information-for-sample-size-calculations)
+- [Example of calculations](#example-of-calculations)
+  - [Comparing two means - fever and chronic rhinosinusitus](#comparing-two-means---fever-and-chronic-rhinosinusitus)
+  - [Comparing two proportions - methods to help stop smoking](#comparing-two-proportions---methods-to-help-stop-smoking)
+- [Software](#software)
+- [Advanced topics](#advanced-topics)
+- [Referenties](#referenties)
+
 This text is an edited version of the AMC sample size calculation manual <cite>[geloven2009]</cite> and provides a practical guide into sample size calculations used in clinical research. After reading the manual, a researcher will know:
-<ul>
-<li>why power analysis is used to plan and evaluate medical research</li>
-<li>what power and statistical significance mean</li>
-<li>what information is needed for a sample size calculation</li>
-<li>where to find the information needed</li>
-<li>how to perform a simple sample size calculation</li>
-<li>how to write down a power calculation.</li>
-</ul>
+- why power analysis is used to plan and evaluate medical research
+- what power and statistical significance mean
+- what information is needed for a sample size calculation
+- where to find the information needed
+- how to perform a simple sample size calculation
+- how to write down a power calculation.
 In addition, the manual contains two practical examples of sample size calculations.
 
 ## Reasons for performing sample size calculations
@@ -203,26 +215,18 @@ Several high quality computer programs exist for performing sample size calculat
 Some study designs require other types of sample size calculations. Reseachers planning these types of studies should contact a statistician to discuss the calculations required. 
 
 ; Equivalence design
-<blockquote>
-<p>In an equivalence design you do not want to test for differences, but to show equivalence. In such a design you will need to specify what your interpretation of similar is. Perfect equivalence can never be demonstrated. A limit has to be determined of which small difference between groups will be considered not meaningful and lead to the conclusion of equivalence, this is called the equivalence limit difference. Also the expected difference between groups has to be given. A special type of equivalence designs is a non-inferiority design. In this design one is interested in equivalence in only one test direction. For instance when a new, less invasive diagnostic procedure is compared to the current invasive one, the new procedure does not have to prove better than the current one. If it has at least similar diagnostic strength as the invasive one it would be preferred.</p>
-</blockquote>
+> In an equivalence design you do not want to test for differences, but to show equivalence. In such a design you will need to specify what your interpretation of similar is. Perfect equivalence can never be demonstrated. A limit has to be determined of which small difference between groups will be considered not meaningful and lead to the conclusion of equivalence, this is called the equivalence limit difference. Also the expected difference between groups has to be given. A special type of equivalence designs is a non-inferiority design. In this design one is interested in equivalence in only one test direction. For instance when a new, less invasive diagnostic procedure is compared to the current invasive one, the new procedure does not have to prove better than the current one. If it has at least similar diagnostic strength as the invasive one it would be preferred.
 
 ;Clustered design 
-<blockquote>
-<p>In some studies, patients are randomized inclusters instead of individually. Examples of clusters are physicians' practices or hospital wards. In this type of study, the outcomes of patients within a cluster are not statistically independent of each other and the correlation between patients needs to be included in the sample size calculation. If multiple observations per patient are obtained, the power calculation has to be suited to take along the correlation between measurements in the same patient.</p>
-</blockquote>
+> In some studies, patients are randomized inclusters instead of individually. Examples of clusters are physicians' practices or hospital wards. In this type of study, the outcomes of patients within a cluster are not statistically independent of each other and the correlation between patients needs to be included in the sample size calculation. If multiple observations per patient are obtained, the power calculation has to be suited to take along the correlation between measurements in the same patient.
 
 ;Advanced analyses 
-<blockquote>
-<p>Planned statistical analyses such as survival analysis, regression analysis, and reliability analysis call for their own specific sample size calculation</p>
-</blockquote>
+> Planned statistical analyses such as survival analysis, regression analysis, and reliability analysis call for their own specific sample size calculation
 
 ## Referenties
 
 <biblio>
 
-<ol>
-<li>geloven2009 van Geloven N, Dijkgraaf M, Tanck M, Reitsma J. *AMC biostatistics manual - Sample size calculation*. 2009. Amsterdam: Academic Medical Center.</li>
-</ol>
+1. geloven2009 van Geloven N, Dijkgraaf M, Tanck M, Reitsma J. *AMC biostatistics manual - Sample size calculation*. 2009. Amsterdam: Academic Medical Center.
 
 </biblio>

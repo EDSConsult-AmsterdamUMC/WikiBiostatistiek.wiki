@@ -3,17 +3,26 @@
 > **Auteur:** dr. ir. N van Geloven  
 > **Co-auteur:** prof. dr. A.H. Zwinderman
 
+## Inhoud
+
+  - [Wat wordt bedoeld met herhaalde metingen?](#wat-wordt-bedoeld-met-herhaalde-metingen)
+  - [Waarom kun je bij herhaalde metingen geen standaard regressiemodel gebruiken?](#waarom-kun-je-bij-herhaalde-metingen-geen-standaard-regressiemodel-gebruiken)
+  - [Welke analyses zijn er mogelijk voor herhaalde metingen?](#welke-analyses-zijn-er-mogelijk-voor-herhaalde-metingen)
+  - [Hoe bereken ik met SPSS handig een area under the curve bij veel herhaalde metingen?](#hoe-bereken-ik-met-spss-handig-een-area-under-the-curve-bij-veel-herhaalde-metingen)
+  - [Hoe kan ik data van 4 experimenten combineren?](#hoe-kan-ik-data-van-4-experimenten-combineren)
+- [Referenties](#referenties)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+- [Sofwaretips](#sofwaretips)
+
 ## Wat wordt bedoeld met herhaalde metingen?
 
 Herhaalde metingen zijn meerdere metingen van dezelfde variabele bij dezelfde persoon, patiënt, proefdier, of algemeen geformuleerd, dezelfde observationele eenheid. Voorbeelden:
 
-<ul>
-<li>**herhaling in de tijd**: als dezelfde meting herhaaldelijk bij een patiënt wordt uitgevoerd, bijvoorbeeld  voor en na een behandeling, of gedurende een follow-up-periode;</li>
-<li>**meerdere locaties**: als metingen worden verricht op meerdere locaties in het lichaam van dezelfde persoon (linker- en rechteroog, meerdere coupes in een biopt, meerdere slices in een MRI beeld);</li>
-<li>**meerdere condities**: als dezelfde patiënt onder verschillende condities (bijv. twee behandelingen of testcondities) wordt gemeten, bijvoorbeeld bij een cross-over-studie of bij het vergelijken van beoordelaars;</li>
-<li>**herhalingen ten bate van nauwkeurigheid**: als een meting een grote variatie binnen een persoon heeft (of een grote meetfout), of wanneer bijvoorbeeld de beperkte steekproefgrootte om een grotere nauwkeurigheid vraagt i.v.m. power, dan kan het zinvol zijn om een aantal aparte metingen te doen;</li>
-<li>**(andere) multilevel structuren**: als metingen bij meerdere personen gedaan zijn die onderdeel uitmaken van dezelfde groep, of waarvan anderszins kan worden verondersteld dat metingen van personen binnen hetzelfde cluster  meer op elkaar lijken dan twee metingen van personen uit een ander cluster. Bijvoorbeeld: Patiënten die dezelfde huisarts hebben (zeker indien de interventie per huisartspraktijk is uitgevoerd) of in hetzelfde ziekenhuis behandeld worden kunnen vaak niet als onafhankelijke observaties worden beschouwd. Het klassieke voorbeeld hier zijn leerlingen die dezelfde docent hebben en docenten die weer bij eenzelfde school horen.</li>
-</ul>
+- **herhaling in de tijd**: als dezelfde meting herhaaldelijk bij een patiënt wordt uitgevoerd, bijvoorbeeld  voor en na een behandeling, of gedurende een follow-up-periode;
+- **meerdere locaties**: als metingen worden verricht op meerdere locaties in het lichaam van dezelfde persoon (linker- en rechteroog, meerdere coupes in een biopt, meerdere slices in een MRI beeld);
+- **meerdere condities**: als dezelfde patiënt onder verschillende condities (bijv. twee behandelingen of testcondities) wordt gemeten, bijvoorbeeld bij een cross-over-studie of bij het vergelijken van beoordelaars;
+- **herhalingen ten bate van nauwkeurigheid**: als een meting een grote variatie binnen een persoon heeft (of een grote meetfout), of wanneer bijvoorbeeld de beperkte steekproefgrootte om een grotere nauwkeurigheid vraagt i.v.m. power, dan kan het zinvol zijn om een aantal aparte metingen te doen;
+- **(andere) multilevel structuren**: als metingen bij meerdere personen gedaan zijn die onderdeel uitmaken van dezelfde groep, of waarvan anderszins kan worden verondersteld dat metingen van personen binnen hetzelfde cluster  meer op elkaar lijken dan twee metingen van personen uit een ander cluster. Bijvoorbeeld: Patiënten die dezelfde huisarts hebben (zeker indien de interventie per huisartspraktijk is uitgevoerd) of in hetzelfde ziekenhuis behandeld worden kunnen vaak niet als onafhankelijke observaties worden beschouwd. Het klassieke voorbeeld hier zijn leerlingen die dezelfde docent hebben en docenten die weer bij eenzelfde school horen.
 
 ## Waarom kun je bij herhaalde metingen geen standaard regressiemodel gebruiken?
 
@@ -24,15 +33,11 @@ Bovendien kan de uitkomst van de regressie-analyse zelfs volkomen fout zijn, zoa
 
 ## Welke analyses zijn er mogelijk voor herhaalde metingen?
 
-<ul>
-<li>**Simpele methodes**: Soms kunnen herhaalde metingen samengevat worden in een enkele relevante maat. Je kunt bijvoorbeeld de meting van slechts een tijdpunt of de verandering tussen twee meetpunten gebruiken, een samenvattende maat zoals het gemiddelde of de [area under the curve](Herhaalde-metingen#area-under-the-curve) uitrekenen, of de tijd tot het bereiken van een bepaalde grenswaarde van de uitkomstmaat te analyseren ([survival analyse](Survival-analyse)).</li>
-</ul>
+- **Simpele methodes**: Soms kunnen herhaalde metingen samengevat worden in een enkele relevante maat. Je kunt bijvoorbeeld de meting van slechts een tijdpunt of de verandering tussen twee meetpunten gebruiken, een samenvattende maat zoals het gemiddelde of de [area under the curve](Herhaalde-metingen#area-under-the-curve) uitrekenen, of de tijd tot het bereiken van een bepaalde grenswaarde van de uitkomstmaat te analyseren ([survival analyse](Survival-analyse)).
 
 De simpele methodes gebruiken maar een deel van de verzamelde informatie en dat levert vaak minder onderscheidingsvermogen (power) op. Daarentegen is de interpretatie ervan mogelijk veel intuïtiever dan bij het gebruiken van geavanceerdere methodes. 
 
-<ul>
-<li>**Geavanceerde methodes**: Er bestaan ook methodes die wel alle herhaalde metingen gebruiken en corrigeren voor de afhankelijkheid van de metingen. Voorbeelden van analyses die geschikt zijn voor herhaalde metingen zijn o.a. [mixed effects modellen](Mixed-effects-modellen) (waaronder de [repeated measures ANOVA](Repeated-measures-ANOVA)) en [generalized estimating equations](Mixed-effects-modellen#wat-zijn-gee-modellen) (GEE). </li>
-</ul>
+- **Geavanceerde methodes**: Er bestaan ook methodes die wel alle herhaalde metingen gebruiken en corrigeren voor de afhankelijkheid van de metingen. Voorbeelden van analyses die geschikt zijn voor herhaalde metingen zijn o.a. [mixed effects modellen](Mixed-effects-modellen) (waaronder de [repeated measures ANOVA](Repeated-measures-ANOVA)) en [generalized estimating equations](Mixed-effects-modellen#wat-zijn-gee-modellen) (GEE). 
 
 Repeated measurements ANOVA is een specifieke variant van mixed effects-modellen, specifiek voor [continue normaal verdeelde](KEUZE-TOETS#van-welk-type-is-mijn-data) afhankelijke variabelen die op vaste en dezelfde tijdstippen zijn gemeten in alle patiënten. 
 Mixed effects-modellen en GEE-modellen zijn flexibeler dan de [repeated measures ANOVA](Repeated-measures-ANOVA) en zijn beschikbaar voor zowel continue normaal verdeelde afhankelijke variabelen, als voor bijvoorbeeld [dichotome](KEUZE-TOETS#van-welk-type-is-mijn-data) afhankelijke variabelen. Bovendien kunnen de mixed effects modellen, in tegenstelling tot de [repeated measures ANOVA](Repeated-measures-ANOVA) ook omgaan met een zekere mate van [missing values](Missing-values), namelijk wanneer de data [missing at random](Missing-values#welke-soorten-missing-values-zijn-er) zijn.
@@ -52,25 +57,19 @@ Wat wel gebruikt wordt bij zulk soort settings is het toepassen van een factor-c
 # Referenties
 
 <biblio>
-<ol>
-<li>Gueorguieva2004 pmid=14993119</li>
-<li>West2009 pmid=19679634</li>
-<li>Ruijter2006 pmid=16398936</li>
-</ol>
+1. Gueorguieva2004 pmid=14993119
+1. West2009 pmid=19679634
+1. Ruijter2006 pmid=16398936
 </biblio>
 
 # Aanvullende bronnen
 
-<ul>
-<li>Deze post van Jonathan Bartlett over [Odds ratios, collapsibility, marginal vs. conditional, GEE vs GLMMs](http://thestatsgeek.com/2017/05/11/odds-ratios-collapsibility-marginal-vs-conditional-gee-vs-glmms/) geeft aan wat het verschil is tussen GEE en GLMM (mixed model) aanpak bij binaire uitkomsten. </li>
-<li>[The analysis factor - The Repeated and Random Statements in Mixed Models for Repeated Measures](http://www.theanalysisfactor.com/repeated-and-random-2/) info over het onderscheid tussen de repeated en de random statement in SPSS mixed.</li>
-<li>[The analysis factor](http://www.theanalysisfactor.com/repeated-measures-approaches/) info over de verschillende aanpakken voor herhaalde metingen: repeated measurements anova, marginal model, mixed model.</li>
-<li>[Robin Beaumont Heath Informatics course material](http://www.floppybunny.org/robin/web/virtualclassroom/stats/course2.html) Vrij te gebruiken cursusmateriaal over linear mixed models met uileg van specificatie in zowel SPSS als R, zie week 6 7 en 8. Inclusief bijbehorende Youtube instructiefilmpjes.</li>
-</ul>
+- Deze post van Jonathan Bartlett over [Odds ratios, collapsibility, marginal vs. conditional, GEE vs GLMMs](http://thestatsgeek.com/2017/05/11/odds-ratios-collapsibility-marginal-vs-conditional-gee-vs-glmms/) geeft aan wat het verschil is tussen GEE en GLMM (mixed model) aanpak bij binaire uitkomsten. 
+- [The analysis factor - The Repeated and Random Statements in Mixed Models for Repeated Measures](http://www.theanalysisfactor.com/repeated-and-random-2/) info over het onderscheid tussen de repeated en de random statement in SPSS mixed.
+- [The analysis factor](http://www.theanalysisfactor.com/repeated-measures-approaches/) info over de verschillende aanpakken voor herhaalde metingen: repeated measurements anova, marginal model, mixed model.
+- [Robin Beaumont Heath Informatics course material](http://www.floppybunny.org/robin/web/virtualclassroom/stats/course2.html) Vrij te gebruiken cursusmateriaal over linear mixed models met uileg van specificatie in zowel SPSS als R, zie week 6 7 en 8. Inclusief bijbehorende Youtube instructiefilmpjes.
 
 # Sofwaretips
 
-<ul>
-<li>[GLLAMM](http://www.gllamm.org/) Een familie functies (vrij te downloaden/attachen) in [Stata](Statistische-software#stata), waarbij er opties zijn voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).</li>
-<li>[SuperMix](http://tigger.uic.edu/~hedeker/mix.html) Een standalone programma geschikt voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).</li>
-</ul>
+- [GLLAMM](http://www.gllamm.org/) Een familie functies (vrij te downloaden/attachen) in [Stata](Statistische-software#stata), waarbij er opties zijn voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).
+- [SuperMix](http://tigger.uic.edu/~hedeker/mix.html) Een standalone programma geschikt voor het modelleren van herhaaldelijk gemeten niet continue uitkomstmaten (dichotome, ordinale etc).

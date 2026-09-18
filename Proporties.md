@@ -1,5 +1,14 @@
 # Proporties
 
+
+## Inhoud
+
+- [Proporties en percentages](#proporties-en-percentages)
+- [Statistische tests voor proporties](#statistische-tests-voor-proporties)
+  - [Hoe bepaal ik een betrouwbaarheidsinterval voor een proportie in SPSS?](#hoe-bepaal-ik-een-betrouwbaarheidsinterval-voor-een-proportie-in-spss)
+  - [Ik wil graag een ander type betrouwbaarheidsinterval rapporteren. Hoe kan ik die berekenen?](#ik-wil-graag-een-ander-type-betrouwbaarheidsinterval-rapporteren-hoe-kan-ik-die-berekenen)
+  - [Z-test voor proporties](#z-test-voor-proporties)
+
 *Aan dit onderwerp wordt nog gewerkt. [Bijdragen](Meeschrijven) aan de wiki? Mail naar edsconsult@amsterdamumc.nl.*
 
 # Proporties en percentages

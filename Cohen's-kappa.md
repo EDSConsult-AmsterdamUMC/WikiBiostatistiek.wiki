@@ -3,6 +3,17 @@
 > **Auteur:** prof.dr. R.J. de Haan  
 > **Co-auteur:** dr. ir. N van Geloven
 
+## Inhoud
+
+  - [Hoe wordt kappa berekend?](#hoe-wordt-kappa-berekend)
+    - [Voorbeeld berekening kappa](#voorbeeld-berekening-kappa)
+  - [Hoe interpreteer ik Cohen’s Kappa?](#hoe-interpreteer-ik-cohens-kappa)
+  - [Mijn kappa komt veel lager uit dan ik verwacht, waar kan dit door komen (1)?](#mijn-kappa-komt-veel-lager-uit-dan-ik-verwacht-waar-kan-dit-door-komen-1)
+  - [Mijn kappa komt veel lager uit dan ik verwacht, waar kan dit door komen (2)?](#mijn-kappa-komt-veel-lager-uit-dan-ik-verwacht-waar-kan-dit-door-komen-2)
+  - [Waar vind ik kappa in SPSS?](#waar-vind-ik-kappa-in-spss)
+  - [Hoe kan ik bij een gewogen kappa zelf de gewichten specificeren?](#hoe-kan-ik-bij-een-gewogen-kappa-zelf-de-gewichten-specificeren)
+- [Referenties](#referenties)
+
 Kappa (ook wel Cohen's kappa genoemd) is een maat voor [intra- en interobserver agreement](Diagnostisch-onderzoek#hoe-analyseer-ik-de-betrouwbaarheid-van-mijn-meetmethode). De kappa coëfficiënt is een voor kans gecorrigeerde maat van overeenkomst tussen beoordelingen. Een kappa van 0 betekent dat de overeenkomst tussen beoordelingen volledig op kans berust, een kappa van 1 is een volledige overeenkomst.
 
 ## Hoe wordt kappa berekend?
@@ -137,11 +148,9 @@ In [SPSS](Statistische-software#spss) door ipv de extensie te gebruiken een stuk
 
 # Referenties
 
-<ul>
-<li>Douglas G, Altman, Practical Statistics for Medical Research, pag. 404</li>
-<li>[Feinstein AR, Cicchetti DV. High agreement but low kappa: I. The problems of two paradoxes. J Clin Epidemiol. 1990;43(6):543-9.](http://www.ncbi.nlm.nih.gov/pubmed/2348207)</li>
-<li>[Cicchetti DV, Feinstein AR. High agreement but low kappa: II. Resolving the paradoxes. Journal of Clinical Epidemiol. 1990;43(6):551–558.](http://www.sciencedirect.com/science/article/pii/089543569090159M)</li>
-<li>[Lantz CA, Nebenzahl E. Behavior and interpretation of the kappa statistic: resolution of the two paradoxes. J Clin Epidemiol. 1996 Apr;49(4):431-4.](http://www.ncbi.nlm.nih.gov/pubmed/8621993)</li>
-<li>[Landis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics 1977; 33:159–174. DOI: 10.2307/2529310.](http://www.ncbi.nlm.nih.gov/pubmed/843571)</li>
-<li>[Hallgren KA. Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial. Tutorials in quantitative methods for psychology. 2012;8(1):23-34.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3402032/)</li>
-</ul>
+- Douglas G, Altman, Practical Statistics for Medical Research, pag. 404
+- [Feinstein AR, Cicchetti DV. High agreement but low kappa: I. The problems of two paradoxes. J Clin Epidemiol. 1990;43(6):543-9.](http://www.ncbi.nlm.nih.gov/pubmed/2348207)
+- [Cicchetti DV, Feinstein AR. High agreement but low kappa: II. Resolving the paradoxes. Journal of Clinical Epidemiol. 1990;43(6):551–558.](http://www.sciencedirect.com/science/article/pii/089543569090159M)
+- [Lantz CA, Nebenzahl E. Behavior and interpretation of the kappa statistic: resolution of the two paradoxes. J Clin Epidemiol. 1996 Apr;49(4):431-4.](http://www.ncbi.nlm.nih.gov/pubmed/8621993)
+- [Landis JR, Koch GG. The measurement of observer agreement for categorical data. Biometrics 1977; 33:159–174. DOI: 10.2307/2529310.](http://www.ncbi.nlm.nih.gov/pubmed/843571)
+- [Hallgren KA. Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial. Tutorials in quantitative methods for psychology. 2012;8(1):23-34.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3402032/)

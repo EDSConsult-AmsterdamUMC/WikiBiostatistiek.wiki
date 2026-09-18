@@ -2,6 +2,14 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Wanneer gebruik ik de Chi-kwadraat toets?](#wanneer-gebruik-ik-de-chi-kwadraat-toets)
+- [Hoe toets ik het verschil tussen groepen voor een 0-1-2 uitkomstmaat?](#hoe-toets-ik-het-verschil-tussen-groepen-voor-een-0-1-2-uitkomstmaat)
+- [Hoe toets ik het verschil tussen groepen voor een uitkomstmaat op een 1-5 schaal?](#hoe-toets-ik-het-verschil-tussen-groepen-voor-een-uitkomstmaat-op-een-1-5-schaal)
+- [Waar vind ik de Chi-kwadraat toets in SPSS?](#waar-vind-ik-de-chi-kwadraat-toets-in-spss)
+- [Referenties](#referenties)
+
 De Chi-kwadraat toets beoordeelt of het verschil tussen twee (of meerdere) proporties werkelijk bestaat of slechts "toevallig" is.
 
 ## Wanneer gebruik ik de Chi-kwadraat toets?
@@ -12,7 +20,7 @@ Voorbeeld van het gebuik van de Chi-kwadraat toets:
 
 <table>
 <tr>
-  <th>colspan="4" align="left"|Table 1. Baseline characteristics of the patients</th>
+  <th colspan="4" align="left">Table 1. Baseline characteristics of the patients</th>
 </tr>
 <tr>
   <td align="left">Variable*</td>
@@ -57,7 +65,5 @@ Je vindt de test in SPSS onder Analyse->Descriptive Statistics->Crosstabs. Vink 
 
 ## Referenties
 
-<ul>
-<li>Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.</li>
-<li>[A/B testing and Pearson's chi-squared test of independence op TheStatsGeek.com](http://thestatsgeek.com/2013/07/22/ab-testing/). Een heldere Engelstalige uitleg over de Chi-kwadraat toets inclusief een voorbeeld van hoe deze toets in [R](Statistische-software#r) uit te voeren. </li>
-</ul>
+- Agresti A (1990) Categorical Data Analysis. John Wiley & sons, New York.
+- [A/B testing and Pearson's chi-squared test of independence op TheStatsGeek.com](http://thestatsgeek.com/2013/07/22/ab-testing/). Een heldere Engelstalige uitleg over de Chi-kwadraat toets inclusief een voorbeeld van hoe deze toets in [R](Statistische-software#r) uit te voeren.

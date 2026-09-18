@@ -2,6 +2,13 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Wanneer gebruik ik Kruskal Wallis?](#wanneer-gebruik-ik-kruskal-wallis)
+- [Kan in na een Kruskal Wallis een 'post hoc' analyse doen op de groepen onderling?](#kan-in-na-een-kruskal-wallis-een-post-hoc-analyse-doen-op-de-groepen-onderling)
+- [Waar vind ik Kruskal Wallis in SPSS?](#waar-vind-ik-kruskal-wallis-in-spss)
+- [Referenties](#referenties)
+
 De Kruskal-Wallis toets is een niet parametrische toetsingsprocedure voor het testen van hypothesen over de medianen van (semi-continue) data. De Kruskal Wallis toetst of de medianen van twee of meer onafhankelijke groepen gelijk zijn. Intuitief is de Kruskal Wallis gelijk aan een [One-way ANOVA](One-way-ANOVA), waarbij de data vervangen zijn door hun rangpositie.
 
 ## Wanneer gebruik ik Kruskal Wallis?
@@ -13,7 +20,7 @@ Stel je wilt testen of het aantal kinderen per gezin gelijk is in Nederland, Bel
 
 <table>
 <tr>
-  <th>colspan="6" align="left"|Table 1. A comparison of family size in different countries</th>
+  <th colspan="6" align="left">Table 1. A comparison of family size in different countries</th>
 </tr>
 <tr>
   <td align="left">Variable*</td>

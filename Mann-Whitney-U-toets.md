@@ -2,6 +2,16 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Wanneer gebruik ik de Mann-Whitney U toets?](#wanneer-gebruik-ik-de-mann-whitney-u-toets)
+- [Heb ik de juiste test gebruikt?](#heb-ik-de-juiste-test-gebruikt)
+- [Graphpad geeft mij een andere p-waarde voor de Mann-Whitney U toets dan SPSS, welke moet ik aanhouden?](#graphpad-geeft-mij-een-andere-p-waarde-voor-de-mann-whitney-u-toets-dan-spss-welke-moet-ik-aanhouden)
+- [Wat betekent de "missing analysis" regel die in de SPSS syntax verschijnt?](#wat-betekent-de-missing-analysis-regel-die-in-de-spss-syntax-verschijnt)
+- [Welke effectmaat kan ik rapporteren als ik een Mann-Whitney U toets doe?](#welke-effectmaat-kan-ik-rapporteren-als-ik-een-mann-whitney-u-toets-doe)
+- [Waar vind ik de Mann-Whitney U toets in SPSS?](#waar-vind-ik-de-mann-whitney-u-toets-in-spss)
+- [Referenties](#referenties)
+
 De Mann-Whitney U toets (ook wel Mann–Whitney–Wilcoxon, Wilcoxon rank-sum toets, of Wilcoxon–Mann–Whitney toets genoemd) is een niet-parametrische toets voor het vergelijken van een (semi-)continue variabele tussen twee onafhankelijke ([ongepaarde](KEUZE-TOETS#heb-ik-gepaarde-of-ongepaarde-data)) groepen. 
 
 ## Wanneer gebruik ik de Mann-Whitney U toets?
@@ -14,7 +24,7 @@ Voorbeeld van het gebruik van de Mann-Whitney U toets:
 
 <table>
 <tr>
-  <th>colspan="4" align="left"|Table 2. Procedural characteristics</th>
+  <th colspan="4" align="left">Table 2. Procedural characteristics</th>
 </tr>
 <tr>
   <td align="left">Variable*</td>
@@ -60,10 +70,8 @@ Gewoonlijk raad ik aan om de resultaten van [SPSS](Statistische-software#spss) m
 ''Ik doe een Mann Whitney U test in SPSS (via Analyze -> Non parametric tests -> Legacy dialogs -> 2 independent samples). Na het klikken op 'Paste' verschijnt er in de syntax een regel "/MISSING ANALYSIS". Er komt wel gewoon uitput van de analyse. Wat betekent deze code?
 
 Je kunt bij het aansturen van de Mann-Whitney test onder 'options' kiezen voor hoe om te gaan met cases met missende waarden. SPSS biedt twee opties (uit de help file):
-<ul>
-<li>Exclude cases test-by-test. When several tests are specified, each test is evaluated separately for missing values.</li>
-<li>Exclude cases listwise. Cases with missing values for any variable are excluded from all analyses.</li>
-</ul>
+- Exclude cases test-by-test. When several tests are specified, each test is evaluated separately for missing values.
+- Exclude cases listwise. Cases with missing values for any variable are excluded from all analyses.
 De eerste is de standaardinstelling en komt in de syntax te staan als  " /MISSING ANALYSIS". Het betekent dat als je meerdere uitkomstvariabelen hebt die je tussen twee groepen vergelijkt met de mann-whitney, dat er voor iedere uitkomstvariabele apart gekeken wordt naar welke cases met missende waardes niet mee kunnen doen. De tweede optie "/MISSING LISTWISE" zorgt ervoor dat bij alle testen de casussen met een missende waarde in 1 van de uitkomstvariabelen niet mee doen.
 
 ## Welke effectmaat kan ik rapporteren als ik een Mann-Whitney U toets doe?
@@ -78,6 +86,4 @@ Je vindt de test in SPSS onder Analyze->Non-parametric Tests-> (Legacy Dialogs) 
 
 ## Referenties
 
-<ul>
-<li>[Nadim Nachar. The Mann‐Whitney U, A Test for Assessing Whether Two Independent Samples Come from the Same Distribution. Tutorials in Quantitative Methods for Psychology 2008; vol. 4(1), p. 13‐20.](http://www.tqmp.org/Content/vol04-1/p013/p013.pdf)</li>
-</ul>
+- [Nadim Nachar. The Mann‐Whitney U, A Test for Assessing Whether Two Independent Samples Come from the Same Distribution. Tutorials in Quantitative Methods for Psychology 2008; vol. 4(1), p. 13‐20.](http://www.tqmp.org/Content/vol04-1/p013/p013.pdf)

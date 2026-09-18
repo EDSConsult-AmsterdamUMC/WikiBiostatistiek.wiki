@@ -2,6 +2,13 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Wanneer gebruik ik de One-way ANOVA?](#wanneer-gebruik-ik-de-one-way-anova)
+- [Wat doe ik als mijn data niet voldoen aan de assumptie van gelijke varianties in de groepen?](#wat-doe-ik-als-mijn-data-niet-voldoen-aan-de-assumptie-van-gelijke-varianties-in-de-groepen)
+- [Waar vind ik de One-way ANOVA in SPSS?](#waar-vind-ik-de-one-way-anova-in-spss)
+- [Referenties](#referenties)
+
 De One-way ANOVA (voluit One-way ANalysis Of VAriance) is een parametrische toetsings procedure voor het testen van hypothesen over de gemiddelden van (semi-)continue data. De ANOVA toetst of de gemiddelden van 2 of meer onafhankelijke groepen gelijk zijn. 
 
 ## Wanneer gebruik ik de One-way ANOVA?
@@ -15,7 +22,7 @@ Stel je wilt testen of de (10 log) CD4 count gelijk is voor drie armen in een st
 
 <table>
 <tr>
-  <th>colspan="5" align="left"|Table 1. log 10 CD4 counts in the three treatment arms</th>
+  <th colspan="5" align="left">Table 1. log 10 CD4 counts in the three treatment arms</th>
 </tr>
 <tr>
   <td align="left">Variable*</td>
@@ -53,6 +60,4 @@ Je vindt de One-way ANOVA in SPSS onder Analyze->Compare Means.
 
 ## Referenties
 
-<ul>
-<li>[A short guide to running ANOVA:s in SPSS](http://www.teorekol.lu.se/statistics_for_biologists/SPSS_ANOVA_guide.pdf) Door Jörgen Ripa - legt uit hoe one-way anova's, maar ook meer geavanceerde ANOVAs, in SPSS gespecificeerd kunnen. Zeer handig om de ANOVA SPSS syntax beter te begrijpen.</li>
-</ul>
+- [A short guide to running ANOVA:s in SPSS](http://www.teorekol.lu.se/statistics_for_biologists/SPSS_ANOVA_guide.pdf) Door Jörgen Ripa - legt uit hoe one-way anova's, maar ook meer geavanceerde ANOVAs, in SPSS gespecificeerd kunnen. Zeer handig om de ANOVA SPSS syntax beter te begrijpen.

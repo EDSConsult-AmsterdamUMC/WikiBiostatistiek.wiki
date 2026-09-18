@@ -2,6 +2,14 @@
 
 > **Auteur:** ir. N. van Geloven
 
+## Inhoud
+
+- [Wanneer gebruik ik de Friedman-toets?](#wanneer-gebruik-ik-de-friedman-toets)
+- [Hoe analyseer ik mijn patiënten waarbij ik op 12 tijdspunten glucosewaarden heb gemeten?](#hoe-analyseer-ik-mijn-patiënten-waarbij-ik-op-12-tijdspunten-glucosewaarden-heb-gemeten)
+- [Waar vind ik de Friedman-toets in SPSS?](#waar-vind-ik-de-friedman-toets-in-spss)
+- [De Friedman-toets werkt niet bij ontbrekende data. Wat nu?](#de-friedman-toets-werkt-niet-bij-ontbrekende-data-wat-nu)
+- [Referenties](#referenties)
+
 De Friedman toets is een niet-parametrische toets voor het vergelijken van een (semi-)continue variabele tussen meer dan twee [gepaarde](KEUZE-TOETS#heb-ik-gepaarde-of-ongepaarde-data) groepen. 
 
 ## Wanneer gebruik ik de Friedman-toets?
@@ -14,7 +22,7 @@ Voorbeeld van het gebruik van de Friedman-toets:
 
 <table>
 <tr>
-  <th>colspan="6" align="left"|Table 2. Procedural characteristics</th>
+  <th colspan="6" align="left">Table 2. Procedural characteristics</th>
 </tr>
 <tr>
   <td align="left">Variable*</td>
@@ -89,13 +97,9 @@ Het is meestal niet aan te raden om de Friedman-toets te gebruiken als een deel 
 ## Referenties
 
 <biblio>
-<ol>
-<li>Chatfield2009 Chatfield M, Mander A. [The Skillings–Mack test (Friedman test when there are missing data)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/). *Stata J*. 2009 April 1; 9(2): 299–305.</li>
-</ol>
+1. Chatfield2009 Chatfield M, Mander A. [The Skillings–Mack test (Friedman test when there are missing data)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761045/). *Stata J*. 2009 April 1; 9(2): 299–305.
 </biblio>
 
-<div style="background-color:#e8f1ff; margin:0.5em; padding:1em; border:1px solid #C8D0DC;">
 Terug naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
 
-Terug naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse. 
-<div>
+Terug naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse.

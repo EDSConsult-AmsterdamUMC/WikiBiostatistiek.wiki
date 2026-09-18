@@ -2,6 +2,15 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Wanneer gebruik ik een betrouwbaarheidsinterval?](#wanneer-gebruik-ik-een-betrouwbaarheidsinterval)
+- [Welke betrouwbaarheidsintervallen horen er bij de toetsen die ik gedaan heb?](#welke-betrouwbaarheidsintervallen-horen-er-bij-de-toetsen-die-ik-gedaan-heb)
+- [Hoe bereken ik het betrouwbaarheidsinterval rondom een relatief risico behorend bij een gepaarde (McNemar) vergelijking?](#hoe-bereken-ik-het-betrouwbaarheidsinterval-rondom-een-relatief-risico-behorend-bij-een-gepaarde-mcnemar-vergelijking)
+- [Hoe bereken ik een betrouwbaarheidsinterval behorend bij een verschil tussen twee medianen?](#hoe-bereken-ik-een-betrouwbaarheidsinterval-behorend-bij-een-verschil-tussen-twee-medianen)
+- [Mogelijk ook interessant op deze wiki](#mogelijk-ook-interessant-op-deze-wiki)
+- [Referenties](#referenties)
+
 Het betrouwbaarheidsinterval (Engels confidence interval (CI)) wordt gebruikt om aan te geven hoe zeker je bent van een geschatte waarde. Het is een interval waar binnen je verwacht dat de werkelijke waarde ligt. Formeel zegt het interval iets over welke waardes verwacht worden als een experiment meerdere keren herhaald zou worden. Vaak wordt het 95% betrouwbaarheidsinterval gebruikt. Hiermee zeg je eigenlijk: stel ik zou mijn onderzoek 100 maal herhalen, dan verwacht ik dat de werkelijke waarde (parameter) minstens 95 keer binnen het (voor ieder onderzoek apart opgestelde) 95% betrouwbaarheidsinterval ligt. 
 
 ## Wanneer gebruik ik een betrouwbaarheidsinterval?
@@ -77,9 +86,7 @@ Let wel op welk verschil je precies schat. Déze Hodges-Lehmann procedure schat 
 
 ## Referenties
 
-<ul>
-<li>Douglas G. Altman, David Machin, Trevor N. Bryant, Martin J. Gardner, Statistics with confidence, BMJ books. </li>
-<li>[Douglas G. Altman, J Martin Bland, Statistical Notes, Standard deviations and standard errors, BMJ 2005;331:903](http://www.bmj.com/cgi/reprint/331/7521/903)</li>
-<li>[OpenEpi](http://www.openepi.com) Dean AG, Sullivan KM, Soe MM. OpenEpi: Open Source Epidemiologic Statistics for Public Health, Version 2.3.1. www.OpenEpi.com, updated 2011/23/06, accessed 2011/11/28.</li>
-<li>[Bonett DG, Price RM. Confidence intervals for a ratio of binomial proportions based on paired data. Stat Med. 2006 Sep 15;25(17):3039-47.](http://www.ncbi.nlm.nih.gov/pubmed/16345058)</li>
-</ul>
+- Douglas G. Altman, David Machin, Trevor N. Bryant, Martin J. Gardner, Statistics with confidence, BMJ books. 
+- [Douglas G. Altman, J Martin Bland, Statistical Notes, Standard deviations and standard errors, BMJ 2005;331:903](http://www.bmj.com/cgi/reprint/331/7521/903)
+- [OpenEpi](http://www.openepi.com) Dean AG, Sullivan KM, Soe MM. OpenEpi: Open Source Epidemiologic Statistics for Public Health, Version 2.3.1. www.OpenEpi.com, updated 2011/23/06, accessed 2011/11/28.
+- [Bonett DG, Price RM. Confidence intervals for a ratio of binomial proportions based on paired data. Stat Med. 2006 Sep 15;25(17):3039-47.](http://www.ncbi.nlm.nih.gov/pubmed/16345058)

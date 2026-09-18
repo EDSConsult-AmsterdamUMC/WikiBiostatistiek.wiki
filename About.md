@@ -1,5 +1,13 @@
 # About
 
+
+## Inhoud
+
+- [Wie zit er achter de wiki biostatistiek?](#wie-zit-er-achter-de-wiki-biostatistiek)
+- [Waar is de wiki biostatistiek voor bedoeld?](#waar-is-de-wiki-biostatistiek-voor-bedoeld)
+- [Hoe komen de teksten op de wiki tot stand?](#hoe-komen-de-teksten-op-de-wiki-tot-stand)
+- [Ik zie een fout of een omissie, wat nu?](#ik-zie-een-fout-of-een-omissie-wat-nu)
+
 ## Wie zit er achter de wiki biostatistiek?
 
 De wiki biostatistiek is een initiatief van de voormalige Helpdesk Statistiek van de Clinical Research Unit in het [AMC](http://www.amc.nl/). Momenteel wordt de wiki gehost en gemodereerd door de afdeling EDS van Amsterdam UMC. Wij hebben als doel de kwaliteit van de methode, analyse en rapportage van huidig en toekomstig (medisch) wetenschappelijk onderzoek in Amsterdam UMC te bevorderen. We doen dit met name door persoonlijke advisering (zie [onze intranetpagina](https://intranet.amc.nl/organisatie/clusters/afdelingsoverzicht/eds-consult.htm)). Daarnaast ontwikkelen we verschillende ‘tools’ voor veelvoorkomende onderwerpen zodat onderzoekers, waar mogelijk, zelf aan de slag kunnen. Meer informatie over EDS is te vinden op [deze website](https://www.vumc.nl/research/overzicht/epidemiologie-en-data-science-eds.htm).
@@ -16,10 +24,8 @@ De wiki biostatistiek werkt net als wikipedia met een open schrijfstructuur. Ied
 
 Heeft u vragen of suggesties, of wilt u [meeschrijven](Meeschrijven) aan de wiki, mail dan naar statistiek@amsterdamumc.nl.
 
-<div style="background-color:#e8f1ff; margin:0.5em; padding:1em; border:1px solid #C8D0DC;">
 Ga naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
 
 Ga naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse. 
 
 Of ga terug naar [START](Home).
-<div>

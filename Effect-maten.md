@@ -1,5 +1,14 @@
 # Effect maten
 
+
+## Inhoud
+
+- [Gestandaardiseerde effectmaten](#gestandaardiseerde-effectmaten)
+  - [Waarom komen onze effect sizes niet overeen met onze p-waardes?](#waarom-komen-onze-effect-sizes-niet-overeen-met-onze-p-waardes)
+  - [Hoe interpreteer ik mijn kleine maar statistisch significante effect size?](#hoe-interpreteer-ik-mijn-kleine-maar-statistisch-significante-effect-size)
+  - [Referenties](#referenties)
+  - [Aanvullende bronnen](#aanvullende-bronnen)
+
 Een effectgrootte (Eng: [effect size](https://en.wikipedia.org/wiki/Effect_size)) is een waarde die de grootte of sterkte van een effect of verband uitdrukt. Dat effect kan een correlatie zijn, maar ook een (geschat) verschil tussen twee groepen of meetmomenten. Een effect size heeft dus geen vaste eenheid en soms maakt dat interpretatie of vergelijking lastig. Er bestaan verschillende manieren om effect sizes te standaardiseren. Cohen's d is een voorbeeld van een gestandaardiseerde effectmaat. 
 
 # Gestandaardiseerde effectmaten
@@ -26,6 +35,4 @@ Zeker in een grote dataset (zoals die van jou) is het goed mogelijk dat een klei
 
 ## Aanvullende bronnen
 
-<ul>
-<li>Wellicht heb je ook wat aan onze pagina's over [steekproefgrootteanalyse](Poweranalyse) of [meta-analyse](Meta-analyse#hoe-kan-ik-een-meta-analyse-op-kwaliteit-van-leven-uitvoeren). </li>
-</ul>
+- Wellicht heb je ook wat aan onze pagina's over [steekproefgrootteanalyse](Poweranalyse) of [meta-analyse](Meta-analyse#hoe-kan-ik-een-meta-analyse-op-kwaliteit-van-leven-uitvoeren).

@@ -1,5 +1,14 @@
 # Meeschrijven
 
+
+## Inhoud
+
+- [Uitproberen?](#uitproberen)
+- [Lay-out codes](#lay-out-codes)
+  - [Level 2](#level-2)
+    - [Level 3](#level-3)
+      - [Level 4](#level-4)
+
 __NOTOC__ 
 Deze [wiki biostatistiek](About) is gebaseerd op [Mediawiki](http://www.mediawiki.org), dezelfde software die gebruikt wordt door de [Wikipedia](http://www.wikipedia.org) encyclopedia. 
 
@@ -20,68 +29,66 @@ Hieronder een "cheatsheet" met daarin veel voorkomende layout trucs. Overgenomen
   <td colspan="3" align="center" style="background:#cee0f2; text-align:center;"><h2 style="margin:.5em; margin-top:.1em; margin-bottom:.1em; border-bottom:0; font-weight:bold;">Cheatsheet</h2></td>
 </tr>
 <tr>
-  <td>width="25%" style="background:#cee0f2; padding:0.3em; text-align:center;"|**Description**</td>
-  <td>style="background:#cee0f2; padding:0.3em; text-align:center;"|**You type**</td>
-  <td>width="25%" style="background:#cee0f2; padding:0.3em; text-align:center;"|**You get**</td>
+  <td width="25%" style="background:#cee0f2; padding:0.3em; text-align:center;"><strong>Description</strong></td>
+  <td style="background:#cee0f2; padding:0.3em; text-align:center;"><strong>You type</strong></td>
+  <td width="25%" style="background:#cee0f2; padding:0.3em; text-align:center;"><strong>You get</strong></td>
 </tr>
 <tr>
-  <td>colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;" | Applies anywhere</td>
+  <td colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;">Applies anywhere</td>
 </tr>
 <tr>
-  <td>[Italicise text](https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting)</td>
+  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Italicise text</a></td>
   <td><!--2ND COLUMN-->
-<tt>`*italic*`</tt></td>
+<tt><code><em>italic</em></code></tt></td>
   <td><!--3RD COLUMN-->
-<ul>
-<li>italic*</td></li>
-</ul>
+<em>italic</em></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>[Bold text](https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting)</td>
-  <td><tt>`**bold**`</tt></td>
-  <td>**bold**</td>
+  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold text</a></td>
+  <td><tt><code><strong>bold</strong></code></tt></td>
+  <td><strong>bold</strong></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>[Bold and italic](https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting)</td>
-  <td><tt>`***bold & italic***`</tt></td>
-  <td>***bold & italic***</td>
+  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Character_formatting">Bold and italic</a></td>
+  <td><tt><code><strong><em>bold & italic</em></strong></code></tt></td>
+  <td><strong><em>bold & italic</em></strong></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>|[Internal link](https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs)<br />
+  <td>|<a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Internal link</a><br />
 (within Wikipedia)</td>
-  <td><tt>`[Name of page](Name-of-page)`</tt><br />
-<tt>`[display text](Name-of-page)`</tt><br /></td>
-  <td>[Name of page](Name-of-page)<br />
-[display text](Name-of-page)<br /></td>
+  <td><tt><code><a href="Name-of-page">Name of page</a></code></tt><br />
+<tt><code><a href="Name-of-page">display text</a></code></tt><br /></td>
+  <td><a href="Name-of-page">Name of page</a><br />
+<a href="Name-of-page">display text</a><br /></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>[Redirect to another page](https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs)</td>
-  <td><tt>`#REDIRECT [Target page](Target-page)`</tt></td>
-  <td>[Target page](Target-page)</td>
+  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">Redirect to another page</a></td>
+  <td><tt><code>#REDIRECT <a href="Target-page">Target page</a></code></tt></td>
+  <td><a href="Target-page">Target page</a></td>
 </tr>
 <tr>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>[External link](https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs)<br />
+  <td><a href="https://en.wikipedia.org/wiki/How_to_edit_a_page#Links_and_URLs">External link</a><br />
 (to other websites)</td>
-  <td><tt>`<http://www.example.org>`</tt><br />
-<tt>`[display text](http://www.example.org)`</tt><br />
-<tt>`http://www.example.org`</tt></td>
-  <td><http://www.example.org><br />
-[display text](http://www.example.org)<br />
+  <td><tt><code><a href="http://www.example.org">http://www.example.org</a></code></tt><br />
+<tt><code><a href="http://www.example.org">display text</a></code></tt><br />
+<tt><code>http://www.example.org</code></tt></td>
+  <td><a href="http://www.example.org">http://www.example.org</a><br />
+<a href="http://www.example.org">display text</a><br />
 http://www.example.org</td>
 </tr>
 <tr>
@@ -90,23 +97,23 @@ http://www.example.org</td>
 <tr>
   <td>Sign your posts <br />
 on talk pages</td>
-  <td><tt>`~~~~`</tt></td>
+  <td><tt><code>~~~~</code></tt></td>
   <td>Your username *(tijdstip)*, <br />
 <ul>
 <li>(dag)* *(maand)* *(jaar)* (UTC)</li>
 </ul></td>
 </tr>
 <tr>
-  <td>colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;" | Applies only at the beginning of the line</td>
+  <td colspan="3" style="background:#E6F2FF; padding: 0.2em; font-family: sans-serif; font-size: 0.9em; text-align:center;">Applies only at the beginning of the line</td>
 </tr>
 <tr>
   <td>Headings<br />
-<span style="font-size:0.9em;">*A Table of Contents will automatically be generated when four headings are added to an article.*</span></td>
-  <td><tt>`== Level 1 ==`</tt><br />
-<tt>`=== Level 2 ===`</tt><br />
-<tt>`==== Level 3 ====`</tt><br />
-<tt>`===== Level 4 =====`</tt><br />
-<tt>`====== Level 5 ======`</tt></td>
+<span style="font-size:0.9em;"><em>A Table of Contents will automatically be generated when four headings are added to an article.</em></span></td>
+  <td><tt><code>== Level 1 ==</code></tt><br />
+<tt><code>=== Level 2 ===</code></tt><br />
+<tt><code>==== Level 3 ====</code></tt><br />
+<tt><code>===== Level 4 =====</code></tt><br />
+<tt><code>====== Level 5 ======</code></tt></td>
   <td>== Level 1 ==
 
 ### Level 2
@@ -139,7 +146,7 @@ on talk pages</td>
   <td colspan="3" style="border-top:1px solid #cee0f2;"></td>
 </tr>
 <tr>
-  <td>[Numbered list](https://en.wikipedia.org/wiki/Help:List)</td>
+  <td><a href="https://en.wikipedia.org/wiki/Help:List">Numbered list</a></td>
   <td><tt># One</tt><br />
 <tt># Two</tt><br />
 <tt>## Two point one</tt><br />
@@ -163,10 +170,8 @@ on talk pages</td>
 </tr>
 </table>
 
-<div style="background-color:#e8f1ff; margin:0.5em; padding:1em; border:1px solid #C8D0DC;">
 Ga naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
 
 Ga naar [KEUZE TOETS](KEUZE-TOETS) voor hulp bij het uitzoeken van een geschikte toets of analyse. 
 
 Of ga terug naar [START](Home).
-<div>

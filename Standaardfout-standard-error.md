@@ -32,7 +32,5 @@ waarbij s de sample standaarddeviatie en n het aantal waarnemingen. Zie ook deze
 
 ## Referenties
 
-<ul>
-<li>[Douglas G. Altman, J Martin Bland, Statistical Notes, Standard deviations and standard errors, BMJ 2005;331:903](http://www.bmj.com/cgi/reprint/331/7521/903)</li>
-<li>[Standard error versus standard deviation on TheStatsGeek.com](http://thestatsgeek.com/2013/06/30/standard-deviation-versus-standard-error/) Een zeer heldere Engelstalige uitleg over deze twee grootheden.</li>
-</ul>
+- [Douglas G. Altman, J Martin Bland, Statistical Notes, Standard deviations and standard errors, BMJ 2005;331:903](http://www.bmj.com/cgi/reprint/331/7521/903)
+- [Standard error versus standard deviation on TheStatsGeek.com](http://thestatsgeek.com/2013/06/30/standard-deviation-versus-standard-error/) Een zeer heldere Engelstalige uitleg over deze twee grootheden.

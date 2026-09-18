@@ -1,16 +1,40 @@
 # KEUZE TOETS
 
+
+## Inhoud
+
+- [Schema welke toets bij welke vergelijking](#schema-welke-toets-bij-welke-vergelijking)
+- [Schema welke analyse bij welke associatie](#schema-welke-analyse-bij-welke-associatie)
+- [Van welk type is mijn data?](#van-welk-type-is-mijn-data)
+  - [Continue variabelen](#continue-variabelen)
+  - [Discrete variabelen](#discrete-variabelen)
+    - [Binaire variabelen](#binaire-variabelen)
+    - [Nominale variabelen](#nominale-variabelen)
+    - [Ordinale variabelen](#ordinale-variabelen)
+- [Heb ik gepaarde of ongepaarde data?](#heb-ik-gepaarde-of-ongepaarde-data)
+  - [Ik heb deels gepaarde en deels ongepaarde proporties, hoe kan ik deze vergelijken?](#ik-heb-deels-gepaarde-en-deels-ongepaarde-proporties-hoe-kan-ik-deze-vergelijken)
+- [Hoe beoordeel ik de normaliteit van mijn data?](#hoe-beoordeel-ik-de-normaliteit-van-mijn-data)
+    - [Wanneer concludeert de Shapiro Wilk test dat data niet normaal verdeeld is?](#wanneer-concludeert-de-shapiro-wilk-test-dat-data-niet-normaal-verdeeld-is)
+    - [De Kolmogorov-Smirnoff toets uit de Explore functie geeft niet hetzelfde antwoord als die uit de 'Nonparametric Tests' menu.](#de-kolmogorov-smirnoff-toets-uit-de-explore-functie-geeft-niet-hetzelfde-antwoord-als-die-uit-de-nonparametric-tests-menu)
+    - [Hoe beoordeel ik normaliteit bij een klein aantal observaties?](#hoe-beoordeel-ik-normaliteit-bij-een-klein-aantal-observaties)
+- [Hoe kan ik in SPSS mijn data transformeren?](#hoe-kan-ik-in-spss-mijn-data-transformeren)
+  - [Ik heb een probleem met log transformatie vanwege nullen in de data](#ik-heb-een-probleem-met-log-transformatie-vanwege-nullen-in-de-data)
+  - [Wat is beter: een Mann Whitney U op niet normaal verdeelde data of een ongepaarde t-test op de log schaal van deze data welke wel normaal verdeeld zijn?](#wat-is-beter-een-mann-whitney-u-op-niet-normaal-verdeelde-data-of-een-ongepaarde-t-test-op-de-log-schaal-van-deze-data-welke-wel-normaal-verdeeld-zijn)
+  - [Geen normaliteit na log-transformatie, wat nu?](#geen-normaliteit-na-log-transformatie-wat-nu)
+  - [Hoe maak ik in SPSS een rangvolgorde van mijn scheef verdeelde data?](#hoe-maak-ik-in-spss-een-rangvolgorde-van-mijn-scheef-verdeelde-data)
+- [Referenties](#referenties)
+
 # Schema welke toets bij welke vergelijking
 
 <table>
 <tr>
-  <th>colspan="3" rowspan="3"|</th>
-  <th>style="background:#d0e5f5;" colspan="5" |type vergelijking</th>
+  <th colspan="3" rowspan="3"></th>
+  <th style="background:#d0e5f5;" colspan="5">type vergelijking</th>
 </tr>
 <tr>
-  <th>style="background:#efefef;"| 1 groep</th>
-  <th>style="background:#efefef;" colspan="2"|2 groepen</th>
-  <th>style="background:#efefef;" colspan="2"|>2 groepen</th>
+  <th style="background:#efefef;">1 groep</th>
+  <th style="background:#efefef;" colspan="2">2 groepen</th>
+  <th style="background:#efefef;" colspan="2">>2 groepen</th>
 </tr>
 <tr>
   <th>vs. referentie</th>
@@ -24,42 +48,42 @@
   <th style="background:#efefef;" rowspan="2" width="50">numeriek (continu)</th>
   <th style= width="50" height="100">normaal
 verdeeld
-|style="" width="100" | [1 sample t-toets](T-toets#one-sample-t-toets)
-|style="" width="100" | [gepaarde t-toets](T-toets#gepaarde-t-toets)
+|style="" width="100" | <a href="T-toets#one-sample-t-toets">1 sample t-toets</a>
+|style="" width="100" | <a href="T-toets#gepaarde-t-toets">gepaarde t-toets</a>
 |style="" width="100" |
-[ongepaarde t-toets](T-toets#ongepaarde-t-toets)
+<a href="T-toets#ongepaarde-t-toets">ongepaarde t-toets</a>
 
-|style="" width="100" |[linear mixed models](Herhaalde-metingen#linear-mixed-models)
-|style="" width="100" |[One-way ANOVA](One-way-ANOVA)</th>
+|style="" width="100" |<a href="Herhaalde-metingen#linear-mixed-models">linear mixed models</a>
+|style="" width="100" |<a href="One-way-ANOVA">One-way ANOVA</a></th>
 </tr>
 <tr>
   <th style= height="100">niet normaal
 verdeeld
-|style="" |[tekentoets](Tekentoets)
-|style="" |[Wilcoxon signed rank toets](Wilcoxon-signed-rank-toets)
-|style="" |[Mann-Whitney U toets](Mann-Whitney-U-toets)
-|style="" |[Friedman toets](Friedman-toets)
-|style="" |[Kruskal Wallis](Kruskal-Wallis)</th>
+|style="" |<a href="Tekentoets">tekentoets</a>
+|style="" |<a href="Wilcoxon-signed-rank-toets">Wilcoxon signed rank toets</a>
+|style="" |<a href="Mann-Whitney-U-toets">Mann-Whitney U toets</a>
+|style="" |<a href="Friedman-toets">Friedman toets</a>
+|style="" |<a href="Kruskal-Wallis">Kruskal Wallis</a></th>
 </tr>
 <tr>
-  <th>style="background:#efefef;" rowspan="2"| categorisch (discreet)</th>
-  <th>style= height="100" | binair
-| style="" |[tests voor enkele proportie](Proporties)
-| style="" |[McNemar toets](McNemar-toets)
-| style="" |[Chi-kwadraat toets](Chi-kwadraat-toets)/
-[Fisher's exact toets](Fisher's-exact-toets)
-| style="" |[Cochran's Q toets](Cochran's-Q-toets)
-| style=""| [Chi-kwadraat toets](Chi-kwadraat-toets)/[Fisher-Freeman-Halton exact toets](Fisher's-exact-toets#ik-heb-meer-dan-twee-categorieën-kan-ik-dan-ook-fishers-exact-toets-gebruiken)</th>
+  <th style="background:#efefef;" rowspan="2">categorisch (discreet)</th>
+  <th style= height="100">binair
+| style="" |<a href="Proporties">tests voor enkele proportie</a>
+| style="" |<a href="McNemar-toets">McNemar toets</a>
+| style="" |<a href="Chi-kwadraat-toets">Chi-kwadraat toets</a>/
+<a href="Fisher's-exact-toets">Fisher's exact toets</a>
+| style="" |<a href="Cochran's-Q-toets">Cochran's Q toets</a>
+| style=""| <a href="Chi-kwadraat-toets">Chi-kwadraat toets</a>/<a href="Fisher's-exact-toets#ik-heb-meer-dan-twee-categorieën-kan-ik-dan-ook-fishers-exact-toets-gebruiken">Fisher-Freeman-Halton exact toets</a></th>
 </tr>
 <tr>
-  <th>style= height="100" |nominaal / 
+  <th style= height="100">nominaal / 
 ordinaal
 | style="" |x
-| style="" |[McNemar toets](McNemar-toets) /
-[Wilcoxon signed rank toets](Wilcoxon-signed-rank-toets)
-| style="" |[Chi-kwadraat toets](Chi-kwadraat-toets) (trend)
-| style="" |[GLMM / GEE](Herhaalde-metingen)
-| style="" |[Chi-kwadraat toets](Chi-kwadraat-toets) (trend)</th>
+| style="" |<a href="McNemar-toets">McNemar toets</a> /
+<a href="Wilcoxon-signed-rank-toets">Wilcoxon signed rank toets</a>
+| style="" |<a href="Chi-kwadraat-toets">Chi-kwadraat toets</a> (trend)
+| style="" |<a href="Herhaalde-metingen">GLMM / GEE</a>
+| style="" |<a href="Chi-kwadraat-toets">Chi-kwadraat toets</a> (trend)</th>
 </tr>
 </table>
 
@@ -67,12 +91,12 @@ ordinaal
 
 <table>
 <tr>
-  <th>colspan="3" rowspan ="3"|</th>
-  <th>style="background:#faecc8;" colspan="4" |type associatie</th>
+  <th colspan="3" rowspan ="3"></th>
+  <th style="background:#faecc8;" colspan="4">type associatie</th>
 </tr>
 <tr>
-  <th>style="background:#efefef;" colspan="2" | crosssectioneel</th>
-  <th>style="background:#efefef;" colspan="2" |longitudinaal</th>
+  <th style="background:#efefef;" colspan="2">crosssectioneel</th>
+  <th style="background:#efefef;" colspan="2">longitudinaal</th>
 </tr>
 <tr>
   <th width="100">een onafhankelijke variabele</th>
@@ -85,15 +109,15 @@ ordinaal
   <th style="background:#efefef;" rowspan="2" width="50">numeriek (continu)</th>
   <th height="100" width="50">normaal
 verdeeld
-|[Pearson's rho](Correlatie#pearsons-rho)/[enkelvoudige lineaire regressie](Lineaire-regressie)
+|<a href="Correlatie#pearsons-rho">Pearson's rho</a>/<a href="Lineaire-regressie">enkelvoudige lineaire regressie</a>
  
-|[meervoudige lineaire regressie](Lineaire-regressie)
-|colspan="2" rowspan="2"| [herhaalde metingen](Herhaalde-metingen)</th>
+|<a href="Lineaire-regressie">meervoudige lineaire regressie</a>
+|colspan="2" rowspan="2"| <a href="Herhaalde-metingen">herhaalde metingen</a></th>
 </tr>
 <tr>
   <th height="100">niet normaal
 verdeeld
-|[Spearman's rho](Correlatie#spearmans-rho)
+|<a href="Correlatie#spearmans-rho">Spearman's rho</a>
 |x</th>
 </tr>
 <tr>
@@ -101,22 +125,22 @@ verdeeld
   <th>| 
 |
 |
-|[Kaplan Meier analyse](Survival-analyse)
-|[Cox regressie](Survival-analyse#cox-regressie)</th>
+|<a href="Survival-analyse">Kaplan Meier analyse</a>
+|<a href="Survival-analyse#cox-regressie">Cox regressie</a></th>
 </tr>
 <tr>
   <th style="background:#efefef;" rowspan="2">categorisch (discreet)</th>
   <th height="100">binair 
-|[OR](Associatiematen-2x2-tabel#odds-ratio)/ [RR](Associatiematen-2x2-tabel#relatief-risico)/ [RRR](Associatiematen-2x2-tabel#relatieve-risicoreductie) / [ARR](Associatiematen-2x2-tabel#absolute-risicoreductie) / [NNT](Associatiematen-2x2-tabel#number-needed-to-treat)
-|[logistische regressie](Logistische-regressie)
-|colspan="2" rowspan="2" |[GLMM / GEE](Herhaalde-metingen)</th>
+|<a href="Associatiematen-2x2-tabel#odds-ratio">OR</a>/ <a href="Associatiematen-2x2-tabel#relatief-risico">RR</a>/ <a href="Associatiematen-2x2-tabel#relatieve-risicoreductie">RRR</a> / <a href="Associatiematen-2x2-tabel#absolute-risicoreductie">ARR</a> / <a href="Associatiematen-2x2-tabel#number-needed-to-treat">NNT</a>
+|<a href="Logistische-regressie">logistische regressie</a>
+|colspan="2" rowspan="2" |<a href="Herhaalde-metingen">GLMM / GEE</a></th>
 </tr>
 <tr>
   <th height="100">nominaal
 /ordinaal
 |x
-|[multinomiale](Multinomiale-logistische-regressie)
-/ [ordinale logistische regressie](Ordinale-logistische-regressie)</th>
+|<a href="Multinomiale-logistische-regressie">multinomiale</a>
+/ <a href="Ordinale-logistische-regressie">ordinale logistische regressie</a></th>
 </tr>
 </table>
 
@@ -150,13 +174,9 @@ Op ordinaal niveau gemeten variabelen zijn kwalitatieve variabelen, waarvan de c
 
 Data zijn gepaard als er twee (of meer) maal bij dezelfde personen een meting gedaan is. Als er sprake is van aparte, onafhankelijke groepen, dan zijn data ongepaard. 
 
-<ul>
-<li>Voorbeeld 1 *Wij hebben bij varkens een ziekte opgewekt. Daarna hebben bij de ene groep VROEG een interventie gedaan, en bij een andere groep LAAT een interventie gedaan. Welke statistische test moet ik gebruiken als ik: 1. Binnen een groep het verschil van VOOR en NA de interventie wil testen? 2. Het verschil tussen de 2 groepen (na de interventie) wil testen?* -> In het eerste geval zal er een gepaarde toets gedaan moeten worden, in het tweede geval een ongepaarde toets.</li>
-</ul>
+- Voorbeeld 1 *Wij hebben bij varkens een ziekte opgewekt. Daarna hebben bij de ene groep VROEG een interventie gedaan, en bij een andere groep LAAT een interventie gedaan. Welke statistische test moet ik gebruiken als ik: 1. Binnen een groep het verschil van VOOR en NA de interventie wil testen? 2. Het verschil tussen de 2 groepen (na de interventie) wil testen?* -> In het eerste geval zal er een gepaarde toets gedaan moeten worden, in het tweede geval een ongepaarde toets.
 
-<ul>
-<li>Voorbeeld 2 *Er is een nieuw apparaat op de markt dat bloeddruk kan meten. Wij willen dit apparaat vergelijken met de huidige gouden standaard van bloeddrukbepalingen met behulp van een bloeddrukband. We hebben bij 30 patiënten de bloeddruk bepaald, gelijkertijd met het nieuwe apparaat als met de gangbare bloeddrukband. Ik wil de gemiddelden van deze twee metingen, van dezelfde 30 patiënten met elkaar vergelijken. Kan dit met een ongepaarde toets? Zijn dit wel onafhankelijke metingen?* -> Indien de metingen van het apparaat en de gouden standaard band betrekking hebben op dezelfde patienten (en op hetzelfde moment), dan zijn het geen onafhankelijke metingen. Je hebt dan gepaarde metingen en als je het verschil in gemiddelde waarden wilt vergelijken zul je een gepaarde toets moeten doen.</li>
-</ul>
+- Voorbeeld 2 *Er is een nieuw apparaat op de markt dat bloeddruk kan meten. Wij willen dit apparaat vergelijken met de huidige gouden standaard van bloeddrukbepalingen met behulp van een bloeddrukband. We hebben bij 30 patiënten de bloeddruk bepaald, gelijkertijd met het nieuwe apparaat als met de gangbare bloeddrukband. Ik wil de gemiddelden van deze twee metingen, van dezelfde 30 patiënten met elkaar vergelijken. Kan dit met een ongepaarde toets? Zijn dit wel onafhankelijke metingen?* -> Indien de metingen van het apparaat en de gouden standaard band betrekking hebben op dezelfde patienten (en op hetzelfde moment), dan zijn het geen onafhankelijke metingen. Je hebt dan gepaarde metingen en als je het verschil in gemiddelde waarden wilt vergelijken zul je een gepaarde toets moeten doen.
 
 ## Ik heb deels gepaarde en deels ongepaarde proporties, hoe kan ik deze vergelijken?
 
@@ -164,10 +184,8 @@ Data zijn gepaard als er twee (of meer) maal bij dezelfde personen een meting ge
 
 De patiënten die in beide bronnen voorkomen kun je vergelijken mbv een gepaarde [McNemar toets](McNemar-toets). De patiënten die slechts in een van de twee bronnen voorkomen kun je vergelijken met een ongepaarde [Chi-kwadraat toets](Chi-kwadraat-toets). Er zijn ook methoden om beide patiëntgroepen tegelijk te vergelijken. Zie daarvoor de volgende referenties:
 
-<ul>
-<li>[Thomson PC. A hybrid paired and unpaired analysis for the comparison of proportions. Stat Med. 1995 Jul 15;14(13):1463-70](http://www.ncbi.nlm.nih.gov/pubmed/7481184)</li>
-<li>[Comparing proportions in overlapping samples. An unpublished paper by J Martin Bland and Barbara K Butland](http://www-users.york.ac.uk/~mb55/overlap.pdf)</li>
-</ul>
+- [Thomson PC. A hybrid paired and unpaired analysis for the comparison of proportions. Stat Med. 1995 Jul 15;14(13):1463-70](http://www.ncbi.nlm.nih.gov/pubmed/7481184)
+- [Comparing proportions in overlapping samples. An unpublished paper by J Martin Bland and Barbara K Butland](http://www-users.york.ac.uk/~mb55/overlap.pdf)
 
 # Hoe beoordeel ik de normaliteit van mijn data?
 
@@ -237,18 +255,11 @@ Om een nieuwe variabele te maken die de rangnummers van de waarden van een schee
 # Referenties
 
 <biblio>
-<ol>
-<li>cessie2020 le Cessie S, Goeman JJ, Dekkers OM. Who is afraid of non-normal data? Choosing between parametric and non-parametric tests. European Journal of</li>
-</ol>
+1. cessie2020 le Cessie S, Goeman JJ, Dekkers OM. Who is afraid of non-normal data? Choosing between parametric and non-parametric tests. European Journal of
 Endocrinology (2020) 182, E1–E3. <https://eje.bioscientifica.com/view/journals/eje/182/2/EJE-19-0922.xml> 
-<ol>
-<li>statnotes Statistics Notes: The use of transformation when comparing two means. MJ Bland, DG Altman. BMJ 1996;312:1153. <http://www.bmj.com/content/312/7039/1153></li>
-</ol>
+1. statnotes Statistics Notes: The use of transformation when comparing two means. MJ Bland, DG Altman. BMJ 1996;312:1153. <http://www.bmj.com/content/312/7039/1153>
 </biblio>
 
-<div style="background-color:#e8f1ff; margin:0.5em; padding:1em; border:1px solid #C8D0DC;">
 Klaar met lezen? Je kunt naar het [OVERZICHT](Overzicht) van alle statistische onderwerpen op deze wiki gaan. Of ga terug naar de [startpagina](Home). Wil je meer leren over biostatistiek? Volg dan de [AMC e-learning Practical Biostatistics](https://elearningbiostatistics.com). Vind je op deze pagina's iets dat niet klopt, werkt een link niet of wil je bijdragen aan de wiki? Neem dan [contact](Meeschrijven) met ons op.
 
 De [wiki biostatistiek](About) is een initiatief van de voormalige helpdesk statistiek van Amsterdam UMC, locatie AMC. Medewerkers van Amsterdam UMC kunnen via [intranet](https://intranet.amc.nl/web/organisatie/clusters/afdelingsoverzicht/eds-consult.htm) statistische ondersteuning aanvragen.
-
-</div>

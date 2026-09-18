@@ -1,5 +1,18 @@
 # Gemiddelde en mediaan
 
+
+## Inhoud
+
+- [Moet ik de gemiddelden of de medianen van mijn data weergeven?](#moet-ik-de-gemiddelden-of-de-medianen-van-mijn-data-weergeven)
+- [Gemiddelde of mediaan als ene groep wel normaal verdeeld is en andere niet?](#gemiddelde-of-mediaan-als-ene-groep-wel-normaal-verdeeld-is-en-andere-niet)
+- [Hoe bereken ik de standard error van de mediaan?](#hoe-bereken-ik-de-standard-error-van-de-mediaan)
+- [Hoe bereken ik een 95% betrouwbaarheidsinterval rondom een geometrisch gemiddelde?](#hoe-bereken-ik-een-95-betrouwbaarheidsinterval-rondom-een-geometrisch-gemiddelde)
+- [Hoe beschrijf ik het beste een kleine dataset?](#hoe-beschrijf-ik-het-beste-een-kleine-dataset)
+- [Hoe beschrijf ik het beste mijn observaties op een 5-punts likertschaal?](#hoe-beschrijf-ik-het-beste-mijn-observaties-op-een-5-punts-likertschaal)
+- [Wat doe ik als de gemiddelde minus de standaarddeviatie ver buiten de range van mogelijke waarden ligt?](#wat-doe-ik-als-de-gemiddelde-minus-de-standaarddeviatie-ver-buiten-de-range-van-mogelijke-waarden-ligt)
+- [Referenties](#referenties)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+
 ## Moet ik de gemiddelden of de medianen van mijn data weergeven?
 
 ''We hebben gekeken naar het verschil in doorlooptijden van de polikliniek in twee centra. Deze tijden waren niet normaal verdeeld, dus hebben we de waarden als mediaan [25ste–75ste percentiel] vermeld en de Mann-Whitney test gedaan om de verschillen tussen de centra te testen. Een reviewer vraagt nu echter om weergave van de gemiddelde doorlooptijden. Is het zinvol de waarden om te zetten naar mean?
@@ -68,13 +81,9 @@ Praktisch gezien kan je het beste in je artikel de mediaan en range of interquar
 ## Referenties
 
 <biblio>
-<ol>
-<li>razali2011 Razali NM, Yap BW. Power comparisons of Shapiro-Wilk, Kolmogorov-Smirnov, Lilliefors and Anderson-Darling tests. Journal of Statistical Modeling and Analytics Vol 2.1 (2011): 21-33. [link](http://www.instatmy.org.my/downloads/e-jurnal%202/3.pdf)</li>
-</ol>
+1. razali2011 Razali NM, Yap BW. Power comparisons of Shapiro-Wilk, Kolmogorov-Smirnov, Lilliefors and Anderson-Darling tests. Journal of Statistical Modeling and Analytics Vol 2.1 (2011): 21-33. [link](http://www.instatmy.org.my/downloads/e-jurnal%202/3.pdf)
 </biblio>
 
 ## Aanvullende bronnen
 
-<ul>
-<li>[The difference between the sample mean and the population mean on TheStatsGeek.com](http://thestatsgeek.com/2013/07/16/the-difference-between-the-sample-mean-and-the-population-mean/) Een zeer heldere Engelstalige uitlag over het verschil tussen een steekproefgemiddelde en een populatiegemiddelde.</li>
-</ul>
+- [The difference between the sample mean and the population mean on TheStatsGeek.com](http://thestatsgeek.com/2013/07/16/the-difference-between-the-sample-mean-and-the-population-mean/) Een zeer heldere Engelstalige uitlag over het verschil tussen een steekproefgemiddelde en een populatiegemiddelde.

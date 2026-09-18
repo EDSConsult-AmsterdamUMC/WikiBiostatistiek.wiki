@@ -1,5 +1,22 @@
 # Mixed effects modellen
 
+
+## Inhoud
+
+- [Geavanceerde modellen voor geclusterde data](#geavanceerde-modellen-voor-geclusterde-data)
+- [Hoe specificeer ik een model dat rekening houdt met de geclusterde aard van de data?](#hoe-specificeer-ik-een-model-dat-rekening-houdt-met-de-geclusterde-aard-van-de-data)
+    - [Situatie 1: herhaalde metingen op dezelfde momenten](#situatie-1-herhaalde-metingen-op-dezelfde-momenten)
+    - [Situatie 2: herhaalde metingen op verschillende momenten](#situatie-2-herhaalde-metingen-op-verschillende-momenten)
+- [Wat is een GEE-model?](#wat-is-een-gee-model)
+- [Hoe analyseer ik met een mixed model een effect in de tijd?](#hoe-analyseer-ik-met-een-mixed-model-een-effect-in-de-tijd)
+- [Hoe wordt gebruikelijk een linear mixed model gerapporteerd in een artikel?](#hoe-wordt-gebruikelijk-een-linear-mixed-model-gerapporteerd-in-een-artikel)
+- [Wat is het minimaal aantal observaties bij het gebruik van een mixed model?](#wat-is-het-minimaal-aantal-observaties-bij-het-gebruik-van-een-mixed-model)
+- [Wat is het verschil tussen een mixed model en een GEE-model?](#wat-is-het-verschil-tussen-een-mixed-model-en-een-gee-model)
+- [Waar vind ik mixed models in SPSS?](#waar-vind-ik-mixed-models-in-spss)
+- [Waar vind ik Generalized Least Squares modellen in SPSS?](#waar-vind-ik-generalized-least-squares-modellen-in-spss)
+- [Waar vind ik Generalized Estimating Equations in SPSS?](#waar-vind-ik-generalized-estimating-equations-in-spss)
+- [Wat voor mogelijkheden voor het gebruiken van mixed models zijn er in andere pakketten?](#wat-voor-mogelijkheden-voor-het-gebruiken-van-mixed-models-zijn-er-in-andere-pakketten)
+
 ## Geavanceerde modellen voor geclusterde data
 
 Wanneer er een clustering van de data is, of op een andere manier niet wordt voldaan aan de aanname van onafhankelijke observaties (zie ook de pagina [Herhaalde metingen](Herhaalde-metingen)), voldoen simpele regressietechnieken (generalized linear models) niet. Er bestaan gelukkig verschillende alternatieven. 
@@ -7,10 +24,8 @@ Wanneer er een clustering van de data is, of op een andere manier niet wordt vol
 ## Hoe specificeer ik een model dat rekening houdt met de geclusterde aard van de data?
 
 Bij het bepalen van een geschikt model is het zinvol om een onderscheid te maken tussen 
-<ol>
-<li>onderzoeken waarbij alle patiënten op (min of meer) dezelfde tijdstippen (of onder dezelfde condities) herhaald worden gemeten, en</li>
-<li>onderzoeken waarin het aantal herhaalde metingen per patiënt en/of de tijdstippen en condities verschillen tussen patiënten.</li>
-</ol>
+1. onderzoeken waarbij alle patiënten op (min of meer) dezelfde tijdstippen (of onder dezelfde condities) herhaald worden gemeten, en
+1. onderzoeken waarin het aantal herhaalde metingen per patiënt en/of de tijdstippen en condities verschillen tussen patiënten.
 
 #### Situatie 1: herhaalde metingen op dezelfde momenten
 
@@ -20,10 +35,8 @@ $Y_{i,t} = a + b \times X_{i,t} + \epsilon_{i,t}$
 
 waarbij $Y_{i,t}$ de meting van de $i^{de}$ patiënt is op het $t^{de}$ tijdstip (conditie); $X_{i,t}$ is de meting van de covariaat op dat moment en $\epsilon_{i,t}$ is de afstand (of: *residu*) van de datapunten tot de [regressielijn](Lineaire-regressie#hoe-werkt-enkelvoudige-lineaire-regressie). Bij een standaard [lineaire regressie](Lineaire-regressie) zijn al deze residuen onafhankelijk van elkaar, maar bij herhaalde metingen is dat niet per se het geval. Namelijk, als het eerste datapunt van een patiënt (ver) boven (of onder) de lijn ligt, is het goed voorstelbaar dat volgende datapunten van dezelfde persoon ook boven (of onder) de regressielijn zullen liggen. Anders geformuleerd: datapunten van dezelfde persoon lijken meer op elkaar dan op datapunten van andere personen. 
 Bij een mixed model wordt rekening gehouden met de [correlaties](Correlatie) tussen de residuen van metingen bij dezelfde patiënt. Dit kan op verschillende manieren en moet door de gebruiker worden gespecificeerd. Veel voorkomende correlatiestructuren zijn:
-<ul>
-<li>compound symmetry, waarbij aangenomen wordt dat de correlaties tussen alle residuen van dezelfde persoon gelijk zijn. De eerste en de tweede meting van een persoon hangen dus even sterk met elkaar samen als de eerste en de laatste meting van die persoon;</li>
-<li>unstructured, waarbij geen enkele aanname wordt gemaakt over de correlaties. Iedere correlatie tussen twee tijdspunten wordt los van de anderen bepaald;</li>
-</ul>
+- compound symmetry, waarbij aangenomen wordt dat de correlaties tussen alle residuen van dezelfde persoon gelijk zijn. De eerste en de tweede meting van een persoon hangen dus even sterk met elkaar samen als de eerste en de laatste meting van die persoon;
+- unstructured, waarbij geen enkele aanname wordt gemaakt over de correlaties. Iedere correlatie tussen twee tijdspunten wordt los van de anderen bepaald;
 
 Er zijn nog diverse andere opties en de beste keuze hangt af van het type onderzoek en het aantal herhaalde metingen. Er zijn statistische maten die je helpen bij het maken van de keuze. Vaak wordt hiervoor de Akaike Information Criterium (AIC) gebruikt. Dit is een maat voor hoe goed het gekozen model past bij de data. Hoe lager de AIC, hoe beter het model past.
 

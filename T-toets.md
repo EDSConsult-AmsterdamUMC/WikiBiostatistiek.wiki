@@ -2,6 +2,19 @@
 
 > **Auteur:** dr. ir. N. van Geloven
 
+## Inhoud
+
+- [Ongepaarde t-toets](#ongepaarde-t-toets)
+  - [Wanneer gebruik ik de ongepaarde t-toets?](#wanneer-gebruik-ik-de-ongepaarde-t-toets)
+  - [Welke toets kan ik gebruiken voor het vergelijken van twee virusmetingen?](#welke-toets-kan-ik-gebruiken-voor-het-vergelijken-van-twee-virusmetingen)
+  - [Kan ik bij ongelijke groepsgrootte de t-toets gebruiken?](#kan-ik-bij-ongelijke-groepsgrootte-de-t-toets-gebruiken)
+  - [Wanneer kunnen we gelijke varianties aannemen in de t-toets?](#wanneer-kunnen-we-gelijke-varianties-aannemen-in-de-t-toets)
+- [Gepaarde t-toets](#gepaarde-t-toets)
+  - [Wanneer gebruik ik de gepaarde t-toets?](#wanneer-gebruik-ik-de-gepaarde-t-toets)
+- [One sample t-toets](#one-sample-t-toets)
+  - [Wanneer gebruik ik de one sample t-toets?](#wanneer-gebruik-ik-de-one-sample-t-toets)
+- [Waar vind ik de t-toets in SPSS?](#waar-vind-ik-de-t-toets-in-spss)
+
 De t-toets is een parametrische toets voor het testen van hypothesen over de gemiddelden van (semi-)continue data. De meest gebruikte t-toets is de [ongepaarde t-toets](T-toets#ongepaarde-t-toets). Deze toets vergelijkt de de gemiddelden van 2 onafhankelijk groepen. Voor [gepaarde](KEUZE-TOETS#heb-ik-gepaarde-of-ongepaarde-data) groepen is er de [gepaarde t-toets](T-toets#gepaarde-t-toets) en voor hypotheses over het gemiddelde in 1 groep de [one sample t-toets](T-toets#one-sample-t-toets). 
 
 # Ongepaarde t-toets
@@ -18,7 +31,7 @@ Voorbeeld van het gebruik van een ongepaarde t-toets:
 
 <table>
 <tr>
-  <th>colspan="4" align="left"|Table 1. Baseline characteristics of the patients</th>
+  <th colspan="4" align="left">Table 1. Baseline characteristics of the patients</th>
 </tr>
 <tr>
   <td align="left">Variable*</td>

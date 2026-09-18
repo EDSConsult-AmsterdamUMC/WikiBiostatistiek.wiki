@@ -1,5 +1,13 @@
 # Wilcoxon signed rank toets
 
+
+## Inhoud
+
+- [Wanneer gebruik ik de Wilcoxon signed-rank toets?](#wanneer-gebruik-ik-de-wilcoxon-signed-rank-toets)
+- [Kan ik met de Wilcoxon signed-rank test twee visualisatiemethodes met elkaar vergelijken?](#kan-ik-met-de-wilcoxon-signed-rank-test-twee-visualisatiemethodes-met-elkaar-vergelijken)
+- [Waar vind ik de Wilcoxon signed-rank toets in SPSS?](#waar-vind-ik-de-wilcoxon-signed-rank-toets-in-spss)
+- [Referenties](#referenties)
+
 De Wilcoxon signed-rank toets is een niet-parametrische toets voor het vergelijken van een (semi-)continue variabele tussen twee [gepaarde](KEUZE-TOETS#heb-ik-gepaarde-of-ongepaarde-data) groepen. 
 
 ## Wanneer gebruik ik de Wilcoxon signed-rank toets?
@@ -12,7 +20,7 @@ Voorbeeld van het gebruik van de Wilcoxon signed-rank toets:
 
 <table>
 <tr>
-  <th>colspan="4" align="left"|Table 1. Results of repeated CT scans.</th>
+  <th colspan="4" align="left">Table 1. Results of repeated CT scans.</th>
 </tr>
 <tr>
   <td align="left">Variable*</td>

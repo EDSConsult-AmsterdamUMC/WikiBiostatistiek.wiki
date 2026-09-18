@@ -2,6 +2,14 @@
 
 > **Auteur:** dr.ir. N van Geloven
 
+## Inhoud
+
+- [Wanneer moet ik corrigeren voor multiple testing?](#wanneer-moet-ik-corrigeren-voor-multiple-testing)
+- [Hoe kan ik corrigeren met de Bonferroni methode?](#hoe-kan-ik-corrigeren-met-de-bonferroni-methode)
+- [Mag ik een Bonferroni correctie toepassen als ik een non-parametrische test hebt gedaan?](#mag-ik-een-bonferroni-correctie-toepassen-als-ik-een-non-parametrische-test-hebt-gedaan)
+- [Hoe kan ik corrigeren met minder strenge methoden dan de Bonferroni aanpassing?](#hoe-kan-ik-corrigeren-met-minder-strenge-methoden-dan-de-bonferroni-aanpassing)
+- [Referenties](#referenties)
+
 De term multiple testing wordt gebruikt voor het uitvoeren van meerdere statistische toetsen op dezelfde dataset. Gevaar van multiple testing is dat je bij het doen van veel toetsen vaker op basis van toeval een verschil zult vinden. Je kunt corrigeren voor multiple testing door een strenger significantieniveau aan te houden (<0.05). 
 
 ## Wanneer moet ik corrigeren voor multiple testing?
@@ -10,11 +18,9 @@ Er zijn geen vaste regels voor wanneer je wel of niet moet corrigeren. Corrigere
 
 Criteria om wel of niet te corrigeren kunnen zijn:
 
-<ul>
-<li>De fase van het onderzoek. Er wordt wel eens geargumenteerd dat meer hypothetiserend onderzoek niet hoeft te corrigeren, terwijl bijvoorbeeld fase 3 onderzoek dat zeker moet doen. Wanneer het onderzoek nog explorerend is zal het onterecht aanwijzen van een effect leiden tot het uitvoeren van meer onderzoek hiernaar. Dit is een minder ernstig gevolg dan het op de markt brengen van een ten onrechte als effectief bestempeld middel.</li>
-<li>Het aantal testen dat je uitvoert. Bij het vergelijken van bijvoorbeeld 3 groepen zal er niet gecorrigeerd hoeven worden. In de genetica waar duizenden mogelijke mutaties getest worden wel.</li>
-<li>In hoeverre was het geobserveerde effect van te voren verwacht? Indien een duidelijk gehypothetiseerde vraagstelling getest wordt, zal er minder snel gewezen worden op de fout positieve kans dan wanneer er lukraak alles wat voorhanden is getest wordt.</li>
-</ul>
+- De fase van het onderzoek. Er wordt wel eens geargumenteerd dat meer hypothetiserend onderzoek niet hoeft te corrigeren, terwijl bijvoorbeeld fase 3 onderzoek dat zeker moet doen. Wanneer het onderzoek nog explorerend is zal het onterecht aanwijzen van een effect leiden tot het uitvoeren van meer onderzoek hiernaar. Dit is een minder ernstig gevolg dan het op de markt brengen van een ten onrechte als effectief bestempeld middel.
+- Het aantal testen dat je uitvoert. Bij het vergelijken van bijvoorbeeld 3 groepen zal er niet gecorrigeerd hoeven worden. In de genetica waar duizenden mogelijke mutaties getest worden wel.
+- In hoeverre was het geobserveerde effect van te voren verwacht? Indien een duidelijk gehypothetiseerde vraagstelling getest wordt, zal er minder snel gewezen worden op de fout positieve kans dan wanneer er lukraak alles wat voorhanden is getest wordt.
 
 ## Hoe kan ik corrigeren met de Bonferroni methode?
 
@@ -38,8 +44,6 @@ Een voorbeeld van een meer geavanceerde methode is de methode van Benjamini en H
 
 ## Referenties
 
-<ul>
-<li>[No adjustments are needed for multiple comparisons. Epidemiology, Rothman, K.,  Vol. 1, No. 1 (1990), pp. 43-46](http://www.jstor.org/stable/20065622) </li>
-<li>[Do multiple outcome measures require p-value adjustment? Feise, R.J., BMC Medical Research Methodology 2002, 2:8](http://www.biomedcentral.com/content/pdf/1471-2288-2-8.pdf) </li>
-<li>[Controlling the false discovery rate: a practical and powerful approach to multiple testing, Benjamini Y, Hochberg Y, Journal of the Royal Statistical Society, Series B (Methodological), Vol.57, No 1.(1995), 289-300.](http://www.stat.purdue.edu/~doerge/BIOINFORM.D/FALL06/Benjamini%20and%20Y%20FDR.pdf)</li>
-</ul>
+- [No adjustments are needed for multiple comparisons. Epidemiology, Rothman, K.,  Vol. 1, No. 1 (1990), pp. 43-46](http://www.jstor.org/stable/20065622) 
+- [Do multiple outcome measures require p-value adjustment? Feise, R.J., BMC Medical Research Methodology 2002, 2:8](http://www.biomedcentral.com/content/pdf/1471-2288-2-8.pdf) 
+- [Controlling the false discovery rate: a practical and powerful approach to multiple testing, Benjamini Y, Hochberg Y, Journal of the Royal Statistical Society, Series B (Methodological), Vol.57, No 1.(1995), 289-300.](http://www.stat.purdue.edu/~doerge/BIOINFORM.D/FALL06/Benjamini%20and%20Y%20FDR.pdf)

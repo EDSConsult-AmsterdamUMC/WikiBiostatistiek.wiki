@@ -2,19 +2,32 @@
 
 > **Auteur:** prof dr R.J. de Haan
 
+## Inhoud
+
+- [Wanneer gebruik ik een lineair regressiemodel?](#wanneer-gebruik-ik-een-lineair-regressiemodel)
+- [Hoe werkt (enkelvoudige) lineaire regressie?](#hoe-werkt-enkelvoudige-lineaire-regressie)
+- [Hoe interpreteer ik mijn SPSS output bij gebruik van een enkelvoudig lineair model?](#hoe-interpreteer-ik-mijn-spss-output-bij-gebruik-van-een-enkelvoudig-lineair-model)
+- [Hoe werkt meervoudige lineaire regressie?](#hoe-werkt-meervoudige-lineaire-regressie)
+- [Hoe interpreteer ik mijn SPSS output bij gebruik van een meervoudig lineair model?](#hoe-interpreteer-ik-mijn-spss-output-bij-gebruik-van-een-meervoudig-lineair-model)
+- [Hoe interpreteer ik de resultaten van mijn lineaire model bij een logtransformatie van de uitkomstmaat?](#hoe-interpreteer-ik-de-resultaten-van-mijn-lineaire-model-bij-een-logtransformatie-van-de-uitkomstmaat)
+- [Waar vind ik lineaire regressie in SPSS?](#waar-vind-ik-lineaire-regressie-in-spss)
+- [Hoe geef ik categorische variabelen mee bij lineaire regressie in SPSS?](#hoe-geef-ik-categorische-variabelen-mee-bij-lineaire-regressie-in-spss)
+- [Mijn voorspeller is niet normaal verdeeld, kan ik nu nog lineaire regressie gebruiken?](#mijn-voorspeller-is-niet-normaal-verdeeld-kan-ik-nu-nog-lineaire-regressie-gebruiken)
+- [Hoeveel predictoren mag ik aan mijn model meegeven?](#hoeveel-predictoren-mag-ik-aan-mijn-model-meegeven)
+- [Hoe rapporteer ik mijn ANCOVA analyse?](#hoe-rapporteer-ik-mijn-ancova-analyse)
+- [Aanvullende bronnen](#aanvullende-bronnen)
+
 ## Wanneer gebruik ik een lineair regressiemodel?
 
 Als je een [correlatietechniek](Correlatie) toepast, ben je geïnteresseerd in de mate van samenhang tussen twee variabelen $X$ en $Y$, bijvoorbeeld bij een onderzoek naar de samenhang tussen leeftijd en scores op een cognitieve test. Met lineaire regressie ga je een stap verder. Met deze techniek probeer je de waarden van de uitkomst $Y$ via een lineair verband te voorspellen uit die van $X$. De uitkomstvariabele $Y$ wordt de afhankelijke variabele genoemd, en de voorspeller $X$ de onafhankelijke variabele.
 We spreken van enkelvoudige (ook wel *simple* of *univariable*) regressie als we de uitkomst willen voorspellen met één predictor. In de praktijk zal dat in vele gevallen niet voldoende zijn en is het wenselijk om de effecten van twee of meer voorspellers te analyseren. We spreken dan van [meervoudige (ook wel *multiple* of *multivariable*)](Multivariabele-regressie) lineaire regressie.  
 
 Om een lineaire regressie te kunnen gebruiken, moeten de onderzoeksgegevens aan een aantal statistische voorwaarden voldoen: 
-<ol>
-<li>Over de gehele range van geobserveerde waarden moet sprake zijn van een lineaire samenhang tussen de onafhankelijke variabele $X$ en de afhankelijke variabele $Y$ (tip: maak eerst een scatterplot om de aard van de samenhang tussen $X$ en $Y$ te exploreren);</li>
-<li>Wat betreft het type data mogen de $X$ variabelen zowel [discreet als continu](KEUZE-TOETS#van-welk-type-is-mijn-data) zijn. De afhankelijke variabele $Y$ mag alleen continu zijn;</li>
-<li>Voor elke waarde van $X$ moeten de observaties van $Y$ onafhankelijk van elkaar zijn; dat wil zeggen dat de $Y$ variabelen slechts 1 keer bij een persoon zijn gemeten. Lineaire regressie is dus niet geschikt om voor onderzoeksgegevens te analyseren waarbij de patiënten herhaaldelijk in de tijd zijn gemeten (voor [herhaalde metingen](Herhaalde-metingen) bestaan andere technieken).</li>
-<li>De variabele $Y$ heeft een normaalverdeling voor elke waarde van $X$.</li>
-<li>De verdelingen van de $Y$ variabele hebben een gelijke variantie (of standaarddeviatie) voor elke waarde van $X$.</li>
-</ol>
+1. Over de gehele range van geobserveerde waarden moet sprake zijn van een lineaire samenhang tussen de onafhankelijke variabele $X$ en de afhankelijke variabele $Y$ (tip: maak eerst een scatterplot om de aard van de samenhang tussen $X$ en $Y$ te exploreren);
+1. Wat betreft het type data mogen de $X$ variabelen zowel [discreet als continu](KEUZE-TOETS#van-welk-type-is-mijn-data) zijn. De afhankelijke variabele $Y$ mag alleen continu zijn;
+1. Voor elke waarde van $X$ moeten de observaties van $Y$ onafhankelijk van elkaar zijn; dat wil zeggen dat de $Y$ variabelen slechts 1 keer bij een persoon zijn gemeten. Lineaire regressie is dus niet geschikt om voor onderzoeksgegevens te analyseren waarbij de patiënten herhaaldelijk in de tijd zijn gemeten (voor [herhaalde metingen](Herhaalde-metingen) bestaan andere technieken).
+1. De variabele $Y$ heeft een normaalverdeling voor elke waarde van $X$.
+1. De verdelingen van de $Y$ variabele hebben een gelijke variantie (of standaarddeviatie) voor elke waarde van $X$.
 
 De assumpties 1, 4 en 5 kunnen met behulp van de residuen van het lineaire model worden gecontroleerd.
 
@@ -144,10 +157,8 @@ De t-test in de derde tabel – Coefficients- geeft niet meer informatie dan het
 ## Hoe werkt meervoudige lineaire regressie?
 
 Bij [meervoudige ('multiple' of 'multivariable')](Multivariabele-regressie) lineaire regressie zijn we geïnteresseerd in het tegelijkertijd modelleren van twee of meer onafhankelijke variabelen. Je kunt je voorstellen dat niet alleen de leeftijd, maar ook het geslacht van de proefpersoon een bijdrage levert aan de voorspelling van zijn of haar vetpercentage. Ander voorbeeld: omdat er een associatie is tussen de lengte en het gewicht van een kind, willen we in een onderzoek naar de relatie tussen gewicht en systolische bloeddruk ook de lengte van het kind in de statische analyse betrekken. Kortom, we passen meervoudige lineaire regressie toe om:
-<ol>
-<li>de waarde van een afhankelijke variabele te voorpellen met een set van onafhankelijke variabelen, en/of</li>
-<li>na te gaan in welke mate een onafhankelijke $X$ variabele lineair gerelateerd is aan de afhankelijke $Y$ variabele, rekening houdend met (geadjusteerd voor) de invloed van andere $X$ variabelen.</li>
-</ol>
+1. de waarde van een afhankelijke variabele te voorpellen met een set van onafhankelijke variabelen, en/of
+1. na te gaan in welke mate een onafhankelijke $X$ variabele lineair gerelateerd is aan de afhankelijke $Y$ variabele, rekening houdend met (geadjusteerd voor) de invloed van andere $X$ variabelen.
 
 In de meervoudige lineaire regressievergelijking
 
@@ -288,33 +299,23 @@ Met behulp van de gegeven regressiecoëfficiënten uit de tabel kunnen we de lin
 
 Als je een linear model fit om het effect van X op de log-getransformeerde cortisolwaarde te beoordelen, ziet dat er als volgt uit:
 
-<blockquote>
-<p>log(cortisol) = intercept + B*X </p>
-</blockquote>
+> log(cortisol) = intercept + B*X 
 
 Inderdaad, één unit toename in X geeft B toename van de log(cortisol). Als we dit terug willen vertalen naar "gewone" cortisolwaarden, gebruiken we de inverse van de (natuurlijke) log:
 
-<blockquote>
-<p>exp(log(cortisol))  = exp(intercept + B*X), waarbij exp staat voor 'e tot de macht'.</p>
-</blockquote>
+> exp(log(cortisol))  = exp(intercept + B*X), waarbij exp staat voor 'e tot de macht'.
 
 Dit is gelijk aan:
 
-<blockquote>
-<p>cortisol = exp(intercept + B*X)</p>
-</blockquote>
+> cortisol = exp(intercept + B*X)
 
 Bekijken we nu het verschil in cortisolwaarden bij toename van 1 unit X:
 
-<blockquote>
-<p>cortisol = exp(intercept + B*(X+1)) = exp(intercept + B*X + B)</p>
-</blockquote>
+> cortisol = exp(intercept + B*(X+1)) = exp(intercept + B*X + B)
 
 Dan is dit, gebruikmakend van de rekenregels, gelijk aan:
 
-<blockquote>
-<p>cortisol = <span style="background-color:lightgrey> exp(intercept + B*X) </span style> * exp(B) </p>
-</blockquote>
+> cortisol = <span style="background-color:lightgrey> exp(intercept + B*X) </span style> * exp(B) 
 
 Nu is het gearceerde gedeelte van bovenstaande vergelijking precies gelijk aan de cortisolwaarde op het "beginpunt", dus inderdaad: een unit extra X geeft vermenigvuldiging van de cortisolwaarde met de factor exp(B). En ook inderdaad: indien de exp(B) = 0.97, dan geeft vermenigvuldiging hiermee een afname van 3%.
 
@@ -345,9 +346,7 @@ Wat je alternatief zou kunnen doen is het opdelen van de afwijkvariabele in cate
 ## Hoeveel predictoren mag ik aan mijn model meegeven?
 
 Zie de pagina over steekproefgrootte op deze wiki:
-<ul>
-<li>[poweranalyse bij een predictiemodel](Poweranalyse#hoeveel-patiënten-heb-ik-nodig-om-een-predictie-model-te-bouwen).</li>
-</ul>
+- [poweranalyse bij een predictiemodel](Poweranalyse#hoeveel-patiënten-heb-ik-nodig-om-een-predictie-model-te-bouwen).
 
 ## Hoe rapporteer ik mijn ANCOVA analyse?
 

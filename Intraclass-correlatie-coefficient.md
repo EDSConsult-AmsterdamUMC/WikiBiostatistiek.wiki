@@ -3,6 +3,21 @@
 > **Auteur:** dr. ir. N. van Geloven  
 > **Co-auteur:** Prof.dr. P.M.M. Bossuyt
 
+## Inhoud
+
+- [Waarom is een 'gewone' correlatiecoëfficiënt niet voldoende voor het beoordelen van overeenstemming?](#waarom-is-een-gewone-correlatiecoëfficiënt-niet-voldoende-voor-het-beoordelen-van-overeenstemming)
+- [Waar vind ik de ICC in SPSS?](#waar-vind-ik-de-icc-in-spss)
+- [Welk model moet ik gebruiken voor de berekening van mijn ICC?](#welk-model-moet-ik-gebruiken-voor-de-berekening-van-mijn-icc)
+  - [Wanneer gebruik ik Two Way Mixed?](#wanneer-gebruik-ik-two-way-mixed)
+  - [Wanneer gebruik ik Two Way Random?](#wanneer-gebruik-ik-two-way-random)
+  - [Wanneer gebruik ik One Way Random?](#wanneer-gebruik-ik-one-way-random)
+  - [Heb ik het juiste model gekozen?](#heb-ik-het-juiste-model-gekozen)
+- [Welk type moet ik gebruiken voor de berekening van mijn ICC?](#welk-type-moet-ik-gebruiken-voor-de-berekening-van-mijn-icc)
+- [Moet ik de 'single measures' of 'average measures' ICC uit mijn output gebruiken?](#moet-ik-de-single-measures-of-average-measures-icc-uit-mijn-output-gebruiken)
+- [Hoe kan ik de ICC interpreteren?](#hoe-kan-ik-de-icc-interpreteren)
+- [Hoe kan ik 2 ICCs met elkaar vergelijken?](#hoe-kan-ik-2-iccs-met-elkaar-vergelijken)
+- [Referenties](#referenties)
+
 De intraclass correlatiecoëfficiënt (ICC) wordt gebruikt voor het kwantificeren van de mate van overeenstemming tussen twee (of meer) op [(semi-)continue schaal](KEUZE-TOETS#van-welk-type-is-mijn-data) herhaaldelijk gemeten waardes. Bijvoorbeeld als bekeken wordt in hoeverre radiologen bij het beoordelen van een MRI van het brein een gelijk aantal microbloedingen detecteren. De ICC is een generalisatie van [Cohen's kappa](Cohen's-kappa) (waarbij overeenstemming bij de beoordeling van een [dichotome of ordinale](KEUZE-TOETS#van-welk-type-is-mijn-data) waarde bekeken wordt).
 
 ## Waarom is een 'gewone' correlatiecoëfficiënt niet voldoende voor het beoordelen van overeenstemming?
@@ -89,9 +104,7 @@ Je zou kunnen zeggen dat deze twee ICC's onafhankelijk van elkaar zijn en ze dus
 
 ## Referenties
 
-<ul>
-<li>[Kennisbasis - pagina intraclass correlatiecoefficient](http://wynneconsult.com/root/Assoc/Intr341.htm) Goede uitleg over de ICC, inclusief meerdere voorbeelden en de formules voor hoe de ICC zelf uit te rekenen in verschillende situaties.</li>
-<li>[Shrout, P. E., and J. L. Fleiss. 1979. Intraclass correlations: Uses in assessing reliability. Psychological Bulletin, 86:, 420-428.](http://www.ncbi.nlm.nih.gov/pubmed/18839484)</li>
-<li>[Hallgren KA. Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial. Tutorials in quantitative methods forpsychology. 2012;8(1):23-34.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3402032/)</li>
-<li>Cicchetti DV. Guidelines, criteria, and rules of thumb for evaluating normed and standardized assessment instruments in psychology. Psychological Assessment. 1994;6(4):284–290. </li>
-</ul>
+- [Kennisbasis - pagina intraclass correlatiecoefficient](http://wynneconsult.com/root/Assoc/Intr341.htm) Goede uitleg over de ICC, inclusief meerdere voorbeelden en de formules voor hoe de ICC zelf uit te rekenen in verschillende situaties.
+- [Shrout, P. E., and J. L. Fleiss. 1979. Intraclass correlations: Uses in assessing reliability. Psychological Bulletin, 86:, 420-428.](http://www.ncbi.nlm.nih.gov/pubmed/18839484)
+- [Hallgren KA. Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial. Tutorials in quantitative methods forpsychology. 2012;8(1):23-34.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3402032/)
+- Cicchetti DV. Guidelines, criteria, and rules of thumb for evaluating normed and standardized assessment instruments in psychology. Psychological Assessment. 1994;6(4):284–290.

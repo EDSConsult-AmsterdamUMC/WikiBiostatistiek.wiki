@@ -2,6 +2,16 @@
 
 > **Auteur:** prof. dr. R.J. de Haan
 
+## Inhoud
+
+- [Pearson's *r*](#pearsons-r)
+  - [Wanneer gebruik ik Pearson's *r*?](#wanneer-gebruik-ik-pearsons-r)
+  - [Hoe interpreteer ik Pearson’s *r*?](#hoe-interpreteer-ik-pearsons-r)
+  - [Waar vind ik Pearson’s r in SPSS?](#waar-vind-ik-pearsons-r-in-spss)
+- [Spearman's rho](#spearmans-rho)
+  - [Wanneer gebruik ik Spearman’s rang-correlatie?](#wanneer-gebruik-ik-spearmans-rang-correlatie)
+  - [Waar vind ik Spearman’s rang-correlatie in SPSS?](#waar-vind-ik-spearmans-rang-correlatie-in-spss)
+
 ## Pearson's *r*
 
 Pearson’s correlatie coëfficiënt *r*, soms ook wel de produkt-moment-correlatie-coëfficiënt (PMCC) genoemd, drukt de sterkte van een lineaire samenhang tussen twee variabelen uit in een getal. Het gebruik van Pearson’s *r* eist dat beide variabelen continu van aard zijn.

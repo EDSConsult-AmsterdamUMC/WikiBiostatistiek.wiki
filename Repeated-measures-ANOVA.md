@@ -1,5 +1,13 @@
 # Repeated measures ANOVA
 
+
+## Inhoud
+
+- [Aannames bij repeated measures ANOVA](#aannames-bij-repeated-measures-anova)
+- [Wanneer kan ik een repeated measurements ANOVA gebruiken?](#wanneer-kan-ik-een-repeated-measurements-anova-gebruiken)
+- [Hoe kan ik post hoc testen doen bij een two-way repeated measures ANOVA?](#hoe-kan-ik-post-hoc-testen-doen-bij-een-two-way-repeated-measures-anova)
+- [Waar vind ik de repeated measurements ANOVA in SPSS?](#waar-vind-ik-de-repeated-measurements-anova-in-spss)
+
 Repeated measurements ANOVA is een wat oudere term voor speciale vormen van [mixed models](Mixed-effects-modellen) voor het analyseren van herhaalde metingen van een kwantitatieve afhankelijke variabele die normaal verdeeld is. Binnen SPSS wordt deze techniek aangeduid als GLM - repeated. Zoals eerder opgemerkt is deze procedure specifieke variant van mixed models, maar is alleen beschikbaar voor continue normaal verdeelde afhankelijke variabelen, die op vaste en dezelfde tijdstippen zijn gemeten in alle patiënten. 
 
 ## Aannames bij repeated measures ANOVA
@@ -9,11 +17,9 @@ Repeated measures ANOVA zoals in SPSS geïmplementeerd, geeft twee soorten analy
 ## Wanneer kan ik een repeated measurements ANOVA gebruiken?
 
 Je kunt een repeated measurements ANOVA gebruiken als:
-<ul>
-<li>de afhankelijke variabele continue is en (per level van de onafhankelijke voorspeller) normaal verdeeld is,</li>
-<li>de herhaalde metingen op vaste tijdstippen in alle patienten zijn gedaan,</li>
-<li>er geen missende waardes zijn.</li>
-</ul>
+- de afhankelijke variabele continue is en (per level van de onafhankelijke voorspeller) normaal verdeeld is,
+- de herhaalde metingen op vaste tijdstippen in alle patienten zijn gedaan,
+- er geen missende waardes zijn.
 
 ## Hoe kan ik post hoc testen doen bij een two-way repeated measures ANOVA?
 

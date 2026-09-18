@@ -1,5 +1,21 @@
 # Meta-analyse
 
+
+## Inhoud
+
+- [Wat is het verschil tussen een meta-analyse en een systematic review?](#wat-is-het-verschil-tussen-een-meta-analyse-en-een-systematic-review)
+- [Welke software kan ik gebruiken om een meta-analyse uit te voeren?](#welke-software-kan-ik-gebruiken-om-een-meta-analyse-uit-te-voeren)
+- [Ik wil de prevalentie (1 arm) over verschillende studies poolen, welke software is hiervoor beschikbaar?](#ik-wil-de-prevalentie-1-arm-over-verschillende-studies-poolen-welke-software-is-hiervoor-beschikbaar)
+- [Hoe kan ik de gemiddelde en standaarddeviatie van een behandel- en een controlegroep poolen om de gemiddelde en standaarddeviatie van beide groepen samen te krijgen?](#hoe-kan-ik-de-gemiddelde-en-standaarddeviatie-van-een-behandel--en-een-controlegroep-poolen-om-de-gemiddelde-en-standaarddeviatie-van-beide-groepen-samen-te-krijgen)
+- [Hoe kan ik twee gepaarde gemiddeldes beschreven in verschillende studies vergelijken?](#hoe-kan-ik-twee-gepaarde-gemiddeldes-beschreven-in-verschillende-studies-vergelijken)
+- [Kan ik p-waardes in plaats van betrouwbaarheidsintervallen vermelden?](#kan-ik-p-waardes-in-plaats-van-betrouwbaarheidsintervallen-vermelden)
+- [Kan ik medianen poolen?](#kan-ik-medianen-poolen)
+- [Hoe kan ik een meta-analyse op kwaliteit van leven uitvoeren?](#hoe-kan-ik-een-meta-analyse-op-kwaliteit-van-leven-uitvoeren)
+- [Hoe kan ik de resultaten van verschillende studies in mijn scriptie samenvatten?](#hoe-kan-ik-de-resultaten-van-verschillende-studies-in-mijn-scriptie-samenvatten)
+- [Hoe kan ik een individual patient data meta-analyse uitvoeren?](#hoe-kan-ik-een-individual-patient-data-meta-analyse-uitvoeren)
+- [Referenties](#referenties)
+- [Informatie op andere websites](#informatie-op-andere-websites)
+
 In een meta-analyse worden resultaten of data van verschillende studies samengevoegd om tot een meer betrouwbare uitspraak te komen <cite>[field2010]</cite>. Als je overweegt om een meta-analyse uit te voeren, is het belangrijk om te beseffen dat je geavanceerd statistische technieken nodig hebt. Het is aan te raden om hiervoor ten minste een [inleidende cursus statistiek](Cursusmateriaal) en het liefst ook een geavanceerde cursus of een cursus specifiek gericht op meta-analyse te volgen.  
 
 ## Wat is het verschil tussen een meta-analyse en een systematic review?
@@ -20,15 +36,11 @@ Je kunt deze analyse uitvoeren in [R](Statistische-software) gebruik makend van 
 
 Stel we noemen de gemiddelde en standaarddeviatie van de controlegroep $m_1$ en $s_1$ en de mean en standaarddeviatie van de behandelgroep $m_2$ en $s_2$. Zeg dat de controle groep $n_1$ patiënten bevat en de behandelgroep $n_2$. De gemiddelde van de twee groepen samen $m$ is dan simpel een gewogen gemiddelde van de twee gemiddelden:
 
-<center>
 $m = \frac{(n_1*m_1+n_2*m_2)}{(n_1+n_2)}$
-</center>
 
 Voor het berekenen van de gepoolde standaarddeviatie is meer nodig. Hiervoor kun je de volgende formules aanhouden. Het is hierbij belangrijk om te weten dat de variantie gelijk is aan de standaarddeviatie in het kwadraat, oftwel $\operatorname{Var}_{1}=s_{1}^{2}$ en $\operatorname{Var}_{2}=s_{2}^{2}$. Dan is
 
-<center>
 $\operatorname{Var} = \frac{(n_{1}*\operatorname{Var}_{1}+n_{2}*\operatorname{Var}_{2}+n_{1}*(m_{1}-m)^{2}+n_{2}*(m_{2}-m)^{2})}{(n_{1}+n_{2})}$
-</center>
 
 Tenslotte kan je de standard deviatie van beide groepen samen, $s$ krijgen door de wortel te nemen: $s = \sqrt{\operatorname{Var}}$.
 
@@ -70,21 +82,13 @@ In deze situatie kiest men er vaak voor om de uitkomsten van de verschillende st
 
 Veel studenten moeten in de loop van hun studie een of meer systematische reviews schrijven. Vaak lopen ze ertegenaan dat ze de resultaten van de verschillende studies willen samenvatten, maar dat hun kennis van de statistiek nog niet voldoende is om een meta-analyse op de juiste manier uit te voeren. Er zijn mogelijkheden, maar ook valkuilen.  
 
-<ul>
-<li>Je kunt de resultaten van de verschillende studies in de tekst van je scriptie samenvatten. Bij een kleine aantal studies kan dit al voldoende zijn. Bij een grotere aantal studies, kan je naast het beschrijven van alle studies bij elkaar, subgroepen van studies beschrijven. Mogelijk is het voor jouw vraagstelling interessant om de studies op "gezonde" en "zieke" mensen apart te beschrijven. Of geeft het meer inzicht als je de methodologisch gezien "goede" studies apart toelicht.</li>
-</ul>
+- Je kunt de resultaten van de verschillende studies in de tekst van je scriptie samenvatten. Bij een kleine aantal studies kan dit al voldoende zijn. Bij een grotere aantal studies, kan je naast het beschrijven van alle studies bij elkaar, subgroepen van studies beschrijven. Mogelijk is het voor jouw vraagstelling interessant om de studies op "gezonde" en "zieke" mensen apart te beschrijven. Of geeft het meer inzicht als je de methodologisch gezien "goede" studies apart toelicht.
 
-<ul>
-<li>Het kan goed zijn om je resultaten steeds op basis van dezelfde eenheden en aantal cijfers achter de komma te rapporteren. Dit maakt het eenvoudiger voor de lezer om alle informatie te vergelijken. Het is goed mogelijk dat je de resultaten uit sommige studies in andere eenheden zal moeten omzetten. Denk bijvoorbeeld om het omzetten van serum glucose van mg/dL in mmol/L. Gebruik hiervoor een standaard waarde uit het vakgebied en vermeld ook in je methoden hoe je dit hebt gedaan.</li>
-</ul>
+- Het kan goed zijn om je resultaten steeds op basis van dezelfde eenheden en aantal cijfers achter de komma te rapporteren. Dit maakt het eenvoudiger voor de lezer om alle informatie te vergelijken. Het is goed mogelijk dat je de resultaten uit sommige studies in andere eenheden zal moeten omzetten. Denk bijvoorbeeld om het omzetten van serum glucose van mg/dL in mmol/L. Gebruik hiervoor een standaard waarde uit het vakgebied en vermeld ook in je methoden hoe je dit hebt gedaan.
 
-<ul>
-<li>Vaak vermelden niet alle studies alle informatie die je zoekt. Het is niet erg om aan te geven dat een bepaalde stuk informatie niet beschikbaar is. Maar het is goed om na te gaan of je deze informatie kan achterhalen. Soms wordt meer informatie in supplementary tables bij het betreffende publicatie gepresenteerd of wordt een groep patiënten in een andere publicatie uitgebreider beschreven. Maar het kan ook mogelijk zijn om een waarde, zoals een [standaardfout, standaarddeviatie](Standaardfout-standard-error) of [betrouwbaarheidsinterval](Betrouwbaarheidsinterval), te herleiden uit [andere waarden](Meta-analyse#kan-ik-p-waardes-in-plaats-van-betrouwbaarheidsintervallen-vermelden) in een publicatie. </li>
-</ul>
+- Vaak vermelden niet alle studies alle informatie die je zoekt. Het is niet erg om aan te geven dat een bepaalde stuk informatie niet beschikbaar is. Maar het is goed om na te gaan of je deze informatie kan achterhalen. Soms wordt meer informatie in supplementary tables bij het betreffende publicatie gepresenteerd of wordt een groep patiënten in een andere publicatie uitgebreider beschreven. Maar het kan ook mogelijk zijn om een waarde, zoals een [standaardfout, standaarddeviatie](Standaardfout-standard-error) of [betrouwbaarheidsinterval](Betrouwbaarheidsinterval), te herleiden uit [andere waarden](Meta-analyse#kan-ik-p-waardes-in-plaats-van-betrouwbaarheidsintervallen-vermelden) in een publicatie. 
 
-<ul>
-<li>Bij een grotere aantal studies kan een tabel meer inzicht in de resultaten van de verschillende studies geven. Hieronder zie je een voorbeeld van een tabel waarbij de uitkomst van interesse is de serum glucose bij opname in het ziekenhuis. In dit voorbeeld zijn de studies gerangschikt op het aantal patiënten. Maar het kan ook inzichtelijk zijn om de studies op een andere kenmerk te rangschikken. Je kunt denken aan jaar van publicatie, de score op een instrument om de kwaliteit van de studie in kaart te brengen of een patiëntkenmerk, zoals de proportie patiënten met diabetes of de patiënten wel of niet nuchter bij opname waren.   </li>
-</ul>
+- Bij een grotere aantal studies kan een tabel meer inzicht in de resultaten van de verschillende studies geven. Hieronder zie je een voorbeeld van een tabel waarbij de uitkomst van interesse is de serum glucose bij opname in het ziekenhuis. In dit voorbeeld zijn de studies gerangschikt op het aantal patiënten. Maar het kan ook inzichtelijk zijn om de studies op een andere kenmerk te rangschikken. Je kunt denken aan jaar van publicatie, de score op een instrument om de kwaliteit van de studie in kaart te brengen of een patiëntkenmerk, zoals de proportie patiënten met diabetes of de patiënten wel of niet nuchter bij opname waren.   
 
 <table>
 <tr>
@@ -92,14 +96,14 @@ Veel studenten moeten in de loop van hun studie een of meer systematische review
   <th colspan="3" align="center">Serum glucose (mmol/L) on hospital admission</th>
 </tr>
 <tr>
-  <td width="120">**First author and year of publication**</td>
-  <td width="120">**Total number of patients**</td>
-  <td width="120">**Number of patients with diabetes**</td>
-  <td width="120">**Proportion of patients with diabetes**</td>
-  <td width="120">**Fasting on admission**</td>
-  <td width="120">**Mean**</td>
-  <td width="120">**Standard deviation**</td>
-  <td width="120">**95% Confidence interval for the mean**</td>
+  <td width="120"><strong>First author and year of publication</strong></td>
+  <td width="120"><strong>Total number of patients</strong></td>
+  <td width="120"><strong>Number of patients with diabetes</strong></td>
+  <td width="120"><strong>Proportion of patients with diabetes</strong></td>
+  <td width="120"><strong>Fasting on admission</strong></td>
+  <td width="120"><strong>Mean</strong></td>
+  <td width="120"><strong>Standard deviation</strong></td>
+  <td width="120"><strong>95% Confidence interval for the mean</strong></td>
 </tr>
 <tr>
   <td align="left">Koopman, 2013</td>
@@ -175,10 +179,8 @@ Veel studenten moeten in de loop van hun studie een of meer systematische review
 </tr>
 </table>
 
-<ul>
-<li>Een forest plot kan nog inzichtelijker zijn dan een tabel <cite>[lewis2001]</cite>. Als je geen meta-analyse uitvoert, kan je onderaan geen samenvattende maat geven, maar je kunt wel de betrouwbaarheidsintervallen voor alle studies onder elkaar zetten. Ook hier kan het informatief zijn om de studies op een bepaalde manier in groepen te presenteren. </li>
-<li>Als je geïnteresseerd bent in een associatie tussen twee uitkomsten, bijvoorbeeld de proportie patiënten met diabetes en de gemiddelde bloed glucose bij ziekenhuisopname, overweeg een [bubble chart](https://en.wikipedia.org/wiki/Bubble_chart) te maken.</li>
-</ul>
+- Een forest plot kan nog inzichtelijker zijn dan een tabel <cite>[lewis2001]</cite>. Als je geen meta-analyse uitvoert, kan je onderaan geen samenvattende maat geven, maar je kunt wel de betrouwbaarheidsintervallen voor alle studies onder elkaar zetten. Ook hier kan het informatief zijn om de studies op een bepaalde manier in groepen te presenteren. 
+- Als je geïnteresseerd bent in een associatie tussen twee uitkomsten, bijvoorbeeld de proportie patiënten met diabetes en de gemiddelde bloed glucose bij ziekenhuisopname, overweeg een [bubble chart](https://en.wikipedia.org/wiki/Bubble_chart) te maken.
 
 ## Hoe kan ik een individual patient data meta-analyse uitvoeren?
 
@@ -187,53 +189,31 @@ De aanwijzigen in dit artikel kunnen nuttig zijn <cite>[riley2015]</cite>.
 ## Referenties
 
 <biblio>
-<ol>
-<li>field2010 Field AP, Gillett R. How to do a meta-analysis. Br J Math Stat Psychol. 2010 Nov;63(Pt 3):665-94. [DOI 10.1348/000711010X502733](http://dx.doi.org/10.1348/000711010X502733) </li>
-</ol>
+1. field2010 Field AP, Gillett R. How to do a meta-analysis. Br J Math Stat Psychol. 2010 Nov;63(Pt 3):665-94. [DOI 10.1348/000711010X502733](http://dx.doi.org/10.1348/000711010X502733) 
 
-<ol>
-<li>morris1988 Morris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios) and standardised ratios and rates. Br Med J (Clin Res Ed). 1988 May 7;296(6632):1313-6. <http://www.ncbi.nlm.nih.gov/pubmed/3133061></li>
-</ol>
+1. morris1988 Morris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios) and standardised ratios and rates. Br Med J (Clin Res Ed). 1988 May 7;296(6632):1313-6. <http://www.ncbi.nlm.nih.gov/pubmed/3133061>
 
-<ol>
-<li>huzo2005 Hozo SP, Djulbegovic B, Hozo I. Estimating the mean and variance from the median, range, and the size of a sample. BMC Med Res Methodol. 2005 Apr 20;5:13. [DOI 10.1186/1471-2288-5-13](http://dx.doi.org/10.1186/1471-2288-5-13)</li>
-</ol>
+1. huzo2005 Hozo SP, Djulbegovic B, Hozo I. Estimating the mean and variance from the median, range, and the size of a sample. BMC Med Res Methodol. 2005 Apr 20;5:13. [DOI 10.1186/1471-2288-5-13](http://dx.doi.org/10.1186/1471-2288-5-13)
 
-<ol>
-<li>wan2014 Wan X, Wang W, Liu J, Tong T. Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range. BMC Med Res Methodol. 2014 Dec 19;14:135. [DOI 10.1186/1471-2288-14-135](http://dx.doi.org/10.1186/1471-2288-14-135)</li>
-</ol>
+1. wan2014 Wan X, Wang W, Liu J, Tong T. Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range. BMC Med Res Methodol. 2014 Dec 19;14:135. [DOI 10.1186/1471-2288-14-135](http://dx.doi.org/10.1186/1471-2288-14-135)
 
-<ol>
-<li>michiels2005 Michiels S, Piedbois P, Burdett S, Syz N, Stewart L, Pignon JP. Meta-analysis when only the median survival times are known: a comparison with individual patient data results.  Int J Technol Assess Health Care. 2005 Winter;21(1):119-25. <http://www.ncbi.nlm.nih.gov/pubmed/15736523></li>
-</ol>
+1. michiels2005 Michiels S, Piedbois P, Burdett S, Syz N, Stewart L, Pignon JP. Meta-analysis when only the median survival times are known: a comparison with individual patient data results.  Int J Technol Assess Health Care. 2005 Winter;21(1):119-25. <http://www.ncbi.nlm.nih.gov/pubmed/15736523>
 
-<ol>
-<li>zang2013 Zang J, Xiang C, He J. Synthesis of median survival time in meta-analysis. Epidemiology. 2013 Mar;24(2):337-8. [DOI 10.1097/EDE.0b013e318282a66c](http://dx.doi.org/10.1097/EDE.0b013e318282a66c)</li>
-</ol>
+1. zang2013 Zang J, Xiang C, He J. Synthesis of median survival time in meta-analysis. Epidemiology. 2013 Mar;24(2):337-8. [DOI 10.1097/EDE.0b013e318282a66c](http://dx.doi.org/10.1097/EDE.0b013e318282a66c)
 
-<ol>
-<li>thompson2002 Thompson SG, Higgins JPT. How should meta-regression analyses be undertaken and interpreted? Stat Med. 2002 Jun 15;21(11):1559-73. [DOI 10.1002/sim.1187](http://dx.doi.org/10.1002/sim.1187)</li>
-</ol>
+1. thompson2002 Thompson SG, Higgins JPT. How should meta-regression analyses be undertaken and interpreted? Stat Med. 2002 Jun 15;21(11):1559-73. [DOI 10.1002/sim.1187](http://dx.doi.org/10.1002/sim.1187)
 
-<ol>
-<li>thorland2011 Thorlund K, Walter SD, Johnston BC, Furukawa TA, Guyatt GH. Pooling health-related quality of life outcomes in meta-analysis—a tutorial and review of methods for enhancing interpretability. Research Synthesis Methods. 2011; 2(3): 188–203. [DOI 10.1002/jrsm.46](http://dx.doi.org/10.1002/jrsm.46)</li>
-</ol>
+1. thorland2011 Thorlund K, Walter SD, Johnston BC, Furukawa TA, Guyatt GH. Pooling health-related quality of life outcomes in meta-analysis—a tutorial and review of methods for enhancing interpretability. Research Synthesis Methods. 2011; 2(3): 188–203. [DOI 10.1002/jrsm.46](http://dx.doi.org/10.1002/jrsm.46)
 
-<ol>
-<li>lewis2001 Lewis S, Clarke M. Forest plots: trying to see the wood and the trees. BMJ 2001;322:1479. [DOI 10.1136/bmj.322.7300.1479](http://dx.doi.org/10.1136/bmj.322.7300.1479)</li>
-</ol>
+1. lewis2001 Lewis S, Clarke M. Forest plots: trying to see the wood and the trees. BMJ 2001;322:1479. [DOI 10.1136/bmj.322.7300.1479](http://dx.doi.org/10.1136/bmj.322.7300.1479)
 
-<ol>
-<li>riley2015 Riley RD, Price MJ, Jackson D, Wardle M, Gueyffier F, Wang J, Staessen JA, White IR. Multivariate meta-analysis using individual participant data. Research Synthesis Methods. 2015; 6(2): 157–174. [DOI 10.1002/jrsm.1129](http://dx.doi.org/10.1002/jrsm.1129)</li>
-</ol>
+1. riley2015 Riley RD, Price MJ, Jackson D, Wardle M, Gueyffier F, Wang J, Staessen JA, White IR. Multivariate meta-analysis using individual participant data. Research Synthesis Methods. 2015; 6(2): 157–174. [DOI 10.1002/jrsm.1129](http://dx.doi.org/10.1002/jrsm.1129)
 
 </biblio>
 
 ## Informatie op andere websites
 
-<ul>
-<li>De [PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) statement](http://www.prisma-statement.org/) geeft aan wat je minimaal in een systematische review of meta-analyse moet opnemen. Er zijn een aantal extensies van de PRISMA statement. Deze kunnen nuttig zijn bij sommige studies.</li>
-<li>De [Cochrane Handbook for Systematic Reviews of Interventions](http://handbook.cochrane.org/) geeft uitgebreide informatie over het uitvoeren van een meta-analyse.</li>
-<li>[Cochrane Netherlands](http://netherlands.cochrane.org/) ondersteunt auteurs van Cochrane reviews, maakt systematische reviews in opdracht, geeft  methodologisch advies, verzorgt scholing en doet wetenschappelijk onderzoek naar de methoden van evidence based medicine en systematische reviews. Ook geeft deze organisatie overzichten van [beoordelingsformulieren voor verschillende typen studies](http://netherlands.cochrane.org/beoordelingsformulieren-en-andere-downloads) en van [veelgestelde vragen](http://netherlands.cochrane.org/veelgestelde-vragen). </li>
-<li>[Wikipedia](https://en.wikipedia.org/wiki/Meta-analysis) heeft een uitgebreid artikel over meta-analyses.</li>
-</ul>
+- De [PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) statement](http://www.prisma-statement.org/) geeft aan wat je minimaal in een systematische review of meta-analyse moet opnemen. Er zijn een aantal extensies van de PRISMA statement. Deze kunnen nuttig zijn bij sommige studies.
+- De [Cochrane Handbook for Systematic Reviews of Interventions](http://handbook.cochrane.org/) geeft uitgebreide informatie over het uitvoeren van een meta-analyse.
+- [Cochrane Netherlands](http://netherlands.cochrane.org/) ondersteunt auteurs van Cochrane reviews, maakt systematische reviews in opdracht, geeft  methodologisch advies, verzorgt scholing en doet wetenschappelijk onderzoek naar de methoden van evidence based medicine en systematische reviews. Ook geeft deze organisatie overzichten van [beoordelingsformulieren voor verschillende typen studies](http://netherlands.cochrane.org/beoordelingsformulieren-en-andere-downloads) en van [veelgestelde vragen](http://netherlands.cochrane.org/veelgestelde-vragen). 
+- [Wikipedia](https://en.wikipedia.org/wiki/Meta-analysis) heeft een uitgebreid artikel over meta-analyses.
