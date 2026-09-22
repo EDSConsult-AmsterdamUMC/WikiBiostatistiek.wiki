@@ -226,5 +226,5 @@ Some study designs require other types of sample size calculations. Reseachers p
 ## Referenties
 
 <ol>
-<li id="ref-geloven2009">van Geloven N, Dijkgraaf M, Tanck M, Reitsma J. <em>AMC biostatistics manual - Sample size calculation</em>. 2009. Amsterdam: Academic Medical Center.</li>
+<li><a id="ref-geloven2009"></a>van Geloven N, Dijkgraaf M, Tanck M, Reitsma J. <em>AMC biostatistics manual - Sample size calculation</em>. 2009. Amsterdam: Academic Medical Center.</li>
 </ol>
