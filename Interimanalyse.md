@@ -1,6 +1,7 @@
 # Interimanalyse
 
-> **Auteur:** dr. ir. N van Geloven
+> **Auteur:** dr. ir. N van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 Een interimanalyse is een tussentijdse analyse van de studie data. 
 

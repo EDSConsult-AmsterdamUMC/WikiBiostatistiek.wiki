@@ -1,7 +1,8 @@
 # Randomiseren
 
 > **Auteur:** dr. J.M. Binnekade  
-> **Co-auteur:** dr. ir. N. van Geloven
+> **Co-auteur:** dr. ir. N. van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

@@ -1,7 +1,8 @@
 # Associatiematen 2x2 tabel
 
 > **Auteur:** prof. dr. R.J. de Haan  
-> **Co-auteur:** M. Soete
+> **Co-auteur:** M. Soete  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

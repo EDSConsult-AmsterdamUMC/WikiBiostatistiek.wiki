@@ -1,7 +1,8 @@
 # Survival analyse
 
 > **Auteur:** dr. ir. N van Geloven  
-> **Co-auteur:** dr. R.B. Geskus
+> **Co-auteur:** dr. R.B. Geskus  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

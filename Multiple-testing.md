@@ -1,6 +1,7 @@
 # Multiple testing
 
-> **Auteur:** dr.ir. N van Geloven
+> **Auteur:** dr.ir. N van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

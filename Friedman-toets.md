@@ -1,6 +1,7 @@
 # Friedman toets
 
-> **Auteur:** ir. N. van Geloven
+> **Auteur:** ir. N. van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

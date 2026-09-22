@@ -1,7 +1,8 @@
 # Logistische regressie
 
 > **Auteur:** prof dr R.J. de Haan  
-> **Co-auteur:** prof dr J.W.R. Twisk
+> **Co-auteur:** prof dr J.W.R. Twisk  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

@@ -1,7 +1,8 @@
 # Herhaalde metingen
 
 > **Auteur:** dr. ir. N van Geloven  
-> **Co-auteur:** prof. dr. A.H. Zwinderman
+> **Co-auteur:** prof. dr. A.H. Zwinderman  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

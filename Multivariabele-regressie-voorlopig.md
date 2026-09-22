@@ -1,7 +1,8 @@
 # Multivariabele regressie voorlopig
 
 > **Auteur:** dr. M.D.J. Wolvers  
-> **Co-auteur:** Jeroen Hoogland en Nan van Geloven
+> **Co-auteur:** Jeroen Hoogland en Nan van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

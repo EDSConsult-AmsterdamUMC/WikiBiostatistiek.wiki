@@ -1,7 +1,8 @@
 # Diagnostisch onderzoek
 
 > **Auteur:** M. Soete  
-> **Co-auteur:** dr. ir. N van Geloven
+> **Co-auteur:** dr. ir. N van Geloven  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 

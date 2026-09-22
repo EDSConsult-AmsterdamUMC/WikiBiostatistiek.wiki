@@ -1,7 +1,8 @@
 # Fisher's exact toets
 
 > **Auteur:** dr. ir. N. van Geloven  
-> **Co-auteur:** dr. R. Holman
+> **Co-auteur:** dr. R. Holman  
+> [Auteurschap op deze site](Auteurschap)
 
 ## Inhoud
 
