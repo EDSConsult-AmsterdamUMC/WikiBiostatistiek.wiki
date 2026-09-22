@@ -6,7 +6,7 @@
 
 - [Welke soorten missing values zijn er?](#welke-soorten-missing-values-zijn-er)
 - [Kan een GLM missende waarden aan?](#kan-een-glm-missende-waarden-aan)
-- [Hoe houden een [mixed model](Herhaalde-metingen#linear-mixed-model) en een GEE-analyse rekening met missende waarden?](#hoe-houden-een-mixed-modelherhaalde-metingenlinear-mixed-model-en-een-gee-analyse-rekening-met-missende-waarden)
+- [Hoe houden een mixed model en een GEE-analyse rekening met missende waarden?](#hoe-houden-een-mixed-model-en-een-gee-analyse-rekening-met-missende-waarden)
 - [Van hoeveel % van mijn patiënten moet de data compleet zijn om imputeren te rechtvaardigen?](#van-hoeveel-van-mijn-patiënten-moet-de-data-compleet-zijn-om-imputeren-te-rechtvaardigen)
 - [Welk programma kan ik het beste gebruiken om mijn missende data te imputeren?](#welk-programma-kan-ik-het-beste-gebruiken-om-mijn-missende-data-te-imputeren)
 - [Referenties](#referenties)
@@ -25,11 +25,11 @@ In het algemeen worden er drie typen missing values onderscheiden:
 
 Een GLM kan je wel uitvoeren wanneer je missende waarden hebt, maar hij neemt daarbij alleen de patiënten mee die geen missende waarden hebben. Het is dus belangrijk om te weten in hoeveel % van je patiënten de data niet compleet zijn. Als dit een zeer klein deel is en de patiënten met missende waardes zijn naar verwachting volledig vergelijkbaar met patiënten zonder missende waarden (MCAR), kun je gewoon een GLM toepassen. Zo niet, dan kun je de data wellicht imputeren of uitwijken naar een ander model die beter om kan gaan met missende waardes (bijvoorbeeld een [mixed model in geval van herhaalde metingen](Herhaalde-metingen#linear-mixed-model)).
 
-## Hoe houden een [mixed model](Herhaalde-metingen#linear-mixed-model) en een GEE-analyse rekening met missende waarden?
+## Hoe houden een mixed model en een GEE-analyse rekening met missende waarden?
 
 *Ik heb vernomen dat een mixed model en een GEE-analyse al automatisch om kunnen gaan met missings/drop out. Welke methode wordt hier dan precies toegepast en wordt hierin dan ook ‘gecorrigeerd’ voor selectieve uitval (missings at random (MAR))?* 
 
-Bij een verondersteld missing at random mechanisme,  zeg je dat er -geobserveerde-  variabelen zijn die voorspellend zijn voor het missend zijn. Indien deze variabelen toegevoegd zijn aan een mixed model / GEE, dan wordt er inderdaad rekening mee gehouden. Het is dus wel van belang dat de betreffende variabelen in het model zijn opgenomen. Soms is het eenvoudig: wanneer de aanname is dat de metingen op T1 het missend zijn van metingen op T2 voorspelt, dan zit de voorspellende variabele T1 zowiso in het model en wordt er dus inderdaad 'automatisch' rekening gehouden. Als er echter ook andere voorspellers zijn, bijvoorbeeld vrouwen vallen vaker uit dan mannen, dan moet de variabele gender wel als voorspeller aan het model toegevoegd worden om hier rekening mee te houden. Ter info: als de (niet geobserveerde, maar wel bestaande) waarde op T2 zelf voorspelt voor het missend zijn op T2, dan is er sprake van missing 'not at random' en daar kan een dergelijk model niet voor corrigeren.
+Bij een verondersteld missing at random mechanisme,  zeg je dat er -geobserveerde-  variabelen zijn die voorspellend zijn voor het missend zijn. Indien deze variabelen toegevoegd zijn aan een [mixed model](Herhaalde-metingen#linear-mixed-model) / GEE, dan wordt er inderdaad rekening mee gehouden. Het is dus wel van belang dat de betreffende variabelen in het model zijn opgenomen. Soms is het eenvoudig: wanneer de aanname is dat de metingen op T1 het missend zijn van metingen op T2 voorspelt, dan zit de voorspellende variabele T1 zowiso in het model en wordt er dus inderdaad 'automatisch' rekening gehouden. Als er echter ook andere voorspellers zijn, bijvoorbeeld vrouwen vallen vaker uit dan mannen, dan moet de variabele gender wel als voorspeller aan het model toegevoegd worden om hier rekening mee te houden. Ter info: als de (niet geobserveerde, maar wel bestaande) waarde op T2 zelf voorspelt voor het missend zijn op T2, dan is er sprake van missing 'not at random' en daar kan een dergelijk model niet voor corrigeren.
 
 ## Van hoeveel % van mijn patiënten moet de data compleet zijn om imputeren te rechtvaardigen?
 
