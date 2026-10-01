@@ -105,9 +105,9 @@ De geobserveerde overeenkomst tussen beide beoordelingen is hier 75 / 100 = 75%.
 </tr>
 </table>
 
-De kansfrequentie van cel A is dan $\frac{30\times 35}{100}=10,5$ en de kansfrequentie van cel D is $\frac{70\times 65}{100} = 45,5$. De kansovereenkomst tussen de beoordelaars is derhalve $`\frac{56}{100}=56\%`$. 
+De kansfrequentie van cel A is dan $\frac{30\times 35}{100}=10{,}5$ en de kansfrequentie van cel D is $\frac{70\times 65}{100} = 45{,}5$. De kansovereenkomst tussen de beoordelaars is derhalve $`\frac{56}{100}=56\%`$. 
 Nu kunnen we de voor kans gecorrigeerde geobserveerde overeenkomst uitrekenen; in dit voorbeeld is dat $`75\% - 56\% = 19\%`$. Als absoluut getal zegt dit percentage nog niet zo veel. De 19% krijgt pas betekenis als het wordt afgezet tegen hetgeen potentieel (uiteraard opnieuw voor kans gecorrigeerd) aan overeenkomst mogelijk is.  De voor kans gecorrigeerde potentiële overeenkomst is  $`100\% - \text{de kansovereenkomst van }56\% = 44\%`$.
-Kappa (% voor kans gecorrigeerde geobserveerde overeenkomst / % voor kans gecorrigeerde potentiële overeenkomst) is dus: $`\frac{19\%}{44\%} = 0,43`$ (een ‘redelijke’ overeenkomst).
+Kappa (% voor kans gecorrigeerde geobserveerde overeenkomst / % voor kans gecorrigeerde potentiële overeenkomst) is dus: $`\frac{19\%}{44\%} = 0{,}43`$ (een ‘redelijke’ overeenkomst).
 
 ## Hoe interpreteer ik Cohen’s Kappa?
 
