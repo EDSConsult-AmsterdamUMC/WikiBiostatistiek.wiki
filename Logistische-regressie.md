@@ -75,7 +75,7 @@ In een case-control onderzoek wordt bij 100 patiënten en 100 controlepersonen d
 
 De odds ratio (OR) voor roken in vergelijking tot niet-roken op het krijgen van een hartinfarct kan op de volgende manier berekend worden:
 
-> $`OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3{,}93.`$ 
+> $`OR = \frac{a/b}{c/d}=\frac{a*d}{b*c} = \frac{39*86}{14*61} = 3\text{,}93.`$ 
 
 Het 95% [betrouwbaarheidsinterval](Betrouwbaarheidsinterval) loopt van 1,70 tot 7,86. Er is een significante associatie, want de waarde van de nulhypothese (er is geen associatie: OR = 1) ligt buiten het betrouwbaarheidsinterval.
 
@@ -124,7 +124,7 @@ We gaan deze analyse herhalen, maar nu met behulp van logistische regressie. Als
 </tr>
 </table>
 
-De logistische regressiecoëfficiënt voor roken heeft de waarde 1,368. De Wald-test geeft aan dat er sprake is van een significant verband (p < 0,001) tussen roken en het krijgen van een infarct. Omdat de logistische regressiecoëfficiënt gelijk is aan de natuurlijk logaritme van de OR, kunnen we de e-macht nemen van de regressiecoëfficiënt (exp(B)), waardoor de natuurlijke logaritme als het ware ‘wegvalt’ en de OR overblijft. De OR op het hebben van een hartinfarct voor rokers ten opzichte van niet-rokers is hier dus $e^{1{,}368}$ = 3,927 (95% CI: 1,694 - 7,855).
+De logistische regressiecoëfficiënt voor roken heeft de waarde 1,368. De Wald-test geeft aan dat er sprake is van een significant verband (p < 0,001) tussen roken en het krijgen van een infarct. Omdat de logistische regressiecoëfficiënt gelijk is aan de natuurlijk logaritme van de OR, kunnen we de e-macht nemen van de regressiecoëfficiënt (exp(B)), waardoor de natuurlijke logaritme als het ware ‘wegvalt’ en de OR overblijft. De OR op het hebben van een hartinfarct voor rokers ten opzichte van niet-rokers is hier dus $e^{1\text{,}368}$ = 3,927 (95% CI: 1,694 - 7,855).
 
 ## Hoe interpreteer ik mijn SPSS output bij gebruik van een meervoudig logistisch model?
 
