@@ -76,10 +76,10 @@ H0 waar</td>
 resultaat</td>
   <td align="center">effect gemeten
 H0 verworpen</td>
-  <td align="center" style="background:#faecc8">terecht positief
-power (1-β)
+  <td align="center" style="background:#faecc8"><mark>terecht positief</mark>
+<mark>power (1-β)</mark>
 
-80%</td>
+<mark>80%</mark></td>
   <td align="center">fout positief
 type I fout (α)
 
