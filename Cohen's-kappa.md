@@ -23,7 +23,9 @@ Cohen’s kappa - of kortweg kappa - is een veel gebruikte statistische maat om 
 
 Kappa drukt een voor kans gecorrigeerde overeenkomst uit, en wordt als volgt berekend:
 
-$\kappa=\frac{\%\text{voor kans gecorrigeerde geobserveerde overeenkomst}}{\%\text{voor kans gecorrigeerde potentiele overeenkomst}}$
+```math
+\kappa=\frac{\%\text{ voor kans gecorrigeerde geobserveerde overeenkomst}}{\%\text{ voor kans gecorrigeerde potentiële overeenkomst}}
+```
 
 ### Voorbeeld berekening kappa
 
