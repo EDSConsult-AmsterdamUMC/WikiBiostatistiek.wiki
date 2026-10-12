@@ -18,11 +18,11 @@ De wiki biostatistiek probeert op een toegankelijke wijze medisch onderzoekers w
 
 ## Hoe komen de teksten op de wiki tot stand?
 
-De wiki biostatistiek werkt net als wikipedia met een open schrijfstructuur. Iedereen die wil kan [meeschrijven](Meeschrijven) aan de teksten. Om veiligheidsredenen is hiervoor wel een inlogaccount vereist (te verkrijgen via statistiek@amsterdamumc.nl). Bij grote bijdragen vermelden we de auteursnamen bij het artikel, zo is door externen de betrouwbaarheid van de informatie te beoordelen. Zie de pagina over [auteurschap](Auteurschap) voor de gang van zaken.
+De wiki biostatistiek werkt net als wikipedia met een open schrijfstructuur. Iedereen die wil kan [meeschrijven](Meeschrijven) aan de teksten. Om veiligheidsredenen is hiervoor wel een inlogaccount vereist (te verkrijgen via edsconsult@amsterdamumc.nl). Bij grote bijdragen vermelden we de auteursnamen bij het artikel, zo is door externen de betrouwbaarheid van de informatie te beoordelen. Zie de pagina over [auteurschap](Auteurschap) voor de gang van zaken.
 
 ## Ik zie een fout of een omissie, wat nu?
 
-Heeft u vragen of suggesties, of wilt u [meeschrijven](Meeschrijven) aan de wiki, mail dan naar statistiek@amsterdamumc.nl.
+Heeft u vragen of suggesties, of wilt u [meeschrijven](Meeschrijven) aan de wiki, mail dan naar edsconsult@amsterdamumc.nl.
 
 Ga naar [OVERZICHT](Overzicht) voor een overzicht van alle statistische onderwerpen op deze wiki.
 
