@@ -6,7 +6,6 @@
 
 #### Ontwerpen
 - [Poweranalyse](Poweranalyse)
-- [Power analysis (English)](Power-analysis-(English))
 - [Randomiseren](Randomiseren)
 - [Multiple testing](Multiple-testing)
 - [Missing values](Missing-values)
